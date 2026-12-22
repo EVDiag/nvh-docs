@@ -466,12 +466,12 @@ NVH Source Locator выкарыстоўвае **freemium-мадэль з бла�
 
 1. Праверце, што вы ўвайшлі ў той самы ўліковы запіс магазіна, які вы выкарыстоўвалі для купаў
 2. Праверце, што пакупка не была вернута і не скончыўся тэрмін
-3. Паспрабуйце выдаліць і перавусталяваць праграму (пакупка прывязана да вашага ўлікавага запісу магазіна, а не да ўстаноўкі праграмы)
+3. Праверце падключэнне да інтэрнэту і зноў націсніце аднаўленне. Не выдаляйце праграму: пры гэтым знікнуць гісторыя і вашы матэрыялы
 4. Звяжыцеся з support@evdiag.net, калі праблема захоўваецца
 
 ### Лікавы ўвод нечакана пераходзіць у 0
 
-Па дызайне: калі вы пакідаеце фокус з лікавага поля (націскаеце ў іншым месцы), калі яно пустое, адмоўнае або змяшчае нелікавы тэкст, яно пераходзіць у 0. Прадухіляе ціха зламаныя разлікі з выпадкова ачышчаных уваходаў. Тэмпературны ўвод вызвалены (замест гэтага абмяжоўваецца -40/+200).
+Па дызайне: калі вы пакідаеце фокус з лікавага поля (націскаеце ў іншым месцы), калі яно пустое, адмоўнае або змяшчае нелікавы тэкст, яно пераходзіць у 0. Прадухіляе ціха зламаныя разлікі з выпадкова ачышчаных уваходаў. Тэмпературны ўвод вызвалены (замест гэтага абмяжоўваецца -40/+200). Каардынаты датчыкаў (X, Y, Z) — выключэнне: яны могуць быць адмоўнымі.
 
 ### Патрэбна больш дапамогі
 
@@ -945,12 +945,12 @@ NVH Source Locator از یک **مدل freemium قفل شده بر اساس وی�
 
 1. تأیید کنید که در همان حساب فروشگاهی که برای خرید استفاده کرده‌اید وارد شده‌اید
 2. تأیید کنید که خرید بازپرداخت نشده یا منقضی نشده است
-3. سعی کنید برنامه را حذف و دوباره نصب کنید (خرید به حساب فروشگاه شما متصل است، نه نصب برنامه)
+3. اتصال اینترنت خود را بررسی کنید و دوباره روی بازیابی بزنید. برنامه را حذف نکنید: با این کار تاریخچه و مواد سفارشی شما پاک می‌شوند
 4. اگر ادامه دارد، با support@evdiag.net تماس بگیرید
 
 ### ورودی عددی به طور غیرمنتظره به 0 می‌رود
 
-به طور طراحی شده: وقتی شما فوکوس را از یک فیلد عددی برمی‌دارید (جای دیگری را لمس می‌کنید)، اگر خالی، منفی، یا حاوی متن غیرعددی باشد، به 0 می‌رود. از محاسبات بی‌صدا خراب از ورودی‌های پاک شده تصادفی جلوگیری می‌کند. ورودی دما مستثنی است (در عوض به -40/+200 محدود می‌شود).
+به طور طراحی شده: وقتی شما فوکوس را از یک فیلد عددی برمی‌دارید (جای دیگری را لمس می‌کنید)، اگر خالی، منفی، یا حاوی متن غیرعددی باشد، به 0 می‌رود. از محاسبات بی‌صدا خراب از ورودی‌های پاک شده تصادفی جلوگیری می‌کند. ورودی دما مستثنی است (در عوض به -40/+200 محدود می‌شود). مختصات حسگرها (X، Y، Z) استثنا هستند: می‌توانند منفی باشند.
 
 ### به کمک بیشتری نیاز دارم
 
@@ -1424,12 +1424,12 @@ Pro-आवश्यक फ़ील्ड फैले हुए हैं:
 
 1. सत्यापित करें कि आप उसी स्टोर खाते में साइन इन हैं जिसका उपयोग आपने खरीदने के लिए किया था
 2. सत्यापित करें कि खरीदारी वापस नहीं की गई है या समाप्त नहीं हुई है
-3. ऐप को अनइंस्टॉल और फिर से इंस्टॉल करने का प्रयास करें (खरीदारी आपके स्टोर खाते से बंधी है, ऐप इंस्टॉलेशन से नहीं)
+3. अपना इंटरनेट कनेक्शन जाँचें, फिर पुनर्स्थापित करें पर दोबारा टैप करें। ऐप को अनइंस्टॉल न करें: इससे आपका इतिहास और कस्टम सामग्री मिट जाती है
 4. यदि यह जारी रहता है तो support@evdiag.net से संपर्क करें
 
 ### संख्यात्मक इनपुट अप्रत्याशित रूप से 0 पर स्नैप होता है
 
-डिज़ाइन द्वारा: जब आप एक संख्यात्मक फ़ील्ड से फोकस खो देते हैं (कहीं और टैप करते हैं), यदि यह खाली है, नकारात्मक है, या गैर-संख्यात्मक पाठ है, तो यह 0 पर स्नैप हो जाता है। दुर्घटनावश साफ़ किए गए इनपुट से चुपचाप टूटी गणनाओं को रोकता है। तापमान इनपुट छूट प्राप्त है (इसके बजाय -40/+200 पर क्लैम्प करता है)।
+डिज़ाइन द्वारा: जब आप एक संख्यात्मक फ़ील्ड से फोकस खो देते हैं (कहीं और टैप करते हैं), यदि यह खाली है, नकारात्मक है, या गैर-संख्यात्मक पाठ है, तो यह 0 पर स्नैप हो जाता है। दुर्घटनावश साफ़ किए गए इनपुट से चुपचाप टूटी गणनाओं को रोकता है। तापमान इनपुट छूट प्राप्त है (इसके बजाय -40/+200 पर क्लैम्प करता है)। सेंसर निर्देशांक (X, Y, Z) अपवाद हैं: वे ऋणात्मक हो सकते हैं।
 
 ### अधिक सहायता चाहिए
 
@@ -1903,12 +1903,12 @@ Pastikan Anda menggunakan file cadangan yang dihasilkan oleh versi aplikasi yang
 
 1. Verifikasi Anda masuk ke akun toko yang sama dengan yang Anda gunakan untuk membeli
 2. Verifikasi pembelian tidak dikembalikan atau kedaluwarsa
-3. Coba copot pemasangan dan pasang ulang aplikasi (pembelian terikat ke akun toko Anda, bukan pemasangan aplikasi)
+3. Periksa koneksi internet Anda, lalu ketuk Pulihkan lagi. Jangan copot pemasangan aplikasi: itu menghapus riwayat dan material kustom Anda
 4. Hubungi support@evdiag.net jika berlanjut
 
 ### Input numerik secara tak terduga melompat ke 0
 
-Berdasarkan desain: ketika Anda keluar fokus dari bidang numerik (ketuk di tempat lain), jika kosong, negatif, atau berisi teks non-numerik, ia melompat ke 0. Mencegah perhitungan yang rusak secara diam-diam dari input yang dihapus secara tidak sengaja. Input suhu dikecualikan (sebaliknya dikunci ke -40/+200).
+Berdasarkan desain: ketika Anda keluar fokus dari bidang numerik (ketuk di tempat lain), jika kosong, negatif, atau berisi teks non-numerik, ia melompat ke 0. Mencegah perhitungan yang rusak secara diam-diam dari input yang dihapus secara tidak sengaja. Input suhu dikecualikan (sebaliknya dikunci ke -40/+200). Koordinat sensor (X, Y, Z) adalah pengecualian: nilainya boleh negatif.
 
 ### Perlu bantuan lebih lanjut
 
@@ -2382,12 +2382,12 @@ Pastikan anda menggunakan fail sandaran yang dijana oleh versi aplikasi yang sam
 
 1. Sahkan anda log masuk ke akaun kedai yang sama yang anda gunakan untuk membeli
 2. Sahkan pembelian tidak dikembalikan atau tamat tempoh
-3. Cuba nyahpasang dan pasang semula aplikasi (pembelian terikat dengan akaun kedai anda, bukan pemasangan aplikasi)
+3. Semak sambungan internet anda, kemudian ketik Pulihkan sekali lagi. Jangan nyahpasang aplikasi: tindakan itu memadamkan sejarah dan bahan tersuai anda
 4. Hubungi support@evdiag.net jika ia berterusan
 
 ### Input berangka melompat ke 0 secara tidak dijangka
 
-Mengikut reka bentuk: apabila anda menanggalkan fokus daripada medan berangka (ketik di tempat lain), jika ia kosong, negatif, atau mengandungi teks bukan berangka, ia melompat ke 0. Mencegah pengiraan yang rosak secara senyap daripada input yang dipadamkan secara tidak sengaja. Input suhu dikecualikan (sebaliknya ia dipaksa ke -40/+200).
+Mengikut reka bentuk: apabila anda menanggalkan fokus daripada medan berangka (ketik di tempat lain), jika ia kosong, negatif, atau mengandungi teks bukan berangka, ia melompat ke 0. Mencegah pengiraan yang rosak secara senyap daripada input yang dipadamkan secara tidak sengaja. Input suhu dikecualikan (sebaliknya ia dipaksa ke -40/+200). Koordinat sensor (X, Y, Z) ialah pengecualian: nilainya boleh negatif.
 
 ### Perlu lebih banyak bantuan
 
@@ -2861,12 +2861,12 @@ Tiyakin na gumagamit ka ng isang backup file na nabuo ng pareho o mas bagong ber
 
 1. I-verify na naka-sign in ka sa parehong store account na ginamit mo para bumili
 2. I-verify na hindi nare-refund o expired ang pagbili
-3. Subukang i-uninstall at i-reinstall ang app (ang pagbili ay nakatali sa iyong store account, hindi sa pag-install ng app)
+3. Suriin ang iyong koneksyon sa internet, pagkatapos ay i-tap muli ang Restore. Huwag i-uninstall ang app: binubura nito ang iyong history at custom materials
 4. Makipag-ugnayan sa support@evdiag.net kung magpapatuloy
 
 ### Ang numeric input ay tumatalon sa 0 nang hindi inaasahan
 
-Ayon sa disenyo: kapag inalis mo ang focus mula sa isang numeric field (mag-tap sa ibang lugar), kung walang laman ito, negatibo, o naglalaman ng non-numeric na teksto, tumatalon ito sa 0. Pinipigilan ang tahimik na sira na mga kalkulasyon mula sa hindi sinasadyang nalinis na mga input. Hindi kasama ang input ng temperatura (sa halip ay clamp ito sa -40/+200).
+Ayon sa disenyo: kapag inalis mo ang focus mula sa isang numeric field (mag-tap sa ibang lugar), kung walang laman ito, negatibo, o naglalaman ng non-numeric na teksto, tumatalon ito sa 0. Pinipigilan ang tahimik na sira na mga kalkulasyon mula sa hindi sinasadyang nalinis na mga input. Hindi kasama ang input ng temperatura (sa halip ay clamp ito sa -40/+200). Iba ang mga coordinate ng sensor (X, Y, Z): maaaring negatibo ang mga ito.
 
 ### Kailangan ng higit pang tulong
 

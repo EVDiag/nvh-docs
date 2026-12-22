@@ -457,12 +457,12 @@ Assurez-vous d'utiliser un fichier de sauvegarde généré par la même version 
 
 1. Vérifiez que vous êtes connecté au même compte de boutique que vous avez utilisé pour acheter
 2. Vérifiez que l'achat n'a pas été remboursé ou n'a pas expiré
-3. Essayez de désinstaller et réinstaller l'application (l'achat est lié à votre compte de boutique, pas à l'installation de l'application)
+3. Vérifiez votre connexion Internet, puis touchez à nouveau Restaurer. Ne désinstallez pas l'application : cela supprime votre historique et vos matériaux personnalisés
 4. Contactez support@evdiag.net si cela persiste
 
 ### L'entrée numérique se réinitialise à 0 de manière inattendue
 
-Par conception : quand vous quittez un champ numérique (touchez ailleurs), s'il est vide, négatif ou contient du texte non numérique, il se réinitialise à 0. Empêche les calculs silencieusement cassés à partir d'entrées accidentellement effacées. L'entrée de température est exemptée (elle se limite à -40/+200 à la place).
+Par conception : quand vous quittez un champ numérique (touchez ailleurs), s'il est vide, négatif ou contient du texte non numérique, il se réinitialise à 0. Empêche les calculs silencieusement cassés à partir d'entrées accidentellement effacées. L'entrée de température est exemptée (elle se limite à -40/+200 à la place). Les coordonnées des capteurs (X, Y, Z) font exception : elles peuvent être négatives.
 
 ### Besoin de plus d'aide
 

@@ -457,12 +457,12 @@ Pastikan Anda menggunakan file cadangan yang dihasilkan oleh versi aplikasi yang
 
 1. Verifikasi Anda masuk ke akun toko yang sama dengan yang Anda gunakan untuk membeli
 2. Verifikasi pembelian tidak dikembalikan atau kedaluwarsa
-3. Coba copot pemasangan dan pasang ulang aplikasi (pembelian terikat ke akun toko Anda, bukan pemasangan aplikasi)
+3. Periksa koneksi internet Anda, lalu ketuk Pulihkan lagi. Jangan copot pemasangan aplikasi: itu menghapus riwayat dan material kustom Anda
 4. Hubungi support@evdiag.net jika berlanjut
 
 ### Input numerik secara tak terduga melompat ke 0
 
-Berdasarkan desain: ketika Anda keluar fokus dari bidang numerik (ketuk di tempat lain), jika kosong, negatif, atau berisi teks non-numerik, ia melompat ke 0. Mencegah perhitungan yang rusak secara diam-diam dari input yang dihapus secara tidak sengaja. Input suhu dikecualikan (sebaliknya dikunci ke -40/+200).
+Berdasarkan desain: ketika Anda keluar fokus dari bidang numerik (ketuk di tempat lain), jika kosong, negatif, atau berisi teks non-numerik, ia melompat ke 0. Mencegah perhitungan yang rusak secara diam-diam dari input yang dihapus secara tidak sengaja. Input suhu dikecualikan (sebaliknya dikunci ke -40/+200). Koordinat sensor (X, Y, Z) adalah pengecualian: nilainya boleh negatif.
 
 ### Perlu bantuan lebih lanjut
 

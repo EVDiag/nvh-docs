@@ -457,12 +457,12 @@ Tiyakin na gumagamit ka ng isang backup file na nabuo ng pareho o mas bagong ber
 
 1. I-verify na naka-sign in ka sa parehong store account na ginamit mo para bumili
 2. I-verify na hindi nare-refund o expired ang pagbili
-3. Subukang i-uninstall at i-reinstall ang app (ang pagbili ay nakatali sa iyong store account, hindi sa pag-install ng app)
+3. Suriin ang iyong koneksyon sa internet, pagkatapos ay i-tap muli ang Restore. Huwag i-uninstall ang app: binubura nito ang iyong history at custom materials
 4. Makipag-ugnayan sa support@evdiag.net kung magpapatuloy
 
 ### Ang numeric input ay tumatalon sa 0 nang hindi inaasahan
 
-Ayon sa disenyo: kapag inalis mo ang focus mula sa isang numeric field (mag-tap sa ibang lugar), kung walang laman ito, negatibo, o naglalaman ng non-numeric na teksto, tumatalon ito sa 0. Pinipigilan ang tahimik na sira na mga kalkulasyon mula sa hindi sinasadyang nalinis na mga input. Hindi kasama ang input ng temperatura (sa halip ay clamp ito sa -40/+200).
+Ayon sa disenyo: kapag inalis mo ang focus mula sa isang numeric field (mag-tap sa ibang lugar), kung walang laman ito, negatibo, o naglalaman ng non-numeric na teksto, tumatalon ito sa 0. Pinipigilan ang tahimik na sira na mga kalkulasyon mula sa hindi sinasadyang nalinis na mga input. Hindi kasama ang input ng temperatura (sa halip ay clamp ito sa -40/+200). Iba ang mga coordinate ng sensor (X, Y, Z): maaaring negatibo ang mga ito.
 
 ### Kailangan ng higit pang tulong
 

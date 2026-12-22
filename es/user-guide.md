@@ -457,12 +457,12 @@ Asegúrese de utilizar un archivo de backup generado por la misma versión o una
 
 1. Verifique que está conectado con la misma cuenta de tienda que utilizó para comprar
 2. Verifique que la compra no fue reembolsada o ha expirado
-3. Intente desinstalar y reinstalar la aplicación (la compra está vinculada a su cuenta de tienda, no a la instalación de la aplicación)
+3. Compruebe su conexión a Internet y vuelva a tocar Restaurar. No desinstale la aplicación: eso borra su historial y sus materiales personalizados
 4. Contacte support@evdiag.net si persiste
 
 ### La entrada numérica se ajusta a 0 inesperadamente
 
-Por diseño: cuando desenfoca un campo numérico (toca en otro lugar), si está vacío, es negativo o contiene texto no numérico, se ajusta a 0. Evita cálculos silenciosamente rotos por entradas accidentalmente borradas. La entrada de temperatura está exenta (en su lugar, se limita a -40/+200).
+Por diseño: cuando desenfoca un campo numérico (toca en otro lugar), si está vacío, es negativo o contiene texto no numérico, se ajusta a 0. Evita cálculos silenciosamente rotos por entradas accidentalmente borradas. La entrada de temperatura está exenta (en su lugar, se limita a -40/+200). Las coordenadas de los sensores (X, Y, Z) son distintas: pueden ser negativas.
 
 ### Necesita más ayuda
 

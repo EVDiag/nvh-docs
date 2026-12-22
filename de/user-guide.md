@@ -457,12 +457,12 @@ Stellen Sie sicher, dass Sie eine Backup-Datei verwenden, die von der gleichen o
 
 1. Überprüfen Sie, dass Sie mit dem gleichen Store-Konto angemeldet sind, mit dem Sie den Kauf getätigt haben
 2. Überprüfen Sie, dass der Kauf nicht erstattet wurde oder abgelaufen ist
-3. Versuchen Sie, die App zu deinstallieren und neu zu installieren (der Kauf ist an Ihr Store-Konto gebunden, nicht an die App-Installation)
+3. Prüfen Sie Ihre Internetverbindung und tippen Sie erneut auf Wiederherstellen. Deinstallieren Sie die App nicht: Dabei gehen Ihr Verlauf und Ihre eigenen Materialien verloren
 4. Kontaktieren Sie support@evdiag.net, falls es weiterhin besteht
 
 ### Numerische Eingabe springt unerwartet auf 0
 
-Beabsichtigt: Wenn Sie ein numerisches Feld verlassen (woanders tippen) und es leer, negativ oder nicht-numerischer Text ist, springt es auf 0. Verhindert stillschweigend defekte Berechnungen durch versehentlich gelöschte Eingaben. Die Temperatureingabe ist ausgenommen (sie klemmt stattdessen auf -40/+200).
+Beabsichtigt: Wenn Sie ein numerisches Feld verlassen (woanders tippen) und es leer, negativ oder nicht-numerischer Text ist, springt es auf 0. Verhindert stillschweigend defekte Berechnungen durch versehentlich gelöschte Eingaben. Die Temperatureingabe ist ausgenommen (sie klemmt stattdessen auf -40/+200). Für Sensorkoordinaten (X, Y, Z) gilt das nicht: Sie dürfen negativ sein.
 
 ### Brauche mehr Hilfe
 

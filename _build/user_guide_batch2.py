@@ -464,12 +464,12 @@ Certifique-se de que está usando um arquivo de backup gerado pela mesma versão
 
 1. Verifique se você está conectado à mesma conta da loja que usou para comprar
 2. Verifique se a compra não foi reembolsada ou expirou
-3. Tente desinstalar e reinstalar o aplicativo (a compra está vinculada à sua conta da loja, não à instalação do aplicativo)
+3. Verifique sua conexão com a internet e toque em Restaurar novamente. Não desinstale o aplicativo: isso apaga seu histórico e seus materiais personalizados
 4. Contate support@evdiag.net se persistir
 
 ### Entrada numérica salta para 0 inesperadamente
 
-Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200).
+Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200). As coordenadas dos sensores (X, Y, Z) são exceção: podem ser negativas.
 
 ### Precisa de mais ajuda
 
@@ -943,12 +943,12 @@ Upewnij się, że używasz pliku kopii zapasowej wygenerowanego przez tę samą 
 
 1. Zweryfikuj, że jesteś zalogowany na to samo konto sklepu, z którego dokonano zakupu
 2. Zweryfikuj, że zakup nie został zwrócony lub nie wygasł
-3. Spróbuj odinstalować i ponownie zainstalować aplikację (zakup jest powiązany z kontem sklepu, a nie z instalacją aplikacji)
+3. Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały
 4. Skontaktuj się z support@evdiag.net, jeśli problem nie ustąpi
 
 ### Wejście numeryczne nieoczekiwanie przeskakuje do 0
 
-Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200).
+Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200). Współrzędne czujników (X, Y, Z) są wyjątkiem: mogą być ujemne.
 
 ### Potrzebuję więcej pomocy
 
@@ -1422,12 +1422,12 @@ NVH Source Locator использует **freemium-модель с блокир�
 
 1. Проверьте, что вы вошли в тот же магазин-аккаунт, который использовали для покупки
 2. Проверьте, что покупка не была возвращена или не истекла
-3. Попробуйте удалить и переустановить приложение (покупка привязана к вашему магазин-аккаунту, а не к установке приложения)
+3. Проверьте подключение к интернету и снова нажмите «Восстановить». Не удаляйте приложение: при этом пропадут история и ваши материалы
 4. Свяжитесь с support@evdiag.net, если проблема не устраняется
 
 ### Числовой ввод неожиданно сбрасывается на 0
 
-По дизайну: когда вы покидаете числовое поле (касаетесь в другом месте), если оно пустое, отрицательное или содержит нечисловой текст, оно сбрасывается на 0. Предотвращает тихо сломанные вычисления из случайно очищенных входов. Ввод температуры исключён (вместо этого он ограничивается -40/+200).
+По дизайну: когда вы покидаете числовое поле (касаетесь в другом месте), если оно пустое, отрицательное или содержит нечисловой текст, оно сбрасывается на 0. Предотвращает тихо сломанные вычисления из случайно очищенных входов. Ввод температуры исключён (вместо этого он ограничивается -40/+200). Координаты датчиков (X, Y, Z) — исключение: они могут быть отрицательными.
 
 ### Нужна дополнительная помощь
 
@@ -1901,12 +1901,12 @@ NVH Source Locator 使用**按功能锁定的免费增值模式**：
 
 1. 验证您已登录到用于购买的相同商店帐户
 2. 验证购买未被退款或过期
-3. 尝试卸载并重新安装应用程序（购买与您的商店帐户绑定，而不是与应用程序安装绑定）
+3. 检查网络连接，然后再次点击恢复购买。请勿卸载应用程序：卸载会删除您的历史记录和自定义材料
 4. 如果问题仍然存在，请联系 support@evdiag.net
 
 ### 数字输入意外跳到 0
 
-按设计：当您退出数字字段（在其他地方点击）时，如果它为空、负数或包含非数字文本，它会跳到 0。防止从意外清除的输入产生静默损坏的计算。温度输入是例外（它改为限制在 -40/+200）。
+按设计：当您退出数字字段（在其他地方点击）时，如果它为空、负数或包含非数字文本，它会跳到 0。防止从意外清除的输入产生静默损坏的计算。温度输入是例外（它改为限制在 -40/+200）。传感器坐标（X、Y、Z）除外：它们可以为负值。
 
 ### 需要更多帮助
 

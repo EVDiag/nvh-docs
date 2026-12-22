@@ -457,12 +457,12 @@ Provjerite koristite li datoteku sigurnosne kopije generiranu istom ili novijom 
 
 1. Provjerite jeste li prijavljeni na isti račun trgovine koji ste koristili za kupnju
 2. Provjerite da kupnja nije vraćena ili istekla
-3. Pokušajte deinstalirati i ponovno instalirati aplikaciju (kupnja je vezana uz vaš račun trgovine, a ne uz instalaciju aplikacije)
+3. Provjerite internetsku vezu, a zatim ponovno dodirnite vraćanje kupnje. Nemojte deinstalirati aplikaciju: time se brišu povijest i vlastiti materijali
 4. Kontaktirajte support@evdiag.net ako problem traje
 
 ### Numerički unos neočekivano se postavlja na 0
 
-Po dizajnu: kada izađete iz numeričkog polja (dodirnete drugdje), ako je prazno, negativno ili sadrži ne-numerički tekst, postavlja se na 0. Sprječava tiho slomljene izračune iz slučajno obrisanih unosa. Unos temperature je izuzet (umjesto toga ograničava se na -40/+200).
+Po dizajnu: kada izađete iz numeričkog polja (dodirnete drugdje), ako je prazno, negativno ili sadrži ne-numerički tekst, postavlja se na 0. Sprječava tiho slomljene izračune iz slučajno obrisanih unosa. Unos temperature je izuzet (umjesto toga ograničava se na -40/+200). Koordinate senzora (X, Y, Z) su iznimka: mogu biti negativne.
 
 ### Trebam više pomoći
 

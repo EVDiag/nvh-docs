@@ -457,12 +457,12 @@ Asigură-te că folosești un fișier de backup generat de aceeași sau o versiu
 
 1. Verifică că ești conectat la același cont de magazin pe care l-ai folosit pentru cumpărare
 2. Verifică că cumpărarea nu a fost rambursată sau expirată
-3. Încearcă să dezinstalezi și să reinstalezi aplicația (cumpărarea este legată de contul de magazin, nu de instalarea aplicației)
+3. Verifică conexiunea la internet, apoi atinge din nou Restaurare. Nu dezinstala aplicația: astfel se șterg istoricul și materialele personalizate
 4. Contactează support@evdiag.net dacă persistă
 
 ### Intrarea numerică se schimbă neașteptat la 0
 
-Prin design: când părăsești un câmp numeric (atingi în altă parte), dacă este gol, negativ sau conține text non-numeric, se schimbă la 0. Previne calcule tăcut stricate din intrări șterse accidental. Intrarea de temperatură este exceptată (în schimb se limitează la -40/+200).
+Prin design: când părăsești un câmp numeric (atingi în altă parte), dacă este gol, negativ sau conține text non-numeric, se schimbă la 0. Previne calcule tăcut stricate din intrări șterse accidental. Intrarea de temperatură este exceptată (în schimb se limitează la -40/+200). Coordonatele senzorilor (X, Y, Z) sunt o excepție: pot fi negative.
 
 ### Am nevoie de mai mult ajutor
 

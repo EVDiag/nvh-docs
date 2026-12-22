@@ -457,12 +457,12 @@ Varmista, että käytät varmuuskopiotiedostoa, joka on luotu samalla tai uudemm
 
 1. Vahvista, että olet kirjautunut samalle kauppatilille, jota käytit ostoon
 2. Vahvista, että ostoa ei ole hyvitetty tai vanhentunut
-3. Yritä asentaa ja asentaa sovellus uudelleen (osto on sidottu kauppatililiin, ei sovelluksen asennukseen)
+3. Tarkista internetyhteys ja napauta palautusta uudelleen. Älä poista sovellusta: se poistaa historiasi ja omat materiaalisi
 4. Ota yhteyttä support@evdiag.net, jos ongelma jatkuu
 
 ### Numeerinen syöte hyppää odottamatta 0:aan
 
-Suunnittelulla: kun lopetat fokuksen numeerisesta kentästä (napautat muualta), jos se on tyhjä, negatiivinen tai sisältää ei-numeerista tekstiä, se hyppää 0:aan. Estää hiljaa rikkoutuneet laskelmat vahingossa tyhjennetyistä syötteistä. Lämpötilasyöte on poikkeus (sen sijaan se rajoittuu -40/+200:aan).
+Suunnittelulla: kun lopetat fokuksen numeerisesta kentästä (napautat muualta), jos se on tyhjä, negatiivinen tai sisältää ei-numeerista tekstiä, se hyppää 0:aan. Estää hiljaa rikkoutuneet laskelmat vahingossa tyhjennetyistä syötteistä. Lämpötilasyöte on poikkeus (sen sijaan se rajoittuu -40/+200:aan). Anturien koordinaatit (X, Y, Z) ovat poikkeus: ne voivat olla negatiivisia.
 
 ### Tarvitsen lisää apua
 

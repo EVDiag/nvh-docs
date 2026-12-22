@@ -457,12 +457,12 @@ Győződjön meg arról, hogy ugyanaz vagy újabb verziójú alkalmazás által 
 
 1. Ellenőrizze, hogy ugyanahhoz az áruházi fiókhoz csatlakozott, amelyet a vásárláskor használt
 2. Ellenőrizze, hogy a vásárlást nem térítették vissza vagy nem járt le
-3. Próbálja meg eltávolítani és újratelepíteni az alkalmazást (a vásárlás az áruházi fiókjához van kötve, nem az alkalmazás telepítéséhez)
+3. Ellenőrizze az internetkapcsolatot, majd koppintson újra a visszaállításra. Ne távolítsa el az alkalmazást: azzal törlődnek az előzmények és az egyéni anyagok
 4. Ha a probléma továbbra is fennáll, vegye fel a kapcsolatot a support@evdiag.net címmel
 
 ### A numerikus bemenet váratlanul 0-ra ugrik
 
-Tervezés szerint: amikor elhagy egy számmezőt (máshová koppint), ha üres, negatív vagy nem-numerikus szöveget tartalmaz, 0-ra ugrik. Megakadályozza a csendben megsérült számításokat a véletlenül törölt bemenetekből. A hőmérséklet bemenet kivétel (helyette -40/+200-ra korlátozódik).
+Tervezés szerint: amikor elhagy egy számmezőt (máshová koppint), ha üres, negatív vagy nem-numerikus szöveget tartalmaz, 0-ra ugrik. Megakadályozza a csendben megsérült számításokat a véletlenül törölt bemenetekből. A hőmérséklet bemenet kivétel (helyette -40/+200-ra korlátozódik). Az érzékelők koordinátái (X, Y, Z) kivételek: lehetnek negatívak.
 
 ### Több segítségre van szüksége
 

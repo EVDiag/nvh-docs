@@ -457,12 +457,12 @@ Sørg for at du bruker en sikkerhetskopi generert av samme eller nyere versjon a
 
 1. Verifiser at du er logget på samme butikkonto som du brukte for å kjøpe
 2. Verifiser at kjøpet ikke ble refundert eller har utløpt
-3. Prøv å avinstallere og installere appen på nytt (kjøpet er knyttet til butikkontoen din, ikke app-installasjonen)
+3. Kontroller internettforbindelsen, og trykk på Gjenopprett igjen. Ikke avinstaller appen: da slettes historikken og dine egne materialer
 4. Kontakt support@evdiag.net hvis det vedvarer
 
 ### Numerisk inndata snapper uventet til 0
 
-Med hensikt: når du mister fokus på et numerisk felt (trykker andre steder), hvis det er tomt, negativt eller inneholder ikke-numerisk tekst, snapper det til 0. Forhindrer stille ødelagte beregninger fra utilsiktet slettede inndata. Temperaturinndataen er unntatt (den klemmes i stedet til -40/+200).
+Med hensikt: når du mister fokus på et numerisk felt (trykker andre steder), hvis det er tomt, negativt eller inneholder ikke-numerisk tekst, snapper det til 0. Forhindrer stille ødelagte beregninger fra utilsiktet slettede inndata. Temperaturinndataen er unntatt (den klemmes i stedet til -40/+200). Sensorkoordinater (X, Y, Z) er unntatt: de kan være negative.
 
 ### Trenger mer hjelp
 

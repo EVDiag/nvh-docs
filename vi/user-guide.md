@@ -457,12 +457,12 @@ Các điểm đánh dấu được đặt tự động dựa trên hình học �
 
 1. Xác minh bạn đã đăng nhập vào cùng tài khoản cửa hàng mà bạn đã sử dụng để mua
 2. Xác minh việc mua không được hoàn lại hoặc đã hết hạn
-3. Thử gỡ cài đặt và cài đặt lại ứng dụng (việc mua được liên kết với tài khoản cửa hàng của bạn, không phải cài đặt ứng dụng)
+3. Kiểm tra kết nối Internet, rồi nhấn Khôi phục lần nữa. Đừng gỡ cài đặt ứng dụng: việc đó xóa lịch sử và vật liệu tùy chỉnh của bạn
 4. Liên hệ support@evdiag.net nếu tiếp tục
 
 ### Đầu vào số nhảy về 0 bất ngờ
 
-Theo thiết kế: khi bạn rời khỏi trường số (chạm vào nơi khác), nếu nó trống, âm, hoặc chứa văn bản không phải số, nó nhảy về 0. Ngăn chặn các phép tính bị hỏng âm thầm từ các đầu vào bị xóa ngẫu nhiên. Đầu vào nhiệt độ được miễn (thay vào đó giới hạn ở -40/+200).
+Theo thiết kế: khi bạn rời khỏi trường số (chạm vào nơi khác), nếu nó trống, âm, hoặc chứa văn bản không phải số, nó nhảy về 0. Ngăn chặn các phép tính bị hỏng âm thầm từ các đầu vào bị xóa ngẫu nhiên. Đầu vào nhiệt độ được miễn (thay vào đó giới hạn ở -40/+200). Tọa độ cảm biến (X, Y, Z) là ngoại lệ: chúng có thể là số âm.
 
 ### Cần thêm trợ giúp
 

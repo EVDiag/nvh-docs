@@ -457,12 +457,12 @@ Ujistěte se, že používáte záložní soubor generovaný stejnou nebo nověj
 
 1. Ověřte, že jste přihlášeni ke stejnému účtu obchodu, který jste použili k nákupu
 2. Ověřte, že nákup nebyl refundován nebo nevypršel
-3. Zkuste aplikaci odinstalovat a přeinstalovat (nákup je vázán na váš účet obchodu, ne na instalaci aplikace)
+3. Zkontrolujte připojení k internetu a znovu klepněte na obnovení. Aplikaci neodinstalujte: tím se smaže historie i vlastní materiály
 4. Pokud problém přetrvává, kontaktujte support@evdiag.net
 
 ### Číselný vstup se neočekávaně mění na 0
 
-Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200).
+Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200). Souřadnice senzorů (X, Y, Z) jsou výjimkou: mohou být záporné.
 
 ### Potřebuji další pomoc
 

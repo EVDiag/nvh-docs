@@ -464,12 +464,12 @@ Se till att du använder en säkerhetskopia som genererats av samma eller nyare 
 
 1. Verifiera att du är inloggad på samma butikskonto som du använde för att köpa
 2. Verifiera att köpet inte återbetalades eller har gått ut
-3. Försök avinstallera och installera om appen (köpet är knutet till ditt butikskonto, inte appinstallationen)
+3. Kontrollera internetanslutningen och tryck på Återställ igen. Avinstallera inte appen: då raderas din historik och dina egna material
 4. Kontakta support@evdiag.net om det kvarstår
 
 ### Numerisk inmatning hoppar oväntat till 0
 
-Med avsikt: när du lämnar fokus från ett numeriskt fält (trycker någon annanstans), om det är tomt, negativt eller innehåller icke-numerisk text, snappar det till 0. Förhindrar tyst trasiga beräkningar från oavsiktligt rensade ingångar. Temperaturingången är undantagen (den klämmer istället till -40/+200).
+Med avsikt: när du lämnar fokus från ett numeriskt fält (trycker någon annanstans), om det är tomt, negativt eller innehåller icke-numerisk text, snappar det till 0. Förhindrar tyst trasiga beräkningar från oavsiktligt rensade ingångar. Temperaturingången är undantagen (den klämmer istället till -40/+200). Sensorkoordinater (X, Y, Z) är undantagna: de får vara negativa.
 
 ### Behöver mer hjälp
 
@@ -943,12 +943,12 @@ Sørg for at du bruker en sikkerhetskopi generert av samme eller nyere versjon a
 
 1. Verifiser at du er logget på samme butikkonto som du brukte for å kjøpe
 2. Verifiser at kjøpet ikke ble refundert eller har utløpt
-3. Prøv å avinstallere og installere appen på nytt (kjøpet er knyttet til butikkontoen din, ikke app-installasjonen)
+3. Kontroller internettforbindelsen, og trykk på Gjenopprett igjen. Ikke avinstaller appen: da slettes historikken og dine egne materialer
 4. Kontakt support@evdiag.net hvis det vedvarer
 
 ### Numerisk inndata snapper uventet til 0
 
-Med hensikt: når du mister fokus på et numerisk felt (trykker andre steder), hvis det er tomt, negativt eller inneholder ikke-numerisk tekst, snapper det til 0. Forhindrer stille ødelagte beregninger fra utilsiktet slettede inndata. Temperaturinndataen er unntatt (den klemmes i stedet til -40/+200).
+Med hensikt: når du mister fokus på et numerisk felt (trykker andre steder), hvis det er tomt, negativt eller inneholder ikke-numerisk tekst, snapper det til 0. Forhindrer stille ødelagte beregninger fra utilsiktet slettede inndata. Temperaturinndataen er unntatt (den klemmes i stedet til -40/+200). Sensorkoordinater (X, Y, Z) er unntatt: de kan være negative.
 
 ### Trenger mer hjelp
 
@@ -1422,12 +1422,12 @@ Varmista, että käytät varmuuskopiotiedostoa, joka on luotu samalla tai uudemm
 
 1. Vahvista, että olet kirjautunut samalle kauppatilille, jota käytit ostoon
 2. Vahvista, että ostoa ei ole hyvitetty tai vanhentunut
-3. Yritä asentaa ja asentaa sovellus uudelleen (osto on sidottu kauppatililiin, ei sovelluksen asennukseen)
+3. Tarkista internetyhteys ja napauta palautusta uudelleen. Älä poista sovellusta: se poistaa historiasi ja omat materiaalisi
 4. Ota yhteyttä support@evdiag.net, jos ongelma jatkuu
 
 ### Numeerinen syöte hyppää odottamatta 0:aan
 
-Suunnittelulla: kun lopetat fokuksen numeerisesta kentästä (napautat muualta), jos se on tyhjä, negatiivinen tai sisältää ei-numeerista tekstiä, se hyppää 0:aan. Estää hiljaa rikkoutuneet laskelmat vahingossa tyhjennetyistä syötteistä. Lämpötilasyöte on poikkeus (sen sijaan se rajoittuu -40/+200:aan).
+Suunnittelulla: kun lopetat fokuksen numeerisesta kentästä (napautat muualta), jos se on tyhjä, negatiivinen tai sisältää ei-numeerista tekstiä, se hyppää 0:aan. Estää hiljaa rikkoutuneet laskelmat vahingossa tyhjennetyistä syötteistä. Lämpötilasyöte on poikkeus (sen sijaan se rajoittuu -40/+200:aan). Anturien koordinaatit (X, Y, Z) ovat poikkeus: ne voivat olla negatiivisia.
 
 ### Tarvitsen lisää apua
 
@@ -1901,12 +1901,12 @@ Asigură-te că folosești un fișier de backup generat de aceeași sau o versiu
 
 1. Verifică că ești conectat la același cont de magazin pe care l-ai folosit pentru cumpărare
 2. Verifică că cumpărarea nu a fost rambursată sau expirată
-3. Încearcă să dezinstalezi și să reinstalezi aplicația (cumpărarea este legată de contul de magazin, nu de instalarea aplicației)
+3. Verifică conexiunea la internet, apoi atinge din nou Restaurare. Nu dezinstala aplicația: astfel se șterg istoricul și materialele personalizate
 4. Contactează support@evdiag.net dacă persistă
 
 ### Intrarea numerică se schimbă neașteptat la 0
 
-Prin design: când părăsești un câmp numeric (atingi în altă parte), dacă este gol, negativ sau conține text non-numeric, se schimbă la 0. Previne calcule tăcut stricate din intrări șterse accidental. Intrarea de temperatură este exceptată (în schimb se limitează la -40/+200).
+Prin design: când părăsești un câmp numeric (atingi în altă parte), dacă este gol, negativ sau conține text non-numeric, se schimbă la 0. Previne calcule tăcut stricate din intrări șterse accidental. Intrarea de temperatură este exceptată (în schimb se limitează la -40/+200). Coordonatele senzorilor (X, Y, Z) sunt o excepție: pot fi negative.
 
 ### Am nevoie de mai mult ajutor
 
@@ -2380,12 +2380,12 @@ Uygulamanın aynı veya daha yeni bir sürümü tarafından oluşturulan bir yed
 
 1. Satın almak için kullandığınız mağaza hesabıyla aynı hesaba giriş yaptığınızı doğrulayın
 2. Satın almanın iade edilmediğini veya süresinin dolmadığını doğrulayın
-3. Uygulamayı kaldırıp yeniden yüklemeyi deneyin (satın alma, uygulama kurulumuna değil mağaza hesabınıza bağlıdır)
+3. İnternet bağlantınızı kontrol edin, ardından Geri Yükle'ye yeniden dokunun. Uygulamayı kaldırmayın: bu, geçmişinizi ve özel malzemelerinizi siler
 4. Sorun devam ederse support@evdiag.net ile iletişime geçin
 
 ### Sayısal giriş beklenmedik şekilde 0'a geçiyor
 
-Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır).
+Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır). Sensör koordinatları (X, Y, Z) bunun dışındadır: negatif olabilirler.
 
 ### Daha fazla yardıma ihtiyacım var
 

@@ -457,12 +457,12 @@ Assicurati di utilizzare un file di backup generato dalla stessa versione o da u
 
 1. Verifica di essere connesso allo stesso account dello store che hai usato per acquistare
 2. Verifica che l'acquisto non sia stato rimborsato o scaduto
-3. Prova a disinstallare e reinstallare l'app (l'acquisto è legato al tuo account dello store, non all'installazione dell'app)
+3. Controlla la connessione a Internet, poi tocca di nuovo Ripristina. Non disinstallare l'app: così si cancellano la cronologia e i materiali personalizzati
 4. Contatta support@evdiag.net se persiste
 
 ### L'input numerico si imposta a 0 inaspettatamente
 
-Per progettazione: quando perdi il focus su un campo numerico (tocchi altrove), se è vuoto, negativo o contiene testo non numerico, si imposta a 0. Previene calcoli silenziosamente rotti da input accidentalmente cancellati. L'input della temperatura è esente (si limita invece a -40/+200).
+Per progettazione: quando perdi il focus su un campo numerico (tocchi altrove), se è vuoto, negativo o contiene testo non numerico, si imposta a 0. Previene calcoli silenziosamente rotti da input accidentalmente cancellati. L'input della temperatura è esente (si limita invece a -40/+200). Le coordinate dei sensori (X, Y, Z) fanno eccezione: possono essere negative.
 
 ### Hai bisogno di più aiuto
 

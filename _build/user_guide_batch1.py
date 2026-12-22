@@ -466,12 +466,12 @@ Stellen Sie sicher, dass Sie eine Backup-Datei verwenden, die von der gleichen o
 
 1. Überprüfen Sie, dass Sie mit dem gleichen Store-Konto angemeldet sind, mit dem Sie den Kauf getätigt haben
 2. Überprüfen Sie, dass der Kauf nicht erstattet wurde oder abgelaufen ist
-3. Versuchen Sie, die App zu deinstallieren und neu zu installieren (der Kauf ist an Ihr Store-Konto gebunden, nicht an die App-Installation)
+3. Prüfen Sie Ihre Internetverbindung und tippen Sie erneut auf Wiederherstellen. Deinstallieren Sie die App nicht: Dabei gehen Ihr Verlauf und Ihre eigenen Materialien verloren
 4. Kontaktieren Sie support@evdiag.net, falls es weiterhin besteht
 
 ### Numerische Eingabe springt unerwartet auf 0
 
-Beabsichtigt: Wenn Sie ein numerisches Feld verlassen (woanders tippen) und es leer, negativ oder nicht-numerischer Text ist, springt es auf 0. Verhindert stillschweigend defekte Berechnungen durch versehentlich gelöschte Eingaben. Die Temperatureingabe ist ausgenommen (sie klemmt stattdessen auf -40/+200).
+Beabsichtigt: Wenn Sie ein numerisches Feld verlassen (woanders tippen) und es leer, negativ oder nicht-numerischer Text ist, springt es auf 0. Verhindert stillschweigend defekte Berechnungen durch versehentlich gelöschte Eingaben. Die Temperatureingabe ist ausgenommen (sie klemmt stattdessen auf -40/+200). Für Sensorkoordinaten (X, Y, Z) gilt das nicht: Sie dürfen negativ sein.
 
 ### Brauche mehr Hilfe
 
@@ -945,12 +945,12 @@ Asegúrese de utilizar un archivo de backup generado por la misma versión o una
 
 1. Verifique que está conectado con la misma cuenta de tienda que utilizó para comprar
 2. Verifique que la compra no fue reembolsada o ha expirado
-3. Intente desinstalar y reinstalar la aplicación (la compra está vinculada a su cuenta de tienda, no a la instalación de la aplicación)
+3. Compruebe su conexión a Internet y vuelva a tocar Restaurar. No desinstale la aplicación: eso borra su historial y sus materiales personalizados
 4. Contacte support@evdiag.net si persiste
 
 ### La entrada numérica se ajusta a 0 inesperadamente
 
-Por diseño: cuando desenfoca un campo numérico (toca en otro lugar), si está vacío, es negativo o contiene texto no numérico, se ajusta a 0. Evita cálculos silenciosamente rotos por entradas accidentalmente borradas. La entrada de temperatura está exenta (en su lugar, se limita a -40/+200).
+Por diseño: cuando desenfoca un campo numérico (toca en otro lugar), si está vacío, es negativo o contiene texto no numérico, se ajusta a 0. Evita cálculos silenciosamente rotos por entradas accidentalmente borradas. La entrada de temperatura está exenta (en su lugar, se limita a -40/+200). Las coordenadas de los sensores (X, Y, Z) son distintas: pueden ser negativas.
 
 ### Necesita más ayuda
 
@@ -1424,12 +1424,12 @@ Assurez-vous d'utiliser un fichier de sauvegarde généré par la même version 
 
 1. Vérifiez que vous êtes connecté au même compte de boutique que vous avez utilisé pour acheter
 2. Vérifiez que l'achat n'a pas été remboursé ou n'a pas expiré
-3. Essayez de désinstaller et réinstaller l'application (l'achat est lié à votre compte de boutique, pas à l'installation de l'application)
+3. Vérifiez votre connexion Internet, puis touchez à nouveau Restaurer. Ne désinstallez pas l'application : cela supprime votre historique et vos matériaux personnalisés
 4. Contactez support@evdiag.net si cela persiste
 
 ### L'entrée numérique se réinitialise à 0 de manière inattendue
 
-Par conception : quand vous quittez un champ numérique (touchez ailleurs), s'il est vide, négatif ou contient du texte non numérique, il se réinitialise à 0. Empêche les calculs silencieusement cassés à partir d'entrées accidentellement effacées. L'entrée de température est exemptée (elle se limite à -40/+200 à la place).
+Par conception : quand vous quittez un champ numérique (touchez ailleurs), s'il est vide, négatif ou contient du texte non numérique, il se réinitialise à 0. Empêche les calculs silencieusement cassés à partir d'entrées accidentellement effacées. L'entrée de température est exemptée (elle se limite à -40/+200 à la place). Les coordonnées des capteurs (X, Y, Z) font exception : elles peuvent être négatives.
 
 ### Besoin de plus d'aide
 
@@ -1903,12 +1903,12 @@ Assicurati di utilizzare un file di backup generato dalla stessa versione o da u
 
 1. Verifica di essere connesso allo stesso account dello store che hai usato per acquistare
 2. Verifica che l'acquisto non sia stato rimborsato o scaduto
-3. Prova a disinstallare e reinstallare l'app (l'acquisto è legato al tuo account dello store, non all'installazione dell'app)
+3. Controlla la connessione a Internet, poi tocca di nuovo Ripristina. Non disinstallare l'app: così si cancellano la cronologia e i materiali personalizzati
 4. Contatta support@evdiag.net se persiste
 
 ### L'input numerico si imposta a 0 inaspettatamente
 
-Per progettazione: quando perdi il focus su un campo numerico (tocchi altrove), se è vuoto, negativo o contiene testo non numerico, si imposta a 0. Previene calcoli silenziosamente rotti da input accidentalmente cancellati. L'input della temperatura è esente (si limita invece a -40/+200).
+Per progettazione: quando perdi il focus su un campo numerico (tocchi altrove), se è vuoto, negativo o contiene testo non numerico, si imposta a 0. Previene calcoli silenziosamente rotti da input accidentalmente cancellati. L'input della temperatura è esente (si limita invece a -40/+200). Le coordinate dei sensori (X, Y, Z) fanno eccezione: possono essere negative.
 
 ### Hai bisogno di più aiuto
 

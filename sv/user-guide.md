@@ -457,12 +457,12 @@ Se till att du använder en säkerhetskopia som genererats av samma eller nyare 
 
 1. Verifiera att du är inloggad på samma butikskonto som du använde för att köpa
 2. Verifiera att köpet inte återbetalades eller har gått ut
-3. Försök avinstallera och installera om appen (köpet är knutet till ditt butikskonto, inte appinstallationen)
+3. Kontrollera internetanslutningen och tryck på Återställ igen. Avinstallera inte appen: då raderas din historik och dina egna material
 4. Kontakta support@evdiag.net om det kvarstår
 
 ### Numerisk inmatning hoppar oväntat till 0
 
-Med avsikt: när du lämnar fokus från ett numeriskt fält (trycker någon annanstans), om det är tomt, negativt eller innehåller icke-numerisk text, snappar det till 0. Förhindrar tyst trasiga beräkningar från oavsiktligt rensade ingångar. Temperaturingången är undantagen (den klämmer istället till -40/+200).
+Med avsikt: när du lämnar fokus från ett numeriskt fält (trycker någon annanstans), om det är tomt, negativt eller innehåller icke-numerisk text, snappar det till 0. Förhindrar tyst trasiga beräkningar från oavsiktligt rensade ingångar. Temperaturingången är undantagen (den klämmer istället till -40/+200). Sensorkoordinater (X, Y, Z) är undantagna: de får vara negativa.
 
 ### Behöver mer hjälp
 
