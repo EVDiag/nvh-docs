@@ -457,12 +457,12 @@ Uygulamanın aynı veya daha yeni bir sürümü tarafından oluşturulan bir yed
 
 1. Satın almak için kullandığınız mağaza hesabıyla aynı hesaba giriş yaptığınızı doğrulayın
 2. Satın almanın iade edilmediğini veya süresinin dolmadığını doğrulayın
-3. Uygulamayı kaldırıp yeniden yüklemeyi deneyin (satın alma, uygulama kurulumuna değil mağaza hesabınıza bağlıdır)
+3. İnternet bağlantınızı kontrol edin, ardından Geri Yükle'ye yeniden dokunun. Uygulamayı kaldırmayın: bu, geçmişinizi ve özel malzemelerinizi siler
 4. Sorun devam ederse support@evdiag.net ile iletişime geçin
 
 ### Sayısal giriş beklenmedik şekilde 0'a geçiyor
 
-Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır).
+Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır). Sensör koordinatları (X, Y, Z) bunun dışındadır: negatif olabilirler.
 
 ### Daha fazla yardıma ihtiyacım var
 

@@ -457,12 +457,12 @@ Certifique-se de que está usando um arquivo de backup gerado pela mesma versão
 
 1. Verifique se você está conectado à mesma conta da loja que usou para comprar
 2. Verifique se a compra não foi reembolsada ou expirou
-3. Tente desinstalar e reinstalar o aplicativo (a compra está vinculada à sua conta da loja, não à instalação do aplicativo)
+3. Verifique sua conexão com a internet e toque em Restaurar novamente. Não desinstale o aplicativo: isso apaga seu histórico e seus materiais personalizados
 4. Contate support@evdiag.net se persistir
 
 ### Entrada numérica salta para 0 inesperadamente
 
-Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200).
+Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200). As coordenadas dos sensores (X, Y, Z) são exceção: podem ser negativas.
 
 ### Precisa de mais ajuda
 

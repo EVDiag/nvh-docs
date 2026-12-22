@@ -457,12 +457,12 @@ Pastikan anda menggunakan fail sandaran yang dijana oleh versi aplikasi yang sam
 
 1. Sahkan anda log masuk ke akaun kedai yang sama yang anda gunakan untuk membeli
 2. Sahkan pembelian tidak dikembalikan atau tamat tempoh
-3. Cuba nyahpasang dan pasang semula aplikasi (pembelian terikat dengan akaun kedai anda, bukan pemasangan aplikasi)
+3. Semak sambungan internet anda, kemudian ketik Pulihkan sekali lagi. Jangan nyahpasang aplikasi: tindakan itu memadamkan sejarah dan bahan tersuai anda
 4. Hubungi support@evdiag.net jika ia berterusan
 
 ### Input berangka melompat ke 0 secara tidak dijangka
 
-Mengikut reka bentuk: apabila anda menanggalkan fokus daripada medan berangka (ketik di tempat lain), jika ia kosong, negatif, atau mengandungi teks bukan berangka, ia melompat ke 0. Mencegah pengiraan yang rosak secara senyap daripada input yang dipadamkan secara tidak sengaja. Input suhu dikecualikan (sebaliknya ia dipaksa ke -40/+200).
+Mengikut reka bentuk: apabila anda menanggalkan fokus daripada medan berangka (ketik di tempat lain), jika ia kosong, negatif, atau mengandungi teks bukan berangka, ia melompat ke 0. Mencegah pengiraan yang rosak secara senyap daripada input yang dipadamkan secara tidak sengaja. Input suhu dikecualikan (sebaliknya ia dipaksa ke -40/+200). Koordinat sensor (X, Y, Z) ialah pengecualian: nilainya boleh negatif.
 
 ### Perlu lebih banyak bantuan
 

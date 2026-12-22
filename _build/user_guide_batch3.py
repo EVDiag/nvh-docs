@@ -464,12 +464,12 @@ Ujistěte se, že používáte záložní soubor generovaný stejnou nebo nověj
 
 1. Ověřte, že jste přihlášeni ke stejnému účtu obchodu, který jste použili k nákupu
 2. Ověřte, že nákup nebyl refundován nebo nevypršel
-3. Zkuste aplikaci odinstalovat a přeinstalovat (nákup je vázán na váš účet obchodu, ne na instalaci aplikace)
+3. Zkontrolujte připojení k internetu a znovu klepněte na obnovení. Aplikaci neodinstalujte: tím se smaže historie i vlastní materiály
 4. Pokud problém přetrvává, kontaktujte support@evdiag.net
 
 ### Číselný vstup se neočekávaně mění na 0
 
-Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200).
+Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200). Souřadnice senzorů (X, Y, Z) jsou výjimkou: mohou být záporné.
 
 ### Potřebuji další pomoc
 
@@ -943,12 +943,12 @@ Uistite sa, že používate záložný súbor generovaný rovnakou alebo novšou
 
 1. Overte, že ste prihlásený k rovnakému účtu obchodu, ktorý ste použili na nákup
 2. Overte, že nákup nebol refundovaný alebo nevypršal
-3. Skúste aplikáciu odinštalovať a preinštalovať (nákup je viazaný na váš účet obchodu, nie na inštaláciu aplikácie)
+3. Skontrolujte pripojenie k internetu a znova ťuknite na obnovenie. Aplikáciu neodinštalujte: tým sa vymaže história aj vlastné materiály
 4. Ak problém pretrváva, kontaktujte support@evdiag.net
 
 ### Číselný vstup sa neočakávane mení na 0
 
-Zámerne: keď opustíte číselné pole (klepnete inde) a je prázdne, záporné alebo obsahuje nečíselný text, prepne sa na 0. Zabraňuje tichým rozbitým výpočtom z náhodne vymazaných vstupov. Vstup teploty je výnimkou (namiesto toho sa obmedzí na -40/+200).
+Zámerne: keď opustíte číselné pole (klepnete inde) a je prázdne, záporné alebo obsahuje nečíselný text, prepne sa na 0. Zabraňuje tichým rozbitým výpočtom z náhodne vymazaných vstupov. Vstup teploty je výnimkou (namiesto toho sa obmedzí na -40/+200). Súradnice senzorov (X, Y, Z) sú výnimkou: môžu byť záporné.
 
 ### Potrebujem ďalšiu pomoc
 
@@ -1422,12 +1422,12 @@ Győződjön meg arról, hogy ugyanaz vagy újabb verziójú alkalmazás által 
 
 1. Ellenőrizze, hogy ugyanahhoz az áruházi fiókhoz csatlakozott, amelyet a vásárláskor használt
 2. Ellenőrizze, hogy a vásárlást nem térítették vissza vagy nem járt le
-3. Próbálja meg eltávolítani és újratelepíteni az alkalmazást (a vásárlás az áruházi fiókjához van kötve, nem az alkalmazás telepítéséhez)
+3. Ellenőrizze az internetkapcsolatot, majd koppintson újra a visszaállításra. Ne távolítsa el az alkalmazást: azzal törlődnek az előzmények és az egyéni anyagok
 4. Ha a probléma továbbra is fennáll, vegye fel a kapcsolatot a support@evdiag.net címmel
 
 ### A numerikus bemenet váratlanul 0-ra ugrik
 
-Tervezés szerint: amikor elhagy egy számmezőt (máshová koppint), ha üres, negatív vagy nem-numerikus szöveget tartalmaz, 0-ra ugrik. Megakadályozza a csendben megsérült számításokat a véletlenül törölt bemenetekből. A hőmérséklet bemenet kivétel (helyette -40/+200-ra korlátozódik).
+Tervezés szerint: amikor elhagy egy számmezőt (máshová koppint), ha üres, negatív vagy nem-numerikus szöveget tartalmaz, 0-ra ugrik. Megakadályozza a csendben megsérült számításokat a véletlenül törölt bemenetekből. A hőmérséklet bemenet kivétel (helyette -40/+200-ra korlátozódik). Az érzékelők koordinátái (X, Y, Z) kivételek: lehetnek negatívak.
 
 ### Több segítségre van szüksége
 
@@ -1901,12 +1901,12 @@ Provjerite koristite li datoteku sigurnosne kopije generiranu istom ili novijom 
 
 1. Provjerite jeste li prijavljeni na isti račun trgovine koji ste koristili za kupnju
 2. Provjerite da kupnja nije vraćena ili istekla
-3. Pokušajte deinstalirati i ponovno instalirati aplikaciju (kupnja je vezana uz vaš račun trgovine, a ne uz instalaciju aplikacije)
+3. Provjerite internetsku vezu, a zatim ponovno dodirnite vraćanje kupnje. Nemojte deinstalirati aplikaciju: time se brišu povijest i vlastiti materijali
 4. Kontaktirajte support@evdiag.net ako problem traje
 
 ### Numerički unos neočekivano se postavlja na 0
 
-Po dizajnu: kada izađete iz numeričkog polja (dodirnete drugdje), ako je prazno, negativno ili sadrži ne-numerički tekst, postavlja se na 0. Sprječava tiho slomljene izračune iz slučajno obrisanih unosa. Unos temperature je izuzet (umjesto toga ograničava se na -40/+200).
+Po dizajnu: kada izađete iz numeričkog polja (dodirnete drugdje), ako je prazno, negativno ili sadrži ne-numerički tekst, postavlja se na 0. Sprječava tiho slomljene izračune iz slučajno obrisanih unosa. Unos temperature je izuzet (umjesto toga ograničava se na -40/+200). Koordinate senzora (X, Y, Z) su iznimka: mogu biti negativne.
 
 ### Trebam više pomoći
 
@@ -2380,12 +2380,12 @@ NVH Source Locator използва **freemium модел с заключени 
 
 1. Проверете, че сте влезли в същия акаунт на магазина, който сте използвали за покупката
 2. Проверете, че покупката не е била възстановена или не е изтекла
-3. Опитайте да деинсталирате и преинсталирате приложението (покупката е свързана с вашия акаунт в магазина, не с инсталирането на приложението)
+3. Проверете интернет връзката си и отново докоснете възстановяването. Не деинсталирайте приложението: това изтрива историята и собствените ви материали
 4. Свържете се с support@evdiag.net, ако проблемът продължи
 
 ### Числовият вход неочаквано се променя на 0
 
-По дизайн: когато напуснете числово поле (докоснете другаде), ако е празно, отрицателно или съдържа нечислов текст, то се променя на 0. Предотвратява тихо счупени изчисления от случайно изчистени входове. Входът за температура е освободен (вместо това се ограничава до -40/+200).
+По дизайн: когато напуснете числово поле (докоснете другаде), ако е празно, отрицателно или съдържа нечислов текст, то се променя на 0. Предотвратява тихо счупени изчисления от случайно изчистени входове. Входът за температура е освободен (вместо това се ограничава до -40/+200). Координатите на сензорите (X, Y, Z) са изключение: те могат да бъдат отрицателни.
 
 ### Нуждая се от повече помощ
 

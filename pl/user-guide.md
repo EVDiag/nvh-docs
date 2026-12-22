@@ -457,12 +457,12 @@ Upewnij się, że używasz pliku kopii zapasowej wygenerowanego przez tę samą 
 
 1. Zweryfikuj, że jesteś zalogowany na to samo konto sklepu, z którego dokonano zakupu
 2. Zweryfikuj, że zakup nie został zwrócony lub nie wygasł
-3. Spróbuj odinstalować i ponownie zainstalować aplikację (zakup jest powiązany z kontem sklepu, a nie z instalacją aplikacji)
+3. Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały
 4. Skontaktuj się z support@evdiag.net, jeśli problem nie ustąpi
 
 ### Wejście numeryczne nieoczekiwanie przeskakuje do 0
 
-Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200).
+Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200). Współrzędne czujników (X, Y, Z) są wyjątkiem: mogą być ujemne.
 
 ### Potrzebuję więcej pomocy
 
