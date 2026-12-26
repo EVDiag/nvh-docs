@@ -145,7 +145,7 @@ Für jedes Paar (A–B und A–C) geben Sie ein:
 
 ### Ergebnis ablesen
 
-Die App zeigt die Quellposition als X-, Y-Koordinaten relativ zum Sensor A (Sensor A im Ursprung, Sensor B auf der X-Achse). Die Visualisierung zeigt alle drei Sensoren und die Quellposition.
+Die App zeigt, wie weit die Quelle von jedem Sensor (A, B und C) entfernt ist, und die Karte zeigt, wo sie liegt. Passen zwei Positionen gleich gut zu den Messwerten, zeigt die App beide. Messen Sie mit **4-Sen+**, um herauszufinden, welche stimmt.
 
 ![Dreiecksergebnis](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Die Schallgeschwindigkeit in Materialien ändert sich mit der Temperatur. Im aut
 - Ein Toast bestätigt: *„Aluminium angewendet (6.284 m/s @ 60 °C) — N Paar(e) aktualisiert"*
 - Der Hinweis „Nächstes Material" vergleicht mit temperaturangepassten Geschwindigkeiten
 - Gespeicherte Verlaufseinträge zeichnen die aktive Temperatur auf
-- Berichte enthalten eine Fußzeile: *„Referenztemperatur: 60 °C, Kompensation angewendet"*
+- Berichte zeigen die Referenztemperatur, wenn sie nicht 20 °C beträgt
 
 ### Zurücksetzen beim App-Start
 
@@ -263,7 +263,7 @@ Die meisten nicht-metallischen Materialien haben keine zuverlässigen veröffent
 
 ## Fotoannotation {#photo-annotation}
 
-Nach einer erfolgreichen Berechnung tippen Sie auf die Schaltfläche **📷 Foto annotieren**, um Sensor- und Quellenmarkierungen über ein Foto Ihres Aufbaus zu legen.
+Nach einer erfolgreichen Berechnung tippen Sie auf die Schaltfläche **📷 Foto annotieren**, um Sensor- und Quellenmarkierungen über ein Foto Ihres Aufbaus zu legen. Fotos lassen sich in allen Modi annotieren, außer in 3D und 3D+.
 
 ![Fotoannotation](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Nach einer erfolgreichen Berechnung tippen Sie auf die Schaltfläche **📷 Foto
 1. Tippen Sie auf **Foto annotieren** — die Systemkamera öffnet sich
 2. Machen Sie ein Foto Ihrer Sensorplatzierung
 3. Die App lädt das Foto in die Annotationsüberlagerung
-4. Sensormarkierungen (A, B, C, D, E, F je nach Bedarf — bis zu 6 Sensoren) und die Quellenmarkierung werden basierend auf Ihrer Berechnung automatisch platziert
+4. Sensormarkierungen (A, B, C, D) und die Quellenmarkierung werden basierend auf Ihrer Berechnung automatisch platziert
 5. Ziehen Sie eine beliebige Markierung, um die Position fein abzustimmen. Während Sie anpassen, wird die Quellposition aus den korrigierten Sensorpositionen neu berechnet
 6. Tippen Sie auf **Speichern**, um zu behalten, oder **Erneut aufnehmen**, um es erneut zu versuchen
 
@@ -295,7 +295,7 @@ Tippen Sie auf die Schaltfläche **Ergebnis drucken** auf einem beliebigen Ergeb
 - Schlussfolgerungstext
 - Visualisierung (Geometriediagramm)
 - Annotiertes Foto (falls aufgenommen)
-- Temperatur-Fußzeile (wenn Kompensation aktiv war)
+- Referenztemperatur (wenn sie nicht 20 °C beträgt)
 - Seitenzahl und Credit-Zeile
 
 ### Ausgabeformat
@@ -321,7 +321,7 @@ Einstellungen → **Backup** → tippen Sie auf „Backup-Datei speichern". Die 
 
 Einstellungen → **Wiederherstellen** → wählen Sie die Backup-Datei aus dem Speicher Ihres Telefons. Die App importiert benutzerdefinierte Materialien, Favoriten, den Verlauf und die Einstellungen.
 
-⚠️ **Wiederherstellung ersetzt Ihre aktuellen Daten.** Wenn Sie wichtige Messungen auf dem aktuellen Gerät haben, sichern Sie diese zuerst, bevor Sie aus einem anderen Backup wiederherstellen.
+**Wiederherstellen ergänzt nur, was fehlt.** Alles, was schon auf diesem Gerät ist, bleibt unverändert.
 
 ---
 
@@ -335,7 +335,7 @@ Zugriff über das ⚙-Zahnradsymbol in der oberen rechten Ecke. Die Einstellunge
 |---|---|
 | **Auf Pro upgraden** | Pro-Funktionen kaufen oder mehr darüber erfahren ($19,99) |
 | **Sprache** | App-Anzeigesprache (30 unterstützt) |
-| **Theme** | Hell, Dunkel oder Auto (System folgen) |
+| **Theme** | Hell oder dunkel: Schaltfläche oben rechts neben ⚙ |
 | **Distanzeinheit** | cm oder Zoll |
 | **Referenztemperatur** | Aktive Temperatur für die Kompensation, -40 bis +200 °C |
 | **Berichtskopfzeile** | Benutzerdefinierter Text oben in generierten Berichten |
@@ -357,12 +357,8 @@ NVH Source Locator verwendet ein **Feature-gesperrtes Freemium-Modell**:
 Pro-erforderliche Felder sind verteilt auf:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D- und 3D+-Modi
-- Backup und Wiederherstellung
-- PDF-Berichte
-- Benutzerdefinierte Materialien
-- Fotoannotation
 
-Ein kostenloser Benutzer kann jede Registerkarte ÖFFNEN und die Oberfläche SEHEN. Er kann nur keine Werte in die Pro-gesperrten Eingabefelder eingeben.
+Berichte, Backup, eigene Materialien und Fotoannotation sind kostenlos. Ein kostenloser Benutzer kann jede Registerkarte ÖFFNEN und die Oberfläche SEHEN. Er kann nur keine Werte in die Pro-gesperrten Eingabefelder eingeben.
 
 ![Pro-gesperrtes Feld](../screenshots/11-pro-locked-field.png)
 

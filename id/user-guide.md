@@ -145,7 +145,7 @@ Untuk setiap pasangan (A–B dan A–C), masukkan:
 
 ### Baca hasilnya
 
-Aplikasi menampilkan posisi sumber sebagai koordinat X, Y relatif terhadap sensor A (sensor A di asal, sensor B di sumbu X). Visualisasi menunjukkan ketiga sensor dan lokasi sumber.
+Aplikasi menampilkan seberapa jauh sumber dari setiap sensor (A, B, dan C), dan peta menampilkan letaknya. Jika dua posisi sama-sama cocok dengan pengukuran, aplikasi menampilkan keduanya. Ukur dengan **4-Sen+** untuk mengetahui mana yang benar.
 
 ![Hasil segitiga](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Buka Pengaturan (ikon ⚙) → Suhu referensi. Masukkan suhu lingkungan pengujia
 - Toast mengonfirmasi: *"Aluminium diterapkan (6.284 m/s @ 60 °C) — N pasangan diperbarui"*
 - Petunjuk "Material terdekat" membandingkan dengan kecepatan yang disesuaikan dengan suhu
 - Entri riwayat tersimpan mencatat suhu aktif
-- Laporan menyertakan baris footer: *"Suhu referensi: 60 °C, kompensasi diterapkan"*
+- Laporan menampilkan suhu referensi jika bukan 20 °C
 
 ### Reset saat aplikasi diluncurkan
 
@@ -263,7 +263,7 @@ Sebagian besar material non-logam tidak memiliki koefisien suhu yang dipublikasi
 
 ## Anotasi foto {#photo-annotation}
 
-Setelah perhitungan yang berhasil, ketuk tombol **📷 Anotasi foto** untuk menumpangkan penanda sensor dan sumber pada foto pengaturan Anda.
+Setelah perhitungan yang berhasil, ketuk tombol **📷 Anotasi foto** untuk menumpangkan penanda sensor dan sumber pada foto pengaturan Anda. Anotasi foto tersedia di semua mode kecuali 3D dan 3D+.
 
 ![Anotasi foto](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Setelah perhitungan yang berhasil, ketuk tombol **📷 Anotasi foto** untuk menu
 1. Ketuk **Anotasi foto** — kamera sistem terbuka
 2. Ambil foto penempatan sensor Anda
 3. Aplikasi memuat foto ke dalam overlay anotasi
-4. Penanda sensor (A, B, C, D, E, F sesuai berlaku — hingga 6 sensor) dan penanda sumber ditempatkan secara otomatis berdasarkan perhitungan Anda
+4. Penanda sensor (A, B, C, D) dan penanda sumber ditempatkan secara otomatis berdasarkan perhitungan Anda
 5. Seret penanda apa pun untuk menyesuaikan posisi. Saat Anda menyesuaikan, posisi sumber dihitung ulang dari posisi sensor yang dikoreksi
 6. Ketuk **Simpan** untuk menyimpan, atau **Ambil ulang** untuk mencoba lagi
 
@@ -295,7 +295,7 @@ Ketuk tombol **Cetak hasil** pada layar hasil apa pun untuk menghasilkan laporan
 - Teks kesimpulan
 - Visualisasi (plot geometri)
 - Foto beranotasi (jika Anda mengambilnya)
-- Baris footer suhu (jika kompensasi aktif)
+- Suhu referensi (jika bukan 20 °C)
 - Nomor halaman dan baris kredit
 
 ### Format output
@@ -321,7 +321,7 @@ Pengaturan → **Cadangan** → ketuk "Simpan file cadangan". Aplikasi menghasil
 
 Pengaturan → **Pemulihan** → pilih file cadangan dari penyimpanan ponsel Anda. Aplikasi mengimpor material kustom, favorit, riwayat, dan pengaturan.
 
-⚠️ **Pemulihan menggantikan data Anda saat ini.** Jika Anda memiliki pengukuran penting di perangkat saat ini, cadangkan terlebih dahulu sebelum memulihkan dari cadangan yang berbeda.
+**Pemulihan hanya menambahkan yang belum ada.** Semua yang sudah ada di perangkat ini tetap seperti semula.
 
 ---
 
@@ -335,7 +335,7 @@ Diakses melalui ikon roda gigi ⚙ di sudut kanan atas. Pengaturan adalah modal,
 |---|---|
 | **Tingkatkan ke Pro** | Beli atau pelajari tentang fitur Pro ($19,99) |
 | **Bahasa** | Bahasa tampilan aplikasi (30 didukung) |
-| **Tema** | Terang, Gelap, atau Otomatis (ikuti sistem) |
+| **Tema** | Terang atau gelap: tombol di kanan atas, di sebelah ⚙ |
 | **Satuan jarak** | cm atau inci |
 | **Suhu referensi** | Suhu aktif untuk kompensasi, -40 hingga +200 °C |
 | **Header laporan** | Teks khusus di bagian atas laporan yang dihasilkan |
@@ -357,12 +357,8 @@ NVH Source Locator menggunakan **model freemium dengan kunci fitur**:
 Bidang yang memerlukan Pro tersebar di:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Mode 3D dan 3D+
-- Cadangan dan Pemulihan
-- Laporan PDF
-- Material kustom
-- Anotasi foto
 
-Pengguna gratis dapat MEMBUKA tab apa pun dan MELIHAT antarmuka. Mereka hanya tidak dapat memasukkan nilai ke dalam bidang input yang dikunci Pro.
+Laporan, pencadangan, material kustom, dan anotasi foto gratis. Pengguna gratis dapat MEMBUKA tab apa pun dan MELIHAT antarmuka. Mereka hanya tidak dapat memasukkan nilai ke dalam bidang input yang dikunci Pro.
 
 ![Bidang yang dikunci Pro](../screenshots/11-pro-locked-field.png)
 

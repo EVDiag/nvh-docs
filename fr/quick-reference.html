@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y sur une surface</td>
+<td>Distances depuis A, B et C</td>
 <td>Oui</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y avec LSQ sur 3 paires</td>
+<td>Distances depuis A, B et C (LSQ: A–B, A–C, B–C)</td>
 <td>Oui</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="modele-pro">Modèle Pro</h2>
-<p><strong>Freemium avec verrouillage par fonctionnalité</strong> (19,99 $) :
-- Gratuit : onglet 2-Sensor entièrement fonctionnel, sans limites
-- Pro : Autres onglets accessibles mais avec des <strong>champs verrouillés (cadenas doré)</strong> qui affichent la paywall au toucher</p>
-<p>Pro débloque : 3-Sensor jusqu'à 3D+, matériaux personnalisés, sauvegarde/restauration, rapports PDF, annotation de photos.</p>
+<p><strong>Freemium avec verrouillage par fonctionnalité</strong> (19,99 $) :</p>
+<ul>
+<li>Gratuit : onglet 2-Sensor entièrement fonctionnel, sans limites</li>
+<li>Pro : Autres onglets accessibles mais avec des <strong>champs verrouillés (cadenas doré)</strong> qui affichent la paywall au toucher</li>
+</ul>
+<p>Pro débloque : 3-Sensor jusqu'à 3D+. Les rapports, la sauvegarde, vos propres matériaux et l'annotation de photos sont gratuits.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="rapports-et-sauvegarde">Rapports et sauvegarde</h2>
-<p>Bouton <strong>Imprimer le résultat</strong> sur n'importe quel écran de résultats → PDF avec en-tête, entrées, résultat, visualisation, photo (si prise) et pied de page de température (lorsque la compensation est active).</p>
+<p>Bouton <strong>Imprimer le résultat</strong> sur n'importe quel écran de résultats → PDF avec en-tête, entrées, résultat, visualisation, photo (si prise) et température de référence (si elle n'est pas de 20 °C).</p>
 <p>Personnalisez l'en-tête dans Paramètres → En-tête de rapport.</p>
 <p><strong>Sauvegarde</strong> : Paramètres → Sauvegarde → partager vers le cloud/courriel.<br />
 <strong>Restaurer</strong> : Paramètres → Restaurer → sélectionnez le fichier de sauvegarde.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Résultat hors plage ?</strong> Vérifiez le signe de <code>tEvent</code> / Premier capteur / espacement des capteurs</li>
 <li><strong>Matériau le plus proche incorrect ?</strong> La température de référence a probablement été définie accidentellement — vérifiez les paramètres</li>
-<li><strong>Échec de la restauration de l'achat ?</strong> Vérifiez le même compte de magasin ; réinstallez si cela persiste</li>
+<li><strong>Échec de la restauration de l'achat ?</strong> Vérifiez le même compte de magasin . Vérifiez votre connexion Internet, puis touchez à nouveau Restaurer. Ne désinstallez pas l'application : cela supprime votre historique et vos matériaux personnalisés</li>
 <li><strong>Champ mis à 0 ?</strong> Les entrées vides/négatives se mettent automatiquement à 0 à la perte de focus — saisissez à nouveau la valeur</li>
 <li><strong>Boutons d'incrémentation manquants ?</strong> Ils apparaissent à côté des champs avec <code>data-step</code> — redémarrez l'application s'ils manquent</li>
 <li><strong>Avertissement de température obsolète ?</strong> Se réinitialise à 20 à chaque lancement — définissez à nouveau pour cette session</li>

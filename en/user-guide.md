@@ -145,7 +145,7 @@ For each pair (A–B and A–C), enter:
 
 ### Read the result
 
-The app shows the source position as X, Y coordinates relative to sensor A (sensor A at origin, sensor B on the X-axis). The visualization shows all three sensors and the source location.
+The app shows how far the source is from each sensor (A, B and C), and the map shows where it is. If two positions fit the measurements equally well, the app shows both. Measure with **4-Sen+** to find out which one is right.
 
 ![Triangle result](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Open Settings (⚙ icon) → Reference temperature. Enter your test environment'
 - A toast confirms: *"Aluminium applied (6,284 m/s @ 60 °C) — N pair(s) updated"*
 - The "Closest material" hint compares against temperature-adjusted speeds
 - Saved history entries record the active temperature
-- Reports include a footer line: *"Reference temperature: 60 °C, compensation applied"*
+- Reports show the reference temperature if it is not 20 °C
 
 ### Reset on app launch
 
@@ -263,7 +263,7 @@ Most non-metal materials don't have reliable published temperature coefficients.
 
 ## Photo annotation {#photo-annotation}
 
-After a successful calculation, tap the **📷 Annotate photo** button to overlay sensor and source markers on a photo of your setup.
+After a successful calculation, tap the **📷 Annotate photo** button to overlay sensor and source markers on a photo of your setup. Photo annotation is available in every mode except 3D and 3D+.
 
 ![Photo annotation](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ After a successful calculation, tap the **📷 Annotate photo** button to overla
 1. Tap **Annotate photo** — the system camera opens
 2. Take a photo of your sensor placement
 3. The app loads the photo into the annotation overlay
-4. Sensor markers (A, B, C, D, E, F as applicable — up to 6 sensors) and the source marker auto-place based on your calculation
+4. Sensor markers (A, B, C, D) and the source marker auto-place based on your calculation
 5. Drag any marker to fine-tune positioning. As you adjust, the source position recomputes from the corrected sensor positions
 6. Tap **Save** to keep, or **Retake** to try again
 
@@ -295,7 +295,7 @@ Tap the **Print result** button on any result screen to generate a formatted rep
 - Conclusion text
 - Visualization (geometry plot)
 - Annotated photo (if you took one)
-- Temperature footer line (if compensation was active)
+- Reference temperature (if it is not 20 °C)
 - Page number and credit line
 
 ### Output format
@@ -321,7 +321,7 @@ Settings → **Backup** → tap "Save backup file." The app generates a JSON fil
 
 Settings → **Restore** → pick the backup file from your phone's storage. The app imports custom materials, favorites, history, and settings.
 
-⚠️ **Restore replaces your current data.** If you have important measurements on the current device, back them up first before restoring from a different backup.
+**Restore only adds what is missing.** Everything that is already on this device stays as it is.
 
 ---
 
@@ -335,7 +335,7 @@ Access via the ⚙ gear icon in the top-right corner. Settings is a modal, not a
 |---|---|
 | **Upgrade to Pro** | Buy or learn about Pro features ($19.99) |
 | **Language** | App display language (30 supported) |
-| **Theme** | Light, Dark, or Auto (follow system) |
+| **Theme** | Light or dark: button at the top right, next to ⚙ |
 | **Distance unit** | cm or inches |
 | **Reference temperature** | Active temperature for compensation, -40 to +200 °C |
 | **Report header** | Custom text at the top of generated reports |
@@ -357,12 +357,8 @@ NVH Source Locator uses a **feature-locked freemium model**:
 Pro-required fields are scattered across:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D and 3D+ modes
-- Backup and Restore
-- PDF reports
-- Custom materials
-- Photo annotation
 
-A free user can OPEN any tab and SEE the interface. They just can't enter values into the Pro-locked input fields.
+Reports, backup, own materials and photo annotation are free. A free user can OPEN any tab and SEE the interface. They just can't enter values into the Pro-locked input fields.
 
 ![Pro-locked field](../screenshots/11-pro-locked-field.png)
 

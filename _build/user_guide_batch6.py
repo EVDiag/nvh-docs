@@ -154,7 +154,7 @@ NVH Source Locator прымае:
 
 ### Прачытайце вынік
 
-Праграма паказвае пазіцыю крыніцы як каардынаты X, Y адносна датчыка A (датчык A у пачатку каардынат, датчык B на восі X). Візуалізацыя паказвае ўсе тры датчыкі і размяшчэнне крыніцы.
+Праграма паказвае, як далёка крыніца знаходзіцца ад кожнага датчыка (A, B і C), а карта паказвае, дзе яна. Калі вымярэнням аднолькава добра адпавядаюць два становішчы, праграма паказвае абодва. Каб даведацца, якое з іх правільнае, выканайце вымярэнне ў рэжыме **4-Sen+**.
 
 ![Вынік трохкутніка](../screenshots/04-triangle-result.png)
 
@@ -256,7 +256,7 @@ NVH Source Locator прымае:
 - Папярэджанне пацвярджае: *"Алюміній прыменены (6 284 м/с @ 60 °C) — N пар(ы) абноўлена"*
 - Падказка "Бліжэйшы матэрыял" параўноўвае з тэмпературна скарэктаванымі хуткасцямі
 - Захаваныя запісы гісторыі запісваюць актыўную тэмпературу
-- Справаздачы ўключаюць радок ніжняга калонтытула: *"Эталонная тэмпература: 60 °C, прыменена кампенсацыя"*
+- У справаздачах паказана эталонная тэмпература, калі яна не роўная 20 °C
 
 ### Скід пры запуску праграмы
 
@@ -272,7 +272,7 @@ NVH Source Locator прымае:
 
 ## Анатацыя фота {#photo-annotation}
 
-Пасля паспяховага разліку націсніце кнопку **📷 Анатаваць фота**, каб накласці пазначкі датчыкаў і крыніцы на фота вашай устаноўкі.
+Пасля паспяховага разліку націсніце кнопку **📷 Анатаваць фота**, каб накласці пазначкі датчыкаў і крыніцы на фота вашай устаноўкі. Анатаванне фота даступнае ва ўсіх рэжымах, акрамя 3D і 3D+.
 
 ![Анатацыя фота](../screenshots/08-photo-annotation.png)
 
@@ -281,7 +281,7 @@ NVH Source Locator прымае:
 1. Націсніце **Анатаваць фота** — адкрываецца сістэмная камера
 2. Зрабіце фота размяшчэння датчыкаў
 3. Праграма загружае фота ў слой анатацыі
-4. Пазначкі датчыкаў (A, B, C, D, E, F у залежнасці ад патрэбнасці — да 6 датчыкаў) і пазначка крыніцы аўтаматычна размяшчаюцца на падставе вашага разліку
+4. Пазначкі датчыкаў (A, B, C, D) і пазначка крыніцы аўтаматычна размяшчаюцца на падставе вашага разліку
 5. Перацягвайце любую пазначку для дакладнай наладкі пазіцыі. Калі вы наладжваеце, пазіцыя крыніцы пералічваецца з выпраўленых пазіцый датчыкаў
 6. Націсніце **Захаваць** для захавання або **Перафатаграфаваць** для паўторнай спробы
 
@@ -304,7 +304,7 @@ NVH Source Locator прымае:
 - Тэкст вываду
 - Візуалізацыя (графік геаметрыі)
 - Анатаванае фота (калі вы яго зрабілі)
-- Радок ніжняга калонтытула з тэмпературай (калі кампенсацыя была актыўная)
+- Эталонная тэмпература (калі яна не роўная 20 °C)
 - Нумар старонкі і радок з ушанаваннем
 
 ### Фармат выхаду
@@ -330,7 +330,7 @@ NVH Source Locator прымае:
 
 Налады → **Аднаўленне** → выберыце файл рэзервовай копіі з сховішча вашага тэлефона. Праграма імпартуе карыстальніцкія матэрыялы, абраныя, гісторыю і налады.
 
-⚠️ **Аднаўленне замяняе вашы бягучыя дадзеныя.** Калі ў вас ёсць важныя вымярэнні на бягучай прыладзе, спачатку зрабіце іх рэзервовую копію перад аднаўленнем з іншай рэзервовай копіі.
+**Аднаўленне толькі дадае тое, чаго не хапае.** Усё, што ўжо ёсць на гэтай прыладзе, застаецца без змен.
 
 ---
 
@@ -344,7 +344,7 @@ NVH Source Locator прымае:
 |---|---|
 | **Абнавіць да Pro** | Купіць або даведацца аб функцыях Pro ($19.99) |
 | **Мова** | Мова адлюстравання праграмы (падтрымліваецца 30) |
-| **Тэма** | Светлая, Цёмная або Аўто (следаваць сістэме) |
+| **Тэма** | Светлая або цёмная: кнопка справа ўверсе, побач з ⚙ |
 | **Адзінка адлегласці** | см або цалі |
 | **Эталонная тэмпература** | Актыўная тэмпература для кампенсацыі, ад -40 да +200 °C |
 | **Загаловак справаздачы** | Карыстальніцкі тэкст уверсе згенераваных справаздач |
@@ -366,12 +366,8 @@ NVH Source Locator выкарыстоўвае **freemium-мадэль з бла�
 Палі, якія патрабуюць Pro, распаўсюджаны па:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Рэжымы 3D і 3D+
-- Рэзервовае капіраванне і Аднаўленне
-- PDF справаздачы
-- Карыстальніцкія матэрыялы
-- Анатацыя фота
 
-Бясплатны карыстальнік можа АДКРЫЦЬ любую ўкладку і ПАБАЧЫЦЬ інтэрфейс. Ён проста не можа ўвесці значэнні ў палі ўводу, заблакаваныя для Pro.
+Справаздачы, рэзервовая копія, уласныя матэрыялы і анатаванне фота бясплатныя. Бясплатны карыстальнік можа АДКРЫЦЬ любую ўкладку і ПАБАЧЫЦЬ інтэрфейс. Ён проста не можа ўвесці значэнні ў палі ўводу, заблакаваныя для Pro.
 
 ![Поле, заблакаванае для Pro](../screenshots/11-pro-locked-field.png)
 
@@ -633,7 +629,7 @@ NVH Source Locator دریافت می‌کند:
 
 ### نتیجه را بخوانید
 
-برنامه موقعیت منبع را به عنوان مختصات X، Y نسبت به سنسور A نشان می‌دهد (سنسور A در مبدأ، سنسور B در محور X). تجسم همه سه سنسور و موقعیت منبع را نشان می‌دهد.
+برنامه نشان می‌دهد منبع از هر سنسور (A، B و C) چقدر فاصله دارد و نقشه محل آن را نشان می‌دهد. اگر دو محل به یک اندازه با اندازه‌گیری‌ها سازگار باشند، برنامه هر دو را نشان می‌دهد. برای اینکه بدانید کدام درست است، با **4-Sen+** اندازه بگیرید.
 
 ![نتیجه مثلث](../screenshots/04-triangle-result.png)
 
@@ -735,7 +731,7 @@ NVH Source Locator دریافت می‌کند:
 - یک toast تأیید می‌کند: *"آلومینیوم اعمال شد (6,284 m/s @ 60 °C) — N جفت بروزرسانی شد"*
 - راهنمای "نزدیک‌ترین ماده" با سرعت‌های تنظیم شده دما مقایسه می‌کند
 - ورودی‌های تاریخچه ذخیره شده دمای فعال را ثبت می‌کنند
-- گزارش‌ها شامل یک خط پاورقی هستند: *"دمای مرجع: 60 °C، جبران اعمال شد"*
+- اگر دمای مرجع 20 °C نباشد، در گزارش نشان داده می‌شود
 
 ### بازنشانی در راه‌اندازی برنامه
 
@@ -751,7 +747,7 @@ NVH Source Locator دریافت می‌کند:
 
 ## حاشیه‌نویسی عکس {#photo-annotation}
 
-پس از محاسبه موفق، دکمه **📷 حاشیه‌نویسی عکس** را لمس کنید تا نشانگرهای سنسور و منبع را روی عکسی از تنظیمات خود قرار دهید.
+پس از محاسبه موفق، دکمه **📷 حاشیه‌نویسی عکس** را لمس کنید تا نشانگرهای سنسور و منبع را روی عکسی از تنظیمات خود قرار دهید. حاشیه‌نویسی عکس در همهٔ حالت‌ها به جز 3D و 3D+ در دسترس است.
 
 ![حاشیه‌نویسی عکس](../screenshots/08-photo-annotation.png)
 
@@ -760,7 +756,7 @@ NVH Source Locator دریافت می‌کند:
 1. **حاشیه‌نویسی عکس** را لمس کنید — دوربین سیستم باز می‌شود
 2. عکسی از قرارگیری سنسور خود بگیرید
 3. برنامه عکس را در لایه حاشیه‌نویسی بارگذاری می‌کند
-4. نشانگرهای سنسور (A، B، C، D، E، F در صورت لزوم — تا 6 سنسور) و نشانگر منبع به طور خودکار بر اساس محاسبه شما قرار می‌گیرند
+4. نشانگرهای سنسور (A، B، C، D) و نشانگر منبع به طور خودکار بر اساس محاسبه شما قرار می‌گیرند
 5. هر نشانگری را برای تنظیم دقیق موقعیت بکشید. همان طور که تنظیم می‌کنید، موقعیت منبع از موقعیت‌های اصلاح شده سنسور دوباره محاسبه می‌شود
 6. **ذخیره** را لمس کنید تا نگه دارید، یا **عکس مجدد** برای امتحان مجدد
 
@@ -783,7 +779,7 @@ NVH Source Locator دریافت می‌کند:
 - متن نتیجه‌گیری
 - تجسم (نمودار هندسه)
 - عکس حاشیه‌نویسی شده (اگر یکی گرفته‌اید)
-- خط پاورقی دما (اگر جبران فعال بود)
+- دمای مرجع (اگر 20 °C نباشد)
 - شماره صفحه و خط اعتبار
 
 ### فرمت خروجی
@@ -809,7 +805,7 @@ NVH Source Locator دریافت می‌کند:
 
 تنظیمات → **بازیابی** → فایل پشتیبان را از حافظه گوشی انتخاب کنید. برنامه مواد سفارشی، موارد دلخواه، تاریخچه و تنظیمات را وارد می‌کند.
 
-⚠️ **بازیابی داده‌های فعلی شما را جایگزین می‌کند.** اگر اندازه‌گیری‌های مهمی روی دستگاه فعلی دارید، ابتدا از آنها پشتیبان تهیه کنید قبل از بازیابی از یک پشتیبان متفاوت.
+**بازیابی فقط آنچه را که کم است اضافه می‌کند.** هر چیزی که از قبل در این دستگاه هست بدون تغییر می‌ماند.
 
 ---
 
@@ -823,7 +819,7 @@ NVH Source Locator دریافت می‌کند:
 |---|---|
 | **ارتقا به Pro** | خرید یا اطلاعات بیشتر در مورد ویژگی‌های Pro ($19.99) |
 | **زبان** | زبان نمایش برنامه (30 پشتیبانی می‌شود) |
-| **تم** | روشن، تاریک، یا خودکار (پیروی از سیستم) |
+| **تم** | روشن یا تاریک: دکمهٔ بالای صفحه، کنار ⚙ |
 | **واحد فاصله** | سانتی‌متر یا اینچ |
 | **دمای مرجع** | دمای فعال برای جبران، -40 تا +200 °C |
 | **سرصفحه گزارش** | متن سفارشی در بالای گزارش‌های تولید شده |
@@ -845,12 +841,8 @@ NVH Source Locator از یک **مدل freemium قفل شده بر اساس وی�
 فیلدهای مورد نیاز Pro در سراسر پراکنده هستند:
 - 3-Sensor، 3-Sen+، 4-Sensor، 4-Sen+
 - حالت‌های 3D و 3D+
-- پشتیبان‌گیری و بازیابی
-- گزارش‌های PDF
-- مواد سفارشی
-- حاشیه‌نویسی عکس
 
-یک کاربر رایگان می‌تواند هر برگه‌ای را باز کند و رابط را ببیند. آنها فقط نمی‌توانند مقادیر را در فیلدهای ورودی قفل شده Pro وارد کنند.
+گزارش‌ها، پشتیبان‌گیری، مواد سفارشی و حاشیه‌نویسی عکس رایگان هستند. یک کاربر رایگان می‌تواند هر برگه‌ای را باز کند و رابط را ببیند. آنها فقط نمی‌توانند مقادیر را در فیلدهای ورودی قفل شده Pro وارد کنند.
 
 ![فیلد قفل شده Pro](../screenshots/11-pro-locked-field.png)
 
@@ -1112,7 +1104,7 @@ Materials टैब पर टैप करें। वह सामग्र�
 
 ### परिणाम पढ़ें
 
-ऐप सेंसर A के सापेक्ष X, Y निर्देशांक के रूप में स्रोत स्थिति प्रदर्शित करता है (सेंसर A मूल पर, सेंसर B X अक्ष पर)। विज़ुअलाइज़ेशन तीनों सेंसर और स्रोत स्थान दिखाता है।
+ऐप दिखाता है कि स्रोत प्रत्येक सेंसर (A, B और C) से कितनी दूर है, और नक्शा दिखाता है कि वह कहाँ है। यदि दो स्थितियाँ मापों से समान रूप से मेल खाती हैं, तो ऐप दोनों दिखाता है। सही स्थिति जानने के लिए **4-Sen+** से मापें।
 
 ![त्रिकोण परिणाम](../screenshots/04-triangle-result.png)
 
@@ -1214,7 +1206,7 @@ Materials टैब पर टैप करें। वह सामग्र�
 - एक toast पुष्टि करता है: *"एल्युमिनियम लागू (6,284 m/s @ 60 °C) — N जोड़ी अद्यतन"*
 - "निकटतम सामग्री" संकेत तापमान-समायोजित गति के साथ तुलना करता है
 - सहेजी गई इतिहास प्रविष्टियां सक्रिय तापमान रिकॉर्ड करती हैं
-- रिपोर्ट में एक फुटर पंक्ति शामिल है: *"संदर्भ तापमान: 60 °C, क्षतिपूर्ति लागू"*
+- यदि संदर्भ तापमान 20 °C नहीं है, तो वह रिपोर्ट में दिखाया जाता है
 
 ### ऐप लॉन्च पर रीसेट
 
@@ -1230,7 +1222,7 @@ Materials टैब पर टैप करें। वह सामग्र�
 
 ## फोटो एनोटेशन {#photo-annotation}
 
-एक सफल गणना के बाद, अपने सेटअप की एक तस्वीर पर सेंसर और स्रोत मार्कर ओवरले करने के लिए **📷 तस्वीर एनोटेट करें** बटन पर टैप करें।
+एक सफल गणना के बाद, अपने सेटअप की एक तस्वीर पर सेंसर और स्रोत मार्कर ओवरले करने के लिए **📷 तस्वीर एनोटेट करें** बटन पर टैप करें। फ़ोटो एनोटेशन 3D और 3D+ को छोड़कर सभी मोड में उपलब्ध है।
 
 ![फोटो एनोटेशन](../screenshots/08-photo-annotation.png)
 
@@ -1239,7 +1231,7 @@ Materials टैब पर टैप करें। वह सामग्र�
 1. **तस्वीर एनोटेट करें** पर टैप करें — सिस्टम कैमरा खुलता है
 2. अपने सेंसर प्लेसमेंट की एक तस्वीर लें
 3. ऐप तस्वीर को एनोटेशन ओवरले में लोड करता है
-4. सेंसर मार्कर (A, B, C, D, E, F लागू के रूप में — 6 सेंसर तक) और स्रोत मार्कर आपकी गणना के आधार पर स्वचालित रूप से रखे जाते हैं
+4. सेंसर मार्कर (A, B, C, D) और स्रोत मार्कर आपकी गणना के आधार पर स्वचालित रूप से रखे जाते हैं
 5. स्थिति को ठीक करने के लिए किसी भी मार्कर को खींचें। जैसे ही आप समायोजित करते हैं, स्रोत स्थिति को सही सेंसर स्थानों से पुनर्गणना की जाती है
 6. रखने के लिए **सहेजें**, या फिर से कोशिश करने के लिए **पुनः लें** पर टैप करें
 
@@ -1262,7 +1254,7 @@ Materials टैब पर टैप करें। वह सामग्र�
 - निष्कर्ष पाठ
 - विज़ुअलाइज़ेशन (ज्यामिति प्लॉट)
 - एनोटेट तस्वीर (यदि आपने ली है)
-- तापमान फुटर पंक्ति (यदि क्षतिपूर्ति सक्रिय थी)
+- संदर्भ तापमान (यदि वह 20 °C नहीं है)
 - पृष्ठ संख्या और क्रेडिट पंक्ति
 
 ### आउटपुट प्रारूप
@@ -1288,7 +1280,7 @@ Materials टैब पर टैप करें। वह सामग्र�
 
 सेटिंग्स → **पुनर्स्थापना** → अपने फोन की संग्रहण से बैकअप फ़ाइल चुनें। ऐप कस्टम सामग्री, पसंदीदा, इतिहास और सेटिंग्स आयात करता है।
 
-⚠️ **पुनर्स्थापना आपके वर्तमान डेटा को प्रतिस्थापित करती है।** यदि आपके पास वर्तमान डिवाइस पर महत्वपूर्ण माप हैं, तो किसी अन्य बैकअप से पुनर्स्थापित करने से पहले उन्हें पहले बैकअप करें।
+**पुनर्स्थापन केवल वही जोड़ता है जो नहीं है।** इस डिवाइस पर पहले से मौजूद सब कुछ वैसा ही रहता है।
 
 ---
 
@@ -1302,7 +1294,7 @@ Materials टैब पर टैप करें। वह सामग्र�
 |---|---|
 | **Pro में अपग्रेड करें** | Pro सुविधाओं को खरीदें या उनके बारे में जानें ($19.99) |
 | **भाषा** | ऐप का प्रदर्शन भाषा (30 समर्थित) |
-| **थीम** | प्रकाश, अंधेरा, या ऑटो (सिस्टम का अनुसरण करें) |
+| **थीम** | हल्की या गहरी: ऊपर दाईं ओर ⚙ के बगल का बटन |
 | **दूरी इकाई** | सेमी या इंच |
 | **संदर्भ तापमान** | क्षतिपूर्ति के लिए सक्रिय तापमान, -40 से +200 °C |
 | **रिपोर्ट हेडर** | उत्पन्न रिपोर्ट के शीर्ष पर कस्टम पाठ |
@@ -1324,12 +1316,8 @@ NVH Source Locator एक **सुविधा-लॉक्ड फ्रीम�
 Pro-आवश्यक फ़ील्ड फैले हुए हैं:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D और 3D+ मोड
-- बैकअप और पुनर्स्थापना
-- PDF रिपोर्ट
-- कस्टम सामग्री
-- फोटो एनोटेशन
 
-एक मुफ्त उपयोगकर्ता किसी भी टैब को खोल सकता है और इंटरफ़ेस देख सकता है। वे केवल Pro-लॉक्ड इनपुट फ़ील्ड में मान दर्ज नहीं कर सकते।
+रिपोर्ट, बैकअप, कस्टम सामग्री और फ़ोटो एनोटेशन मुफ़्त हैं। एक मुफ्त उपयोगकर्ता किसी भी टैब को खोल सकता है और इंटरफ़ेस देख सकता है। वे केवल Pro-लॉक्ड इनपुट फ़ील्ड में मान दर्ज नहीं कर सकते।
 
 ![Pro-लॉक्ड फ़ील्ड](../screenshots/11-pro-locked-field.png)
 
@@ -1591,7 +1579,7 @@ Untuk setiap pasangan (A–B dan A–C), masukkan:
 
 ### Baca hasilnya
 
-Aplikasi menampilkan posisi sumber sebagai koordinat X, Y relatif terhadap sensor A (sensor A di asal, sensor B di sumbu X). Visualisasi menunjukkan ketiga sensor dan lokasi sumber.
+Aplikasi menampilkan seberapa jauh sumber dari setiap sensor (A, B, dan C), dan peta menampilkan letaknya. Jika dua posisi sama-sama cocok dengan pengukuran, aplikasi menampilkan keduanya. Ukur dengan **4-Sen+** untuk mengetahui mana yang benar.
 
 ![Hasil segitiga](../screenshots/04-triangle-result.png)
 
@@ -1693,7 +1681,7 @@ Buka Pengaturan (ikon ⚙) → Suhu referensi. Masukkan suhu lingkungan pengujia
 - Toast mengonfirmasi: *"Aluminium diterapkan (6.284 m/s @ 60 °C) — N pasangan diperbarui"*
 - Petunjuk "Material terdekat" membandingkan dengan kecepatan yang disesuaikan dengan suhu
 - Entri riwayat tersimpan mencatat suhu aktif
-- Laporan menyertakan baris footer: *"Suhu referensi: 60 °C, kompensasi diterapkan"*
+- Laporan menampilkan suhu referensi jika bukan 20 °C
 
 ### Reset saat aplikasi diluncurkan
 
@@ -1709,7 +1697,7 @@ Sebagian besar material non-logam tidak memiliki koefisien suhu yang dipublikasi
 
 ## Anotasi foto {#photo-annotation}
 
-Setelah perhitungan yang berhasil, ketuk tombol **📷 Anotasi foto** untuk menumpangkan penanda sensor dan sumber pada foto pengaturan Anda.
+Setelah perhitungan yang berhasil, ketuk tombol **📷 Anotasi foto** untuk menumpangkan penanda sensor dan sumber pada foto pengaturan Anda. Anotasi foto tersedia di semua mode kecuali 3D dan 3D+.
 
 ![Anotasi foto](../screenshots/08-photo-annotation.png)
 
@@ -1718,7 +1706,7 @@ Setelah perhitungan yang berhasil, ketuk tombol **📷 Anotasi foto** untuk menu
 1. Ketuk **Anotasi foto** — kamera sistem terbuka
 2. Ambil foto penempatan sensor Anda
 3. Aplikasi memuat foto ke dalam overlay anotasi
-4. Penanda sensor (A, B, C, D, E, F sesuai berlaku — hingga 6 sensor) dan penanda sumber ditempatkan secara otomatis berdasarkan perhitungan Anda
+4. Penanda sensor (A, B, C, D) dan penanda sumber ditempatkan secara otomatis berdasarkan perhitungan Anda
 5. Seret penanda apa pun untuk menyesuaikan posisi. Saat Anda menyesuaikan, posisi sumber dihitung ulang dari posisi sensor yang dikoreksi
 6. Ketuk **Simpan** untuk menyimpan, atau **Ambil ulang** untuk mencoba lagi
 
@@ -1741,7 +1729,7 @@ Ketuk tombol **Cetak hasil** pada layar hasil apa pun untuk menghasilkan laporan
 - Teks kesimpulan
 - Visualisasi (plot geometri)
 - Foto beranotasi (jika Anda mengambilnya)
-- Baris footer suhu (jika kompensasi aktif)
+- Suhu referensi (jika bukan 20 °C)
 - Nomor halaman dan baris kredit
 
 ### Format output
@@ -1767,7 +1755,7 @@ Pengaturan → **Cadangan** → ketuk "Simpan file cadangan". Aplikasi menghasil
 
 Pengaturan → **Pemulihan** → pilih file cadangan dari penyimpanan ponsel Anda. Aplikasi mengimpor material kustom, favorit, riwayat, dan pengaturan.
 
-⚠️ **Pemulihan menggantikan data Anda saat ini.** Jika Anda memiliki pengukuran penting di perangkat saat ini, cadangkan terlebih dahulu sebelum memulihkan dari cadangan yang berbeda.
+**Pemulihan hanya menambahkan yang belum ada.** Semua yang sudah ada di perangkat ini tetap seperti semula.
 
 ---
 
@@ -1781,7 +1769,7 @@ Diakses melalui ikon roda gigi ⚙ di sudut kanan atas. Pengaturan adalah modal,
 |---|---|
 | **Tingkatkan ke Pro** | Beli atau pelajari tentang fitur Pro ($19,99) |
 | **Bahasa** | Bahasa tampilan aplikasi (30 didukung) |
-| **Tema** | Terang, Gelap, atau Otomatis (ikuti sistem) |
+| **Tema** | Terang atau gelap: tombol di kanan atas, di sebelah ⚙ |
 | **Satuan jarak** | cm atau inci |
 | **Suhu referensi** | Suhu aktif untuk kompensasi, -40 hingga +200 °C |
 | **Header laporan** | Teks khusus di bagian atas laporan yang dihasilkan |
@@ -1803,12 +1791,8 @@ NVH Source Locator menggunakan **model freemium dengan kunci fitur**:
 Bidang yang memerlukan Pro tersebar di:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Mode 3D dan 3D+
-- Cadangan dan Pemulihan
-- Laporan PDF
-- Material kustom
-- Anotasi foto
 
-Pengguna gratis dapat MEMBUKA tab apa pun dan MELIHAT antarmuka. Mereka hanya tidak dapat memasukkan nilai ke dalam bidang input yang dikunci Pro.
+Laporan, pencadangan, material kustom, dan anotasi foto gratis. Pengguna gratis dapat MEMBUKA tab apa pun dan MELIHAT antarmuka. Mereka hanya tidak dapat memasukkan nilai ke dalam bidang input yang dikunci Pro.
 
 ![Bidang yang dikunci Pro](../screenshots/11-pro-locked-field.png)
 
@@ -2070,7 +2054,7 @@ Untuk setiap pasangan (A–B dan A–C), masukkan:
 
 ### Baca hasilnya
 
-Aplikasi memaparkan kedudukan sumber sebagai koordinat X, Y relatif kepada sensor A (sensor A di asal, sensor B pada paksi X). Visualisasi menunjukkan ketiga-tiga sensor dan lokasi sumber.
+Aplikasi menunjukkan sejauh mana sumber dari setiap sensor (A, B dan C), dan peta menunjukkan di mana ia berada. Jika dua kedudukan sama-sama sepadan dengan pengukuran, aplikasi menunjukkan kedua-duanya. Ukur dengan **4-Sen+** untuk mengetahui yang mana betul.
 
 ![Hasil segi tiga](../screenshots/04-triangle-result.png)
 
@@ -2172,7 +2156,7 @@ Buka Tetapan (ikon ⚙) → Suhu rujukan. Masukkan suhu persekitaran ujian anda 
 - Toast mengesahkan: *"Aluminium digunakan (6,284 m/s @ 60 °C) — N pasangan dikemas kini"*
 - Petua "Bahan terdekat" membandingkan dengan kelajuan yang dilaraskan suhu
 - Entri sejarah yang disimpan merakam suhu aktif
-- Laporan termasuk baris pengaki: *"Suhu rujukan: 60 °C, pampasan digunakan"*
+- Laporan menunjukkan suhu rujukan jika bukan 20 °C
 
 ### Set semula pada pelancaran aplikasi
 
@@ -2188,7 +2172,7 @@ Kebanyakan bahan bukan logam tidak mempunyai pekali suhu yang diterbitkan secara
 
 ## Anotasi foto {#photo-annotation}
 
-Selepas pengiraan yang berjaya, ketik butang **📷 Anotasi foto** untuk menindih penanda sensor dan sumber pada foto persediaan anda.
+Selepas pengiraan yang berjaya, ketik butang **📷 Anotasi foto** untuk menindih penanda sensor dan sumber pada foto persediaan anda. Anotasi foto tersedia dalam semua mod kecuali 3D dan 3D+.
 
 ![Anotasi foto](../screenshots/08-photo-annotation.png)
 
@@ -2197,7 +2181,7 @@ Selepas pengiraan yang berjaya, ketik butang **📷 Anotasi foto** untuk menindi
 1. Ketik **Anotasi foto** — kamera sistem dibuka
 2. Ambil foto penempatan sensor anda
 3. Aplikasi memuatkan foto ke dalam tindihan anotasi
-4. Penanda sensor (A, B, C, D, E, F seperti yang berkenaan — sehingga 6 sensor) dan penanda sumber diletakkan secara automatik berdasarkan pengiraan anda
+4. Penanda sensor (A, B, C, D) dan penanda sumber diletakkan secara automatik berdasarkan pengiraan anda
 5. Seret mana-mana penanda untuk memperhalusi kedudukan. Semasa anda melaraskan, kedudukan sumber dikira semula daripada kedudukan sensor yang dibetulkan
 6. Ketik **Simpan** untuk menyimpan, atau **Ambil semula** untuk mencuba lagi
 
@@ -2220,7 +2204,7 @@ Ketik butang **Cetak hasil** pada mana-mana skrin hasil untuk menjana laporan be
 - Teks kesimpulan
 - Visualisasi (plot geometri)
 - Foto yang dianotasi (jika anda mengambilnya)
-- Baris pengaki suhu (jika pampasan aktif)
+- Suhu rujukan (jika bukan 20 °C)
 - Nombor halaman dan baris kredit
 
 ### Format output
@@ -2246,7 +2230,7 @@ Tetapan → **Sandaran** → ketik "Simpan fail sandaran". Aplikasi menjana fail
 
 Tetapan → **Pemulihan** → pilih fail sandaran daripada storan telefon anda. Aplikasi mengimport bahan tersuai, kegemaran, sejarah, dan tetapan.
 
-⚠️ **Pemulihan menggantikan data semasa anda.** Jika anda mempunyai pengukuran penting pada peranti semasa, sandarkan dahulu sebelum memulihkan daripada sandaran yang berbeza.
+**Pemulihan hanya menambah apa yang tiada.** Semua yang sudah ada pada peranti ini kekal seperti sedia ada.
 
 ---
 
@@ -2260,7 +2244,7 @@ Diakses melalui ikon gear ⚙ di sudut kanan atas. Tetapan ialah modal, bukan ta
 |---|---|
 | **Naik taraf ke Pro** | Beli atau ketahui tentang ciri Pro ($19.99) |
 | **Bahasa** | Bahasa paparan aplikasi (30 disokong) |
-| **Tema** | Terang, Gelap, atau Auto (ikut sistem) |
+| **Tema** | Cerah atau gelap: butang di kanan atas, di sebelah ⚙ |
 | **Unit jarak** | cm atau inci |
 | **Suhu rujukan** | Suhu aktif untuk pampasan, -40 hingga +200 °C |
 | **Pengepala laporan** | Teks tersuai di bahagian atas laporan yang dijana |
@@ -2282,12 +2266,8 @@ NVH Source Locator menggunakan **model freemium dengan kunci ciri**:
 Medan yang memerlukan Pro tersebar di:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Mod 3D dan 3D+
-- Sandaran dan Pemulihan
-- Laporan PDF
-- Bahan tersuai
-- Anotasi foto
 
-Pengguna percuma boleh MEMBUKA mana-mana tab dan MELIHAT antara muka. Mereka hanya tidak boleh memasukkan nilai ke dalam medan input yang dikunci Pro.
+Laporan, sandaran, bahan tersuai dan anotasi foto adalah percuma. Pengguna percuma boleh MEMBUKA mana-mana tab dan MELIHAT antara muka. Mereka hanya tidak boleh memasukkan nilai ke dalam medan input yang dikunci Pro.
 
 ![Medan yang dikunci Pro](../screenshots/11-pro-locked-field.png)
 
@@ -2549,7 +2529,7 @@ Para sa bawat pares (A–B at A–C), ipasok ang:
 
 ### Basahin ang resulta
 
-Ipinapakita ng app ang posisyon ng pinagmulan bilang mga X, Y coordinate na nauugnay sa sensor A (sensor A sa origin, sensor B sa X axis). Ipinapakita ng visualization ang lahat ng tatlong sensor at ang lokasyon ng pinagmulan.
+Ipinapakita ng app kung gaano kalayo ang pinagmulan sa bawat sensor (A, B at C), at ipinapakita ng mapa kung nasaan ito. Kung dalawang posisyon ang pantay na tugma sa mga sukat, parehong ipinapakita ng app. Sumukat gamit ang **4-Sen+** para malaman kung alin ang tama.
 
 ![Resulta ng tatsulok](../screenshots/04-triangle-result.png)
 
@@ -2651,7 +2631,7 @@ Buksan ang Mga Setting (icon na ⚙) → Reference temperature. Ipasok ang tempe
 - Ang isang toast ay nagkukumpirma: *"Aluminum applied (6,284 m/s @ 60 °C) — N pares na-update"*
 - Ang "Closest material" hint ay naghahambing sa temperature-adjusted speeds
 - Ang mga naka-save na history entry ay nagre-record ng active temperature
-- Ang mga ulat ay may kasamang footer line: *"Reference temperature: 60 °C, compensation applied"*
+- Ipinapakita sa mga ulat ang reference temperature kung hindi ito 20 °C
 
 ### Reset sa app launch
 
@@ -2667,7 +2647,7 @@ Karamihan sa mga di-metal na materyal ay walang maaasahang inilathalang temperat
 
 ## Anotasyon ng larawan {#photo-annotation}
 
-Pagkatapos ng matagumpay na pagkalkula, i-tap ang button na **📷 I-annotate ang larawan** upang ilagay ang mga sensor at source marker sa isang larawan ng iyong setup.
+Pagkatapos ng matagumpay na pagkalkula, i-tap ang button na **📷 I-annotate ang larawan** upang ilagay ang mga sensor at source marker sa isang larawan ng iyong setup. Magagamit ang anotasyon ng larawan sa lahat ng mode maliban sa 3D at 3D+.
 
 ![Anotasyon ng larawan](../screenshots/08-photo-annotation.png)
 
@@ -2676,7 +2656,7 @@ Pagkatapos ng matagumpay na pagkalkula, i-tap ang button na **📷 I-annotate an
 1. I-tap ang **I-annotate ang larawan** — bubukas ang system camera
 2. Kumuha ng larawan ng iyong sensor placement
 3. Niloload ng app ang larawan sa annotation overlay
-4. Awtomatikong inilalagay ang mga sensor marker (A, B, C, D, E, F kung naaangkop — hanggang 6 sensor) at ang source marker batay sa iyong pagkalkula
+4. Awtomatikong inilalagay ang mga sensor marker (A, B, C, D) at ang source marker batay sa iyong pagkalkula
 5. I-drag ang anumang marker upang ayusin nang maayos ang posisyon. Habang ina-adjust mo, ang posisyon ng pinagmulan ay kinakalkula muli mula sa mga itinatamang posisyon ng sensor
 6. I-tap ang **I-save** upang panatilihin, o **Kunin muli** upang subukan muli
 
@@ -2699,7 +2679,7 @@ I-tap ang button na **I-print ang resulta** sa anumang result screen upang makab
 - Konklusyon na teksto
 - Visualization (geometry plot)
 - Naka-annotate na larawan (kung kumuha ka ng isa)
-- Footer line ng temperatura (kung aktibo ang compensation)
+- Reference temperature (kung hindi 20 °C)
 - Numero ng pahina at linya ng kredito
 
 ### Format ng output
@@ -2725,7 +2705,7 @@ Mga Setting → **Backup** → i-tap ang "I-save ang backup file". Bumubuo ang a
 
 Mga Setting → **Pagpapanumbalik** → piliin ang backup file mula sa storage ng iyong telepono. Ini-import ng app ang mga custom na materyal, mga paborito, history, at mga setting.
 
-⚠️ **Pinapalitan ng pagpapanumbalik ang iyong kasalukuyang data.** Kung may mahalaga kang pagsukat sa kasalukuyang device, i-backup muna ang mga ito bago i-restore mula sa ibang backup.
+**Idinadagdag lang ng Restore ang kulang.** Mananatili ang lahat ng nasa device na ito na.
 
 ---
 
@@ -2739,7 +2719,7 @@ Naa-access sa pamamagitan ng ⚙ gear icon sa kanang itaas. Ang Mga Setting ay i
 |---|---|
 | **Mag-upgrade sa Pro** | Bumili o matuto tungkol sa mga tampok ng Pro ($19.99) |
 | **Wika** | Wika ng display ng app (30 suportado) |
-| **Tema** | Light, Dark, o Auto (sundan ang sistema) |
+| **Tema** | Maliwanag o madilim: button sa kanang itaas, katabi ng ⚙ |
 | **Yunit ng distansya** | cm o pulgada |
 | **Reference temperature** | Aktibong temperatura para sa compensation, -40 hanggang +200 °C |
 | **Header ng ulat** | Custom na teksto sa tuktok ng mga nabuong ulat |
@@ -2761,12 +2741,8 @@ Ginagamit ng NVH Source Locator ang isang **feature-locked freemium model**:
 Ang mga field na kailangan ng Pro ay nakakalat sa:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Mga 3D at 3D+ na mode
-- Backup at Pagpapanumbalik
-- Mga PDF na ulat
-- Mga custom na materyal
-- Anotasyon ng larawan
 
-Maaaring BUKSAN ng isang libreng user ang anumang tab at MAKITA ang interface. Hindi lang sila maaaring maglagay ng mga halaga sa mga Pro-locked na input field.
+Libre ang mga ulat, backup, sariling materyales at anotasyon ng larawan. Maaaring BUKSAN ng isang libreng user ang anumang tab at MAKITA ang interface. Hindi lang sila maaaring maglagay ng mga halaga sa mga Pro-locked na input field.
 
 ![Pro-locked na field](../screenshots/11-pro-locked-field.png)
 

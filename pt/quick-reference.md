@@ -22,8 +22,8 @@ Um resumo de uma página. Para detalhes completos, veja **Guia do Usuário**.
 | Aba | Saída | Campos Pro? |
 |---|---|---|
 | 2-Sensor | Distância ao longo da linha | Não (totalmente gratuito) |
-| 3-Sensor | X, Y em uma superfície | Sim |
-| 3-Sen+ | X, Y com LSQ sobre 3 pares | Sim |
+| 3-Sensor | Distâncias de A, B e C | Sim |
+| 3-Sen+ | Distâncias de A, B e C (LSQ: A–B, A–C, B–C) | Sim |
 | 4-Sensor | X, Y a partir de dois pares (A–B + C–D) | Sim |
 | 4-Sen+ | X, Y a partir de 4 sensores, posição livre | Sim |
 | 3D | X, Y, Z a partir de 4 sensores | Sim |
@@ -62,7 +62,7 @@ Configurações → Temperatura de referência, intervalo **-40 a +200 °C**.
 - Gratuito: aba 2-Sensor totalmente funcional, sem limites
 - Pro: Outras abas acessíveis, mas com **campos com cadeado dourado** que mostram a paywall ao toque
 
-Pro desbloqueia: 3-Sensor até 3D+, materiais personalizados, backup/restauração, relatórios PDF, anotação de fotos.
+Pro desbloqueia: 3-Sensor até 3D+. Relatórios, backup, materiais próprios e anotação de fotos são gratuitos.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro desbloqueia: 3-Sensor até 3D+, materiais personalizados, backup/restauraç�
 
 ## Relatórios e backup
 
-Botão **Imprimir resultado** em qualquer tela de resultado → PDF com cabeçalho, entradas, resultado, visualização, foto (se tirada) e rodapé de temperatura (quando a compensação está ativa).
+Botão **Imprimir resultado** em qualquer tela de resultado → PDF com cabeçalho, entradas, resultado, visualização, foto (se tirada) e temperatura de referência (se não for 20 °C).
 
 Personalize o cabeçalho em Configurações → Cabeçalho do relatório.
 
@@ -91,7 +91,7 @@ A restauração automática ocorre silenciosamente quando você retorna ao aplic
 
 - **Resultado fora do intervalo?** Verifique o sinal de `tEvent` / Primeiro sensor / espaçamento entre sensores
 - **Material mais próximo errado?** A temperatura de referência provavelmente foi definida acidentalmente — verifique as configurações
-- **Falha ao restaurar compra?** Verifique a mesma conta da loja; reinstale se persistir
+- **Falha ao restaurar compra?** Verifique a mesma conta da loja. Verifique sua conexão com a internet e toque em Restaurar novamente. Não desinstale o aplicativo: isso apaga seu histórico e seus materiais personalizados
 - **Campo redefinido para 0?** Entradas vazias/negativas se ajustam automaticamente ao perder o foco — reinsira o valor
 - **Botões do stepper sumiram?** Aparecem ao lado de campos com `data-step` — reinicie o aplicativo se estiverem faltando
 - **Aviso de temperatura desatualizada?** Redefine para 20 a cada inicialização — defina novamente para esta sessão

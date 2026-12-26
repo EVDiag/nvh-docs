@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y auf einer Fläche</td>
+<td>Abstände von A, B und C</td>
 <td>Ja</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y mit LSQ über 3 Paare</td>
+<td>Abstände von A, B und C (LSQ: A–B, A–C, B–C)</td>
 <td>Ja</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro-modell">Pro-Modell</h2>
-<p><strong>Feature-gesperrtes Freemium-Modell</strong> ($19,99):
-- Kostenlos: 2-Sensor-Registerkarte voll funktionsfähig, ohne Einschränkungen
-- Pro: Andere Registerkarten zugänglich, aber mit <strong>Feldern mit goldenem Schloss</strong>, die beim Tippen die Paywall anzeigen</p>
-<p>Pro schaltet frei: 3-Sensor bis 3D+, benutzerdefinierte Materialien, Backup/Wiederherstellung, PDF-Berichte, Fotoannotation.</p>
+<p><strong>Feature-gesperrtes Freemium-Modell</strong> ($19,99):</p>
+<ul>
+<li>Kostenlos: 2-Sensor-Registerkarte voll funktionsfähig, ohne Einschränkungen</li>
+<li>Pro: Andere Registerkarten zugänglich, aber mit <strong>Feldern mit goldenem Schloss</strong>, die beim Tippen die Paywall anzeigen</li>
+</ul>
+<p>Pro schaltet frei: 3-Sensor bis 3D+. Berichte, Backup, eigene Materialien und Fotoannotation sind kostenlos.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="berichte-backup">Berichte &amp; Backup</h2>
-<p>Die <strong>Ergebnis drucken</strong>-Schaltfläche auf einem beliebigen Ergebnisbildschirm → PDF mit Kopfzeile, Eingaben, Ergebnis, Visualisierung, Foto (falls aufgenommen) und Temperatur-Fußzeile (wenn Kompensation aktiv).</p>
+<p>Die <strong>Ergebnis drucken</strong>-Schaltfläche auf einem beliebigen Ergebnisbildschirm → PDF mit Kopfzeile, Eingaben, Ergebnis, Visualisierung, Foto (falls aufgenommen) und Referenztemperatur (wenn sie nicht 20 °C beträgt).</p>
 <p>Kopfzeile anpassen unter Einstellungen → Berichtskopfzeile.</p>
 <p><strong>Backup</strong>: Einstellungen → Backup → in Cloud/E-Mail teilen.<br />
 <strong>Wiederherstellen</strong>: Einstellungen → Wiederherstellen → Backup-Datei auswählen.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Ergebnis außerhalb des Bereichs?</strong> Vorzeichen von <code>tEvent</code> / Ersten Sensor / Sensorabstand überprüfen</li>
 <li><strong>Falsches nächstgelegenes Material?</strong> Referenztemperatur wahrscheinlich versehentlich gesetzt — Einstellungen überprüfen</li>
-<li><strong>Kauf wiederherstellen schlägt fehl?</strong> Selbes Store-Konto bestätigen; bei anhaltenden Problemen neu installieren</li>
+<li><strong>Kauf wiederherstellen schlägt fehl?</strong> Selbes Store-Konto bestätigen. Prüfen Sie Ihre Internetverbindung und tippen Sie erneut auf Wiederherstellen. Deinstallieren Sie die App nicht: Dabei gehen Ihr Verlauf und Ihre eigenen Materialien verloren</li>
 <li><strong>Feld auf 0 zurückgesetzt?</strong> Leere/negative Eingaben werden beim Verlassen automatisch auf 0 gesetzt — Wert erneut eingeben</li>
 <li><strong>Stepper-Schaltflächen weg?</strong> Sie erscheinen neben Feldern mit <code>data-step</code> — bei Fehlen App neu starten</li>
 <li><strong>Veraltete Temperaturwarnung?</strong> Wird bei jedem Start auf 20 zurückgesetzt — für diese Sitzung erneut einstellen</li>

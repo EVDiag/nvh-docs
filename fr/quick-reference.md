@@ -22,8 +22,8 @@ Un rappel sur une page. Pour les détails complets, voir **Guide de l'utilisateu
 | Onglet | Sortie | Champs Pro ? |
 |---|---|---|
 | 2-Sensor | Distance le long d'une ligne | Non (entièrement gratuit) |
-| 3-Sensor | X, Y sur une surface | Oui |
-| 3-Sen+ | X, Y avec LSQ sur 3 paires | Oui |
+| 3-Sensor | Distances depuis A, B et C | Oui |
+| 3-Sen+ | Distances depuis A, B et C (LSQ: A–B, A–C, B–C) | Oui |
 | 4-Sensor | X, Y à partir de deux paires (A–B + C–D) | Oui |
 | 4-Sen+ | X, Y à partir de 4 capteurs, position libre | Oui |
 | 3D | X, Y, Z à partir de 4 capteurs | Oui |
@@ -62,7 +62,7 @@ Paramètres → Température de référence, plage **-40 à +200 °C**.
 - Gratuit : onglet 2-Sensor entièrement fonctionnel, sans limites
 - Pro : Autres onglets accessibles mais avec des **champs verrouillés (cadenas doré)** qui affichent la paywall au toucher
 
-Pro débloque : 3-Sensor jusqu'à 3D+, matériaux personnalisés, sauvegarde/restauration, rapports PDF, annotation de photos.
+Pro débloque : 3-Sensor jusqu'à 3D+. Les rapports, la sauvegarde, vos propres matériaux et l'annotation de photos sont gratuits.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro débloque : 3-Sensor jusqu'à 3D+, matériaux personnalisés, sauvegarde/res
 
 ## Rapports et sauvegarde
 
-Bouton **Imprimer le résultat** sur n'importe quel écran de résultats → PDF avec en-tête, entrées, résultat, visualisation, photo (si prise) et pied de page de température (lorsque la compensation est active).
+Bouton **Imprimer le résultat** sur n'importe quel écran de résultats → PDF avec en-tête, entrées, résultat, visualisation, photo (si prise) et température de référence (si elle n'est pas de 20 °C).
 
 Personnalisez l'en-tête dans Paramètres → En-tête de rapport.
 
@@ -91,7 +91,7 @@ La restauration automatique se produit silencieusement lorsque vous revenez à l
 
 - **Résultat hors plage ?** Vérifiez le signe de `tEvent` / Premier capteur / espacement des capteurs
 - **Matériau le plus proche incorrect ?** La température de référence a probablement été définie accidentellement — vérifiez les paramètres
-- **Échec de la restauration de l'achat ?** Vérifiez le même compte de magasin ; réinstallez si cela persiste
+- **Échec de la restauration de l'achat ?** Vérifiez le même compte de magasin . Vérifiez votre connexion Internet, puis touchez à nouveau Restaurer. Ne désinstallez pas l'application : cela supprime votre historique et vos matériaux personnalisés
 - **Champ mis à 0 ?** Les entrées vides/négatives se mettent automatiquement à 0 à la perte de focus — saisissez à nouveau la valeur
 - **Boutons d'incrémentation manquants ?** Ils apparaissent à côté des champs avec `data-step` — redémarrez l'application s'ils manquent
 - **Avertissement de température obsolète ?** Se réinitialise à 20 à chaque lancement — définissez à nouveau pour cette session

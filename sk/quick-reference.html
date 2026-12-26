@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y na ploche</td>
+<td>Vzdialenosti od A, B a C</td>
 <td>Áno</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y s LSQ z 3 párov</td>
+<td>Vzdialenosti od A, B a C (LSQ: A–B, A–C, B–C)</td>
 <td>Áno</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="model-pro">Model Pro</h2>
-<p><strong>Freemium s blokádou funkcií</strong> ($19,99):
-- Zadarmo: záložka 2-Sensor plne funkčná, bez obmedzení
-- Pro: Ostatné záložky sú prístupné, ale obsahujú <strong>polia so zlatým zámkom</strong>, ktoré po klepnutí zobrazia paywall</p>
-<p>Pro odomkne: 3-Sensor až 3D+, vlastné materiály, zálohu/obnovu, PDF správy, popisky fotografií.</p>
+<p><strong>Freemium s blokádou funkcií</strong> ($19,99):</p>
+<ul>
+<li>Zadarmo: záložka 2-Sensor plne funkčná, bez obmedzení</li>
+<li>Pro: Ostatné záložky sú prístupné, ale obsahujú <strong>polia so zlatým zámkom</strong>, ktoré po klepnutí zobrazia paywall</li>
+</ul>
+<p>Pro odomkne: 3-Sensor až 3D+. Správy, záloha, vlastné materiály a popis fotografií sú zadarmo.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="spravy-a-zaloha">Správy a záloha</h2>
-<p>Tlačidlo <strong>Tlačiť výsledok</strong> na ľubovoľnej obrazovke s výsledkami → PDF s hlavičkou, vstupmi, výsledkom, vizualizáciou, fotografiou (ak bola urobená) a pätou s teplotou (keď je kompenzácia aktívna).</p>
+<p>Tlačidlo <strong>Tlačiť výsledok</strong> na ľubovoľnej obrazovke s výsledkami → PDF s hlavičkou, vstupmi, výsledkom, vizualizáciou, fotografiou (ak bola urobená) a referenčnou teplotou (ak nie je 20 °C).</p>
 <p>Hlavičku prispôsobte v Nastavenia → Hlavička správy.</p>
 <p><strong>Záloha</strong>: Nastavenia → Záloha → zdieľať do cloudu/e-mailu.<br />
 <strong>Obnova</strong>: Nastavenia → Obnova → vybrať záložný súbor.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Výsledok mimo rozsah?</strong> Skontrolujte znamienko <code>tEvent</code> / Prvý senzor / vzdialenosť senzorov</li>
 <li><strong>Nesprávny najbližší materiál?</strong> Referenčná teplota je pravdepodobne nastavená omylom — skontrolujte Nastavenia</li>
-<li><strong>Obnovenie nákupu zlyháva?</strong> Overte rovnaký účet obchodu; ak problém pretrváva, preinštalujte</li>
+<li><strong>Obnovenie nákupu zlyháva?</strong> Overte rovnaký účet obchodu. Skontrolujte pripojenie k internetu a znova ťuknite na obnovenie. Aplikáciu neodinštalujte: tým sa vymaže história aj vlastné materiály</li>
 <li><strong>Pole nastavené na 0?</strong> Prázdne/záporné vstupy sa automaticky nastavia pri strate fokusu — zadajte hodnotu znova</li>
 <li><strong>Tlačidlá stepperu zmizli?</strong> Zobrazujú sa vedľa polí s <code>data-step</code> — reštartujte aplikáciu, ak chýbajú</li>
 <li><strong>Varovanie o zastaranej teplote?</strong> Pri každom spustení sa resetuje na 20 — pre túto reláciu znova nastavte</li>

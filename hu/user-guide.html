@@ -218,11 +218,13 @@
 <li><strong>Első érzékelő</strong>: melyik érzékelő hallotta először az eseményt (A vagy B)</li>
 </ul>
 <h3 id="4-lepes-eredmeny-leolvasasa">4. lépés: Eredmény leolvasása</h3>
-<p>Az alkalmazás a forrás pozícióját az A érzékelőtől mért távolságként mutatja:
-- Eredmény = 0: forrás az A érzékelőnél van
-- Eredmény = távolság: forrás a B érzékelőnél van
-- Eredmény közöttük: forrás közöttük van
-- Eredmény kívül: a forrás az egyik érzékelőn túl van (a toast figyelmeztet)</p>
+<p>Az alkalmazás a forrás pozícióját az A érzékelőtől mért távolságként mutatja:</p>
+<ul>
+<li>Eredmény = 0: forrás az A érzékelőnél van</li>
+<li>Eredmény = távolság: forrás a B érzékelőnél van</li>
+<li>Eredmény közöttük: forrás közöttük van</li>
+<li>Eredmény kívül: a forrás az egyik érzékelőn túl van (a toast figyelmeztet)</li>
+</ul>
 <p>Az eredménykártya mindkét távolságot mutatja (A-tól, B-től) és jelzi, melyik érzékelő van közelebb.</p>
 <h3 id="5-lepes-opcionalis-foto-annotalasa">5. lépés (opcionális): Fotó annotálása</h3>
 <p>Koppintson a <strong>📷 Fotó annotálása</strong> gombra, hogy fényképet készítsen az elrendezéséről. Az alkalmazás A, B érzékelő és a forrás jelölőket helyez rá. Hasznos jelentésekhez.</p>
@@ -234,12 +236,14 @@
 <p>Helyezzen három érzékelőt a szerkezetére háromszöget alkotva. Egyenlő oldalú, derékszögű vagy szabálytalan — az alkalmazás minden geometriát kezel.</p>
 <h3 id="adatok-bevitele">Adatok bevitele</h3>
 <p>A <strong>Háromszögoldalak hosszai</strong> szakaszban adja meg a fizikai távolságot mind a három oldalra (A–B, A–C, B–C).</p>
-<p>Minden párhoz (A–B és A–C) adja meg:
-- <strong>tCal</strong>: kalibrációs idő (automatikusan kitöltve az anyagból)
-- <strong>tEvent</strong>: mért időkülönbség a zajeseményhez
-- <strong>Első érzékelő</strong>: melyik hallotta először</p>
+<p>Minden párhoz (A–B és A–C) adja meg:</p>
+<ul>
+<li><strong>tCal</strong>: kalibrációs idő (automatikusan kitöltve az anyagból)</li>
+<li><strong>tEvent</strong>: mért időkülönbség a zajeseményhez</li>
+<li><strong>Első érzékelő</strong>: melyik hallotta először</li>
+</ul>
 <h3 id="eredmeny-leolvasasa">Eredmény leolvasása</h3>
-<p>Az alkalmazás a forrás pozícióját X, Y koordinátákként mutatja az A érzékelőhöz viszonyítva (A érzékelő az origóban, B érzékelő az X tengelyen). A vizualizáció mutatja mindhárom érzékelőt és a forrás helyét.</p>
+<p>Az alkalmazás megmutatja, milyen messze van a forrás az egyes érzékelőktől (A, B és C), a térkép pedig azt, hogy hol van. Ha a mérésekhez két hely egyformán jól illik, az alkalmazás mindkettőt mutatja. Mérjen a <strong>4-Sen+</strong> móddal, hogy kiderüljön, melyik a helyes.</p>
 <p><img alt="Háromszög eredmény" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Pro+ módok</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Ugyanaz a háromszög-beállítás, mint a 3-Sensor, de kalibrálja ÉS mérje meg mind a három párat (A–B, A–C, B–C). A megoldó mindhárom TDOA-t használja egy legkisebb négyzetes illeszkedésben — robusztusabb mérési zajra és anizotrop anyagokra. Páronkénti maradékok jelennek meg, így észreveheti a következetlen méréseket.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Helyezzen négy érzékelőt a terület köré:
-- <strong>A–B</strong> = vízszintes pár (bal/jobb oldalak)
-- <strong>C–D</strong> = függőleges pár (felső/alsó oldalak)</p>
+<p>Helyezzen négy érzékelőt a terület köré:</p>
+<ul>
+<li><strong>A–B</strong> = vízszintes pár (bal/jobb oldalak)</li>
+<li><strong>C–D</strong> = függőleges pár (felső/alsó oldalak)</li>
+</ul>
 <p>Először az A–B párt (vízszintes), majd a C–D párt (függőleges) futtassa. A 2D térkép mutatja a metszéspontot. Minden pár külön kalibrálva van — hasznos, amikor az anyag változik a szerkezeten keresztül.</p>
 <h3 id="4-sen-specialis-2d">4-Sen+ (Speciális 2D)</h3>
 <p>Négy érzékelő bármilyen helyzetben (nem kényszerítve téglalapra). Párosítsa A-t B, C, D mindegyikével és kalibráljon külön. A túldeterminált legkisebb négyzetes megoldó átlagolja a páronkénti mérési zajt és jelenti a páronkénti maradékokat.</p>
@@ -303,7 +309,7 @@
 <li>Egy toast megerősíti: <em>„Alumínium alkalmazva (6 284 m/s @ 60 °C) — N pár(ok) frissítve"</em></li>
 <li>A „Legközelebbi anyag" javaslat a hőmérséklet-korrigált sebességekkel hasonlítja össze</li>
 <li>A mentett előzményekbe bejegyzések rögzítik az aktív hőmérsékletet</li>
-<li>A jelentések tartalmaznak egy lábsort: <em>„Referencia hőmérséklet: 60 °C, kompenzáció alkalmazva"</em></li>
+<li>A jelentések feltüntetik a referencia-hőmérsékletet, ha az nem 20 °C</li>
 </ul>
 <h3 id="visszaallitas-alkalmazas-inditaskor">Visszaállítás alkalmazás indításkor</h3>
 <p>A Referencia hőmérséklet <strong>mindig 20 °C-ra áll vissza</strong>, amikor elindítja az alkalmazást. Ez megakadályozza, hogy egy múltbeli mérési munkamenet elavult beállításai csendben befolyásolják a mai munkát. A Beállításokban egy kis kurzív jegyzet emlékezteti erre a viselkedésre.</p>
@@ -312,14 +318,14 @@
 <p>A legtöbb nem-fém anyag nem rendelkezik megbízható publikált hőmérsékleti együtthatókkal. Az alkalmazás ezekhez <strong>„ref only"</strong> jelvényt mutat — a felsorolt sebességet a hőmérsékleti beállítástól függetlenül használja. Ha pontos méréseket kell elvégeznie nem szobahőmérsékleten ezekhez az anyagokhoz, végezzen in-situ kalibrációt és mentse az eredményt egyéni anyagként.</p>
 <hr />
 <h2 id="photo-annotation">Fotóannotáció</h2>
-<p>Sikeres számítás után koppintson a <strong>📷 Fotó annotálása</strong> gombra, hogy érzékelő- és forrásjelölőket helyezzen az elrendezésének fényképére.</p>
+<p>Sikeres számítás után koppintson a <strong>📷 Fotó annotálása</strong> gombra, hogy érzékelő- és forrásjelölőket helyezzen az elrendezésének fényképére. A fényképek jelölése minden módban elérhető, kivéve a 3D és a 3D+ módot.</p>
 <p><img alt="Fotóannotáció" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="folyamat">Folyamat</h3>
 <ol>
 <li>Koppintson a <strong>Fotó annotálása</strong> gombra — megnyílik a rendszerkamera</li>
 <li>Készítsen fényképet az érzékelők elhelyezéséről</li>
 <li>Az alkalmazás betölti a fényképet az annotációs rétegbe</li>
-<li>Az érzékelőjelölők (A, B, C, D, E, F szükség szerint — akár 6 érzékelőig) és a forrásjelölő automatikusan elhelyeződik a számításának alapján</li>
+<li>Az érzékelőjelölők (A, B, C, D) és a forrásjelölő automatikusan elhelyeződik a számításának alapján</li>
 <li>Húzza bármelyik jelölőt a pozíció finomításához. Ahogy igazít, a forrás pozíciója újraszámolódik a korrigált érzékelőpozíciókból</li>
 <li>Koppintson a <strong>Mentés</strong> gombra a megtartáshoz, vagy az <strong>Újrafelvétel</strong> gombra az újrapróbáláshoz</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Következtetés szöveg</li>
 <li>Vizualizáció (geometriai grafikon)</li>
 <li>Annotált fénykép (ha készített egyet)</li>
-<li>Hőmérséklet lábsor (ha a kompenzáció aktív volt)</li>
+<li>Referencia-hőmérséklet (ha nem 20 °C)</li>
 <li>Oldalszám és köszönetnyilvánítási sor</li>
 </ul>
 <h3 id="kimeneti-formatum">Kimeneti formátum</h3>
@@ -354,7 +360,7 @@
 <p>Beállítások → <strong>Biztonsági mentés</strong> → koppintson a „Mentési fájl mentése" gombra. Az alkalmazás generál egy JSON fájlt és megnyitja a telefonja megosztási panelét. Mentse a felhőmeghajtójára (Google Drive, iCloud, OneDrive), küldje el magának e-mailben vagy adja át bármilyen módon.</p>
 <h3 id="visszaallitas">Visszaállítás</h3>
 <p>Beállítások → <strong>Visszaállítás</strong> → válassza ki a mentési fájlt a telefonja tárolójából. Az alkalmazás importálja az egyéni anyagokat, kedvenceket, előzményeket és beállításokat.</p>
-<p>⚠️ <strong>A visszaállítás felülírja a jelenlegi adatait.</strong> Ha fontos mérései vannak a jelenlegi eszközön, először mentse el azokat, mielőtt visszaállítaná egy másik biztonsági mentésből.</p>
+<p><strong>A visszaállítás csak azt adja hozzá, ami hiányzik.</strong> Minden, ami már ezen az eszközön van, változatlan marad.</p>
 <hr />
 <h2 id="settings">Beállítások</h2>
 <p>Hozzáférés a ⚙ fogaskerék ikonon keresztül a jobb felső sarokban. A Beállítások egy modális, nem egy lap.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Téma</strong></td>
-<td>Világos, Sötét vagy Auto (rendszer követése)</td>
+<td>Világos vagy sötét: gomb jobbra fent, a ⚙ mellett</td>
 </tr>
 <tr>
 <td><strong>Távolság egysége</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Minden más lapnak bizonyos beviteli mezői zárolva vannak. A paywall akkor jelenik meg, amikor egy ingyenes felhasználó megérint egy zárolt mezőt</li>
 </ul>
 <h3 id="mi-van-zarolva">Mi van zárolva</h3>
-<p>A Pro-kötelező mezők szétszórva vannak:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- 3D és 3D+ módok
-- Biztonsági mentés és Visszaállítás
-- PDF jelentések
-- Egyéni anyagok
-- Fotóannotáció</p>
-<p>Egy ingyenes felhasználó MEGNYITHATJA bármelyik lapot és LÁTHATJA a felületet. Csak nem tud értékeket beírni a Pro-zárolt beviteli mezőkbe.</p>
+<p>A Pro-kötelező mezők szétszórva vannak:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>3D és 3D+ módok</li>
+</ul>
+<p>A jelentések, a biztonsági mentés, a saját anyagok és a fényképek jelölése ingyenes. Egy ingyenes felhasználó MEGNYITHATJA bármelyik lapot és LÁTHATJA a felületet. Csak nem tud értékeket beírni a Pro-zárolt beviteli mezőkbe.</p>
 <p><img alt="Pro-zárolt mező" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="a-paywall">A paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Amikor egy ingyenes felhasználó megérint egy zárolt mezőt, a paywall becsúszik, mutatva:
-- Alkalmazás ikon PRO jelvénnyel
-- Funkciólista
-- Feloldás gomb árral ($19,99 alapértelmezett; régiónként változhat)
-- Promóciós kód beváltás (csak Android — iOS az Apple külön Offer Code folyamatát használja)
-- Opcionális promóciós link közösségi csatornákra</p>
+<p>Amikor egy ingyenes felhasználó megérint egy zárolt mezőt, a paywall becsúszik, mutatva:</p>
+<ul>
+<li>Alkalmazás ikon PRO jelvénnyel</li>
+<li>Funkciólista</li>
+<li>Feloldás gomb árral ($19,99 alapértelmezett; régiónként változhat)</li>
+<li>Promóciós kód beváltás (csak Android — iOS az Apple külön Offer Code folyamatát használja)</li>
+<li>Opcionális promóciós link közösségi csatornákra</li>
+</ul>
 <h3 id="pro-vasarlasa">Pro vásárlása</h3>
 <p>Koppintson bármely zárolt mezőre, vagy koppintson a <strong>Frissítés Pro-ra</strong> gombra a Beállításokban. A platform hivatalos fizetési rendszerét használja (Google Play Androidon, Apple App Store iOS-en).</p>
 <h3 id="pro-visszaallitasa-uj-eszkozon">Pro visszaállítása új eszközön</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Help lap és oktatóanyagok</h2>
 <p>A <strong>Help</strong> lap tartalmaz alkalmazáson belüli oktatóanyagokat, legjobb gyakorlati útmutatókat és referenciainformációkat.</p>
 <p><img alt="Help lap" src="../screenshots/10-help-tab.png" /></p>
-<p>Lefedett témák:
-- Milyen felszerelésre van szüksége
-- Hogyan helyezze el az érzékelőket a legjobb pontosságért
-- Kalibrálási tippek
-- Gyakori mérési forgatókönyvek
-- Tippek trianguláláshoz és 3D elhelyezésekhez
-- Kábelvezetés és jelminőség</p>
+<p>Lefedett témák:</p>
+<ul>
+<li>Milyen felszerelésre van szüksége</li>
+<li>Hogyan helyezze el az érzékelőket a legjobb pontosságért</li>
+<li>Kalibrálási tippek</li>
+<li>Gyakori mérési forgatókönyvek</li>
+<li>Tippek trianguláláshoz és 3D elhelyezésekhez</li>
+<li>Kábelvezetés és jelminőség</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Hibaelhárítás</h2>
 <h3 id="a-szamitas-eredmenye-rossz-vagy-nincs-ertelme">A számítás eredménye rossz vagy nincs értelme</h3>
@@ -465,10 +473,12 @@
 <li>Ellenőrizze a távolságméréseit. Néhány mm-es hibák terjednek.</li>
 </ol>
 <h3 id="a-toast-azt-mondja-eredmeny-tartomanyon-kivul">A toast azt mondja „Eredmény tartományon kívül"</h3>
-<p>A matematika azt mondja, hogy a forrás nincs az érzékelői között. Lehetséges okok:
-- A forrás valóban az érzékelővonalon/síkon kívül van
-- Az egyik bemenete rossz
-- A kalibrálási sebesség túl messze van a valóságtól</p>
+<p>A matematika azt mondja, hogy a forrás nincs az érzékelői között. Lehetséges okok:</p>
+<ul>
+<li>A forrás valóban az érzékelővonalon/síkon kívül van</li>
+<li>Az egyik bemenete rossz</li>
+<li>A kalibrálási sebesség túl messze van a valóságtól</li>
+</ul>
 <h3 id="a-szamitasi-sebesseg-javaslat-figyelmezteto-szint-mutat">A számítási sebesség javaslat figyelmeztető színt mutat</h3>
 <p>A bemeneteiből származó implicit hangsebesség messze van bármely gyakori anyagétól (kevesebb mint 50 m/s vagy több mint 20 000 m/s). Ellenőrizze a bemeneteit — valószínűleg elírás van a tCal-ban vagy távolságban.</p>
 <h3 id="a-materials-valaszto-eltero-sebessegeket-mutat-mint-amire-szamit">A Materials választó eltérő sebességeket mutat, mint amire számít</h3>
@@ -489,11 +499,13 @@
 <h3 id="a-numerikus-bemenet-varatlanul-0-ra-ugrik">A numerikus bemenet váratlanul 0-ra ugrik</h3>
 <p>Tervezés szerint: amikor elhagy egy számmezőt (máshová koppint), ha üres, negatív vagy nem-numerikus szöveget tartalmaz, 0-ra ugrik. Megakadályozza a csendben megsérült számításokat a véletlenül törölt bemenetekből. A hőmérséklet bemenet kivétel (helyette -40/+200-ra korlátozódik). Az érzékelők koordinátái (X, Y, Z) kivételek: lehetnek negatívak.</p>
 <h3 id="tobb-segitsegre-van-szuksege">Több segítségre van szüksége</h3>
-<p>Vegye fel a kapcsolatot a <code>support@evdiag.net</code> címmel:
-- Eszközmodell és OS verzió
-- Alkalmazásverzió (Beállítások → oldal alja)
-- Annak leírása, hogy mit próbált
-- Képernyőképek, ha lehetséges</p>
+<p>Vegye fel a kapcsolatot a <code>support@evdiag.net</code> címmel:</p>
+<ul>
+<li>Eszközmodell és OS verzió</li>
+<li>Alkalmazásverzió (Beállítások → oldal alja)</li>
+<li>Annak leírása, hogy mit próbált</li>
+<li>Képernyőképek, ha lehetséges</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator-t az EVDiag fejleszti. Látogasson el a https://evdiag.net oldalra frissítésekért és erőforrásokért.</em></p>
 

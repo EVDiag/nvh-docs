@@ -145,7 +145,7 @@ Pour chaque paire (A–B et A–C), saisissez :
 
 ### Lire le résultat
 
-L'application affiche la position de la source comme coordonnées X, Y relatives au capteur A (capteur A à l'origine, capteur B sur l'axe X). La visualisation montre les trois capteurs et l'emplacement de la source.
+L'application indique à quelle distance la source se trouve de chaque capteur (A, B et C), et la carte montre où elle est. Si deux positions correspondent aussi bien aux mesures, l'application affiche les deux. Mesurez avec **4-Sen+** pour savoir laquelle est la bonne.
 
 ![Résultat triangle](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Ouvrez Paramètres (icône ⚙) → Température de référence. Saisissez la te
 - Un toast confirme : *« Aluminium appliqué (6 284 m/s @ 60 °C) — N paire(s) mise(s) à jour »*
 - L'indice « Matériau le plus proche » compare avec les vitesses ajustées à la température
 - Les entrées d'historique enregistrées enregistrent la température active
-- Les rapports incluent une ligne de pied de page : *« Température de référence : 60 °C, compensation appliquée »*
+- Les rapports indiquent la température de référence si elle n'est pas de 20 °C
 
 ### Réinitialisation au lancement de l'application
 
@@ -263,7 +263,7 @@ La plupart des matériaux non métalliques n'ont pas de coefficients de tempéra
 
 ## Annotation de photo {#photo-annotation}
 
-Après un calcul réussi, touchez le bouton **📷 Annoter une photo** pour superposer des marqueurs de capteur et de source sur une photo de votre configuration.
+Après un calcul réussi, touchez le bouton **📷 Annoter une photo** pour superposer des marqueurs de capteur et de source sur une photo de votre configuration. L'annotation de photos est disponible dans tous les modes sauf 3D et 3D+.
 
 ![Annotation de photo](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Après un calcul réussi, touchez le bouton **📷 Annoter une photo** pour supe
 1. Touchez **Annoter une photo** — la caméra système s'ouvre
 2. Prenez une photo de votre placement de capteur
 3. L'application charge la photo dans la superposition d'annotation
-4. Les marqueurs de capteur (A, B, C, D, E, F selon le cas — jusqu'à 6 capteurs) et le marqueur de source se placent automatiquement en fonction de votre calcul
+4. Les marqueurs de capteur (A, B, C, D) et le marqueur de source se placent automatiquement en fonction de votre calcul
 5. Faites glisser tout marqueur pour affiner la position. Au fur et à mesure que vous ajustez, la position de la source est recalculée à partir des positions de capteur corrigées
 6. Touchez **Enregistrer** pour conserver, ou **Reprendre** pour réessayer
 
@@ -295,7 +295,7 @@ Touchez le bouton **Imprimer le résultat** sur n'importe quel écran de résult
 - Texte de conclusion
 - Visualisation (graphique de géométrie)
 - Photo annotée (si vous en avez pris une)
-- Ligne de pied de page de température (si la compensation était active)
+- Température de référence (si elle n'est pas de 20 °C)
 - Numéro de page et ligne de crédit
 
 ### Format de sortie
@@ -321,7 +321,7 @@ Paramètres → **Sauvegarde** → touchez « Enregistrer le fichier de sauvegar
 
 Paramètres → **Restauration** → choisissez le fichier de sauvegarde dans le stockage de votre téléphone. L'application importe les matériaux personnalisés, les favoris, l'historique et les paramètres.
 
-⚠️ **La restauration remplace vos données actuelles.** Si vous avez des mesures importantes sur l'appareil actuel, sauvegardez-les d'abord avant de restaurer depuis une autre sauvegarde.
+**La restauration ajoute seulement ce qui manque.** Tout ce qui est déjà sur cet appareil reste inchangé.
 
 ---
 
@@ -335,7 +335,7 @@ Accès via l'icône d'engrenage ⚙ dans le coin supérieur droit. Les paramètr
 |---|---|
 | **Passer à Pro** | Acheter ou en savoir plus sur les fonctionnalités Pro (19,99 $) |
 | **Langue** | Langue d'affichage de l'application (30 prises en charge) |
-| **Thème** | Clair, Sombre ou Auto (suivre le système) |
+| **Thème** | Clair ou sombre : bouton en haut à droite, à côté de ⚙ |
 | **Unité de distance** | cm ou pouces |
 | **Température de référence** | Température active pour la compensation, -40 à +200 °C |
 | **En-tête de rapport** | Texte personnalisé en haut des rapports générés |
@@ -357,12 +357,8 @@ NVH Source Locator utilise un **modèle freemium avec verrouillage par fonctionn
 Les champs requérant Pro sont répartis sur :
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Modes 3D et 3D+
-- Sauvegarde et Restauration
-- Rapports PDF
-- Matériaux personnalisés
-- Annotation de photo
 
-Un utilisateur gratuit peut OUVRIR n'importe quel onglet et VOIR l'interface. Il ne peut simplement pas saisir de valeurs dans les champs de saisie verrouillés par Pro.
+Les rapports, la sauvegarde, vos propres matériaux et l'annotation de photos sont gratuits. Un utilisateur gratuit peut OUVRIR n'importe quel onglet et VOIR l'interface. Il ne peut simplement pas saisir de valeurs dans les champs de saisie verrouillés par Pro.
 
 ![Champ verrouillé par Pro](../screenshots/11-pro-locked-field.png)
 

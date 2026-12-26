@@ -22,8 +22,8 @@ Isang-pahinang paalala. Para sa kumpletong detalye, tingnan ang **Gabay sa Gumag
 | Tab | Output | Mga Pro field? |
 |---|---|---|
 | 2-Sensor | Distansya sa kahabaan ng linya | Hindi (ganap na libre) |
-| 3-Sensor | X, Y sa isang ibabaw | Oo |
-| 3-Sen+ | X, Y na may LSQ sa 3 pares | Oo |
+| 3-Sensor | Mga distansya mula sa A, B at C | Oo |
+| 3-Sen+ | Mga distansya mula sa A, B at C (LSQ: A–B, A–C, B–C) | Oo |
 | 4-Sensor | X, Y mula sa dalawang pares (A–B + C–D) | Oo |
 | 4-Sen+ | X, Y mula sa 4 na sensor, anumang posisyon | Oo |
 | 3D | X, Y, Z mula sa 4 na sensor | Oo |
@@ -62,7 +62,7 @@ Settings → Reference temperature, saklaw na **-40 hanggang +200 °C**.
 - Libre: ang tab na 2-Sensor ay ganap na gumagana, walang limitasyon
 - Pro: ang iba pang mga tab ay naa-access ngunit may mga **gintong padlock na field** na nagpapakita ng paywall kapag na-tap
 
-Binubuksan ng Pro: 3-Sensor hanggang 3D+, mga custom na materyal, backup/restore, mga ulat ng PDF, anotasyon ng larawan.
+Binubuksan ng Pro: 3-Sensor hanggang 3D+. Libre ang mga ulat, backup, sariling materyales at anotasyon ng larawan.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Binubuksan ng Pro: 3-Sensor hanggang 3D+, mga custom na materyal, backup/restore
 
 ## Mga ulat at Backup
 
-Ang **Print result** button sa anumang screen ng resulta → PDF na may header, mga input, resulta, visualization, larawan (kung kinunan), at footer ng temperatura (kapag aktibo ang compensation).
+Ang **Print result** button sa anumang screen ng resulta → PDF na may header, mga input, resulta, visualization, larawan (kung kinunan), at reference temperature (kung hindi 20 °C).
 
 I-customize ang header sa Settings → Report header.
 
@@ -91,7 +91,7 @@ Ang auto-restore ay nangyayari nang tahimik kapag bumalik ka sa app pagkatapos m
 
 - **Resulta sa labas ng saklaw?** Suriin ang sign ng `tEvent` / Unang sensor / pagitan ng sensor
 - **Mali ang pinakamalapit na materyal?** Marahil ay aksidenteng naitakda ang reference temperature — suriin ang Settings
-- **Nabigo ang Restore purchase?** I-verify ang parehong store account; i-reinstall kung nagpapatuloy
+- **Nabigo ang Restore purchase?** I-verify ang parehong store account. Suriin ang iyong koneksyon sa internet, pagkatapos ay i-tap muli ang Restore. Huwag i-uninstall ang app: binubura nito ang iyong history at custom materials
 - **Naging 0 ang field?** Walang laman/negatibong input ay auto-snap kapag nawala ang focus — ilagay muli ang value
 - **Nawawala ang mga stepper button?** Lalabas sila sa tabi ng mga field na may `data-step` — i-restart ang app kung nawawala
 - **Babala sa lumang temperatura?** Nare-reset sa 20 sa bawat paglulunsad — itakda muli para sa session na ito

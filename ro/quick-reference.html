@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y pe o suprafață</td>
+<td>Distanțe față de A, B și C</td>
 <td>Da</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y cu LSQ peste 3 perechi</td>
+<td>Distanțe față de A, B și C (LSQ: A–B, A–C, B–C)</td>
 <td>Da</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="modelul-pro">Modelul Pro</h2>
-<p><strong>Freemium cu blocare pe funcție</strong> ($19,99):
-- Gratuit: fila 2-Sensor complet funcțională, fără limite
-- Pro: Alte file sunt accesibile, dar au <strong>câmpuri cu lacăt auriu</strong> care afișează paywall la atingere</p>
-<p>Pro deblochează: de la 3-Sensor la 3D+, materiale personalizate, backup/restaurare, rapoarte PDF, adnotare foto.</p>
+<p><strong>Freemium cu blocare pe funcție</strong> ($19,99):</p>
+<ul>
+<li>Gratuit: fila 2-Sensor complet funcțională, fără limite</li>
+<li>Pro: Alte file sunt accesibile, dar au <strong>câmpuri cu lacăt auriu</strong> care afișează paywall la atingere</li>
+</ul>
+<p>Pro deblochează: de la 3-Sensor la 3D+. Rapoartele, copia de rezervă, materialele proprii și adnotarea fotografiilor sunt gratuite.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="rapoarte-si-backup">Rapoarte și backup</h2>
-<p>Butonul <strong>Imprimare rezultat</strong> pe orice ecran de rezultate → PDF cu antet, intrări, rezultat, vizualizare, fotografie (dacă a fost făcută) și subsol cu temperatura (când compensarea este activă).</p>
+<p>Butonul <strong>Imprimare rezultat</strong> pe orice ecran de rezultate → PDF cu antet, intrări, rezultat, vizualizare, fotografie (dacă a fost făcută) și temperatura de referință (dacă nu este 20 °C).</p>
 <p>Personalizați antetul în Setări → Antet raport.</p>
 <p><strong>Backup</strong>: Setări → Backup → partajare în cloud/e-mail.<br />
 <strong>Restaurare</strong>: Setări → Restaurare → selectați fișierul de backup.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Rezultat în afara intervalului?</strong> Verificați semnul <code>tEvent</code> / Primul senzor / distanța senzorilor</li>
 <li><strong>Cel mai apropiat material greșit?</strong> Temperatura de referință este probabil setată accidental — verificați Setările</li>
-<li><strong>Restaurarea achiziției eșuează?</strong> Verificați același cont al magazinului; reinstalați dacă persistă</li>
+<li><strong>Restaurarea achiziției eșuează?</strong> Verificați același cont al magazinului. Verifică conexiunea la internet, apoi atinge din nou Restaurare. Nu dezinstala aplicația: astfel se șterg istoricul și materialele personalizate</li>
 <li><strong>Câmp resetat la 0?</strong> Intrările goale/negative se setează automat la pierderea focusului — reintroduceți valoarea</li>
 <li><strong>Butoanele stepper au dispărut?</strong> Apar lângă câmpurile cu <code>data-step</code> — reporniți aplicația dacă lipsesc</li>
 <li><strong>Avertisment temperatură depășită?</strong> Se resetează la 20 la fiecare pornire — setați din nou pentru această sesiune</li>

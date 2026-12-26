@@ -145,7 +145,7 @@ Za svaki par (A–B i A–C) unesite:
 
 ### Pročitajte rezultat
 
-Aplikacija prikazuje položaj izvora kao koordinate X, Y u odnosu na senzor A (senzor A u ishodištu, senzor B na X osi). Vizualizacija prikazuje sva tri senzora i lokaciju izvora.
+Aplikacija prikazuje koliko je izvor udaljen od svakog senzora (A, B i C), a karta prikazuje gdje se nalazi. Ako mjerenjima jednako dobro odgovaraju dva položaja, aplikacija prikazuje oba. Izmjerite u načinu **4-Sen+** kako biste saznali koji je točan.
 
 ![Rezultat trokuta](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Otvorite Postavke (ikona ⚙) → Referentna temperatura. Unesite temperaturu sv
 - Toast potvrđuje: *„Aluminij primijenjen (6.284 m/s @ 60 °C) — ažurirano N par(ova)"*
 - Savjet „Najbliži materijal" uspoređuje s brzinama prilagođenim temperaturi
 - Spremljeni unosi povijesti bilježe aktivnu temperaturu
-- Izvješća uključuju liniju podnožja: *„Referentna temperatura: 60 °C, primijenjena kompenzacija"*
+- Izvješća navode referentnu temperaturu ako nije 20 °C
 
 ### Resetiranje pri pokretanju aplikacije
 
@@ -263,7 +263,7 @@ Većina nemetalnih materijala nema pouzdane objavljene temperaturne koeficijente
 
 ## Označavanje fotografije {#photo-annotation}
 
-Nakon uspješnog izračuna, dodirnite gumb **📷 Označi fotografiju** kako biste postavili oznake senzora i izvora na fotografiju svoje postavke.
+Nakon uspješnog izračuna, dodirnite gumb **📷 Označi fotografiju** kako biste postavili oznake senzora i izvora na fotografiju svoje postavke. Označavanje fotografija dostupno je u svim načinima osim 3D i 3D+.
 
 ![Označavanje fotografije](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Nakon uspješnog izračuna, dodirnite gumb **📷 Označi fotografiju** kako bis
 1. Dodirnite **Označi fotografiju** — otvara se sistemska kamera
 2. Snimite fotografiju postavljanja senzora
 3. Aplikacija učitava fotografiju u sloj označavanja
-4. Oznake senzora (A, B, C, D, E, F prema potrebi — do 6 senzora) i oznaka izvora automatski se postavljaju na temelju vašeg izračuna
+4. Oznake senzora (A, B, C, D) i oznaka izvora automatski se postavljaju na temelju vašeg izračuna
 5. Povucite bilo koju oznaku za fino podešavanje položaja. Kako podešavate, položaj izvora se ponovno izračunava iz ispravljenih položaja senzora
 6. Dodirnite **Spremi** za zadržavanje ili **Snimi ponovno** za novi pokušaj
 
@@ -295,7 +295,7 @@ Dodirnite gumb **Ispiši rezultat** na bilo kojem zaslonu rezultata za generiran
 - Tekst zaključka
 - Vizualizacija (geometrijski grafikon)
 - Označena fotografija (ako ste je snimili)
-- Linija podnožja s temperaturom (ako je kompenzacija bila aktivna)
+- Referentna temperatura (ako nije 20 °C)
 - Broj stranice i linija zahvale
 
 ### Format izlaza
@@ -321,7 +321,7 @@ Postavke → **Sigurnosna kopija** → dodirnite „Spremi datoteku sigurnosne k
 
 Postavke → **Vraćanje** → odaberite datoteku sigurnosne kopije iz pohrane vašeg telefona. Aplikacija uvozi prilagođene materijale, favorite, povijest i postavke.
 
-⚠️ **Vraćanje zamjenjuje vaše trenutne podatke.** Ako imate važna mjerenja na trenutnom uređaju, prvo ih sigurnosno kopirajte prije vraćanja iz druge sigurnosne kopije.
+**Vraćanje samo dodaje ono što nedostaje.** Sve što je već na ovom uređaju ostaje nepromijenjeno.
 
 ---
 
@@ -335,7 +335,7 @@ Pristup putem ikone zupčanika ⚙ u gornjem desnom kutu. Postavke su modalni pr
 |---|---|
 | **Nadogradnja na Pro** | Kupite ili saznajte više o Pro značajkama ($19,99) |
 | **Jezik** | Jezik prikaza aplikacije (podržano 30) |
-| **Tema** | Svjetla, Tamna ili Auto (slijedi sustav) |
+| **Tema** | Svijetla ili tamna: gumb gore desno, pokraj ⚙ |
 | **Mjerna jedinica udaljenosti** | cm ili inči |
 | **Referentna temperatura** | Aktivna temperatura za kompenzaciju, -40 do +200 °C |
 | **Zaglavlje izvješća** | Prilagođeni tekst na vrhu generiranih izvješća |
@@ -357,12 +357,8 @@ NVH Source Locator koristi **freemium model s zaključanim značajkama**:
 Polja koja zahtijevaju Pro raspoređena su u:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D i 3D+ načine
-- Sigurnosnu kopiju i Vraćanje
-- PDF izvješća
-- Prilagođene materijale
-- Označavanje fotografije
 
-Besplatni korisnik može OTVORITI bilo koju karticu i VIDJETI sučelje. Jednostavno ne može unijeti vrijednosti u Pro-zaključana polja za unos.
+Izvješća, sigurnosna kopija, vlastiti materijali i označavanje fotografija besplatni su. Besplatni korisnik može OTVORITI bilo koju karticu i VIDJETI sučelje. Jednostavno ne može unijeti vrijednosti u Pro-zaključana polja za unos.
 
 ![Pro-zaključano polje](../screenshots/11-pro-locked-field.png)
 

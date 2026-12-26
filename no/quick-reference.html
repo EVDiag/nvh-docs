@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y på en flate</td>
+<td>Avstander fra A, B og C</td>
 <td>Ja</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y med LSQ over 3 par</td>
+<td>Avstander fra A, B og C (LSQ: A–B, A–C, B–C)</td>
 <td>Ja</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro-modell">Pro-modell</h2>
-<p><strong>Funksjonslåst freemium</strong> ($19,99):
-- Gratis: 2-Sensor-fanen er fullt funksjonell, uten begrensninger
-- Pro: Andre faner er tilgjengelige, men har <strong>felter med gylden hengelås</strong> som viser paywall ved trykk</p>
-<p>Pro låser opp: 3-Sensor til 3D+, egendefinerte materialer, sikkerhetskopiering/gjenoppretting, PDF-rapporter, fotoanmerkning.</p>
+<p><strong>Funksjonslåst freemium</strong> ($19,99):</p>
+<ul>
+<li>Gratis: 2-Sensor-fanen er fullt funksjonell, uten begrensninger</li>
+<li>Pro: Andre faner er tilgjengelige, men har <strong>felter med gylden hengelås</strong> som viser paywall ved trykk</li>
+</ul>
+<p>Pro låser opp: 3-Sensor til 3D+. Rapporter, sikkerhetskopi, egne materialer og fotoannotering er gratis.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="rapporter-og-sikkerhetskopiering">Rapporter og sikkerhetskopiering</h2>
-<p><strong>Skriv ut resultat</strong>-knappen på enhver resultatskjerm → PDF med overskrift, inndata, resultat, visualisering, bilde (hvis tatt) og temperaturbunntekst (når kompensasjon er aktiv).</p>
+<p><strong>Skriv ut resultat</strong>-knappen på enhver resultatskjerm → PDF med overskrift, inndata, resultat, visualisering, bilde (hvis tatt) og referansetemperatur (hvis den ikke er 20 °C).</p>
 <p>Tilpass overskriften i Innstillinger → Rapportoverskrift.</p>
 <p><strong>Sikkerhetskopiering</strong>: Innstillinger → Sikkerhetskopiering → del til skyen/e-post.<br />
 <strong>Gjenopprett</strong>: Innstillinger → Gjenopprett → velg sikkerhetskopifil.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Resultat utenfor område?</strong> Sjekk tegnet på <code>tEvent</code> / Første sensor / sensoravstand</li>
 <li><strong>Nærmeste materiale feil?</strong> Referansetemperaturen er sannsynligvis utilsiktet satt — sjekk Innstillinger</li>
-<li><strong>Gjenopprett kjøp mislykkes?</strong> Verifiser samme butikkonto; installer på nytt hvis det vedvarer</li>
+<li><strong>Gjenopprett kjøp mislykkes?</strong> Verifiser samme butikkonto. Kontroller internettforbindelsen, og trykk på Gjenopprett igjen. Ikke avinstaller appen: da slettes historikken og dine egne materialer</li>
 <li><strong>Felt satt til 0?</strong> Tomme/negative inndata settes automatisk ved fokustap — skriv inn verdien på nytt</li>
 <li><strong>Stegknapper borte?</strong> De vises ved siden av felter med <code>data-step</code> — start appen på nytt hvis de mangler</li>
 <li><strong>Foreldet temperaturadvarsel?</strong> Tilbakestilles til 20 ved hver start — sett på nytt for denne økten</li>

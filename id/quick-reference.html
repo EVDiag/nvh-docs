@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y pada permukaan</td>
+<td>Jarak dari A, B, dan C</td>
 <td>Ya</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y dengan LSQ pada 3 pasang</td>
+<td>Jarak dari A, B, dan C (LSQ: A–B, A–C, B–C)</td>
 <td>Ya</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="model-pro">Model Pro</h2>
-<p><strong>Freemium terkunci-fitur</strong> ($19,99):
-- Gratis: tab 2-Sensor sepenuhnya berfungsi, tanpa batas
-- Pro: tab lainnya dapat diakses tetapi memiliki <strong>bidang kunci-emas</strong> yang menampilkan paywall saat diketuk</p>
-<p>Pro membuka kunci: 3-Sensor hingga 3D+, bahan kustom, pencadangan/pemulihan, laporan PDF, anotasi foto.</p>
+<p><strong>Freemium terkunci-fitur</strong> ($19,99):</p>
+<ul>
+<li>Gratis: tab 2-Sensor sepenuhnya berfungsi, tanpa batas</li>
+<li>Pro: tab lainnya dapat diakses tetapi memiliki <strong>bidang kunci-emas</strong> yang menampilkan paywall saat diketuk</li>
+</ul>
+<p>Pro membuka kunci: 3-Sensor hingga 3D+. Laporan, pencadangan, material kustom, dan anotasi foto gratis.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="laporan-pencadangan">Laporan &amp; Pencadangan</h2>
-<p>Tombol <strong>Cetak hasil</strong> di layar hasil mana pun → PDF dengan header, input, hasil, visualisasi, foto (jika diambil), dan footer suhu (saat kompensasi aktif).</p>
+<p>Tombol <strong>Cetak hasil</strong> di layar hasil mana pun → PDF dengan header, input, hasil, visualisasi, foto (jika diambil), dan suhu referensi (jika bukan 20 °C).</p>
 <p>Sesuaikan header di Pengaturan → Header laporan.</p>
 <p><strong>Pencadangan</strong>: Pengaturan → Pencadangan → bagikan ke cloud/email.<br />
 <strong>Pemulihan</strong>: Pengaturan → Pemulihan → pilih file cadangan.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Hasil di luar rentang?</strong> Periksa tanda <code>tEvent</code> / Sensor pertama / jarak sensor</li>
 <li><strong>Bahan terdekat salah?</strong> Suhu referensi mungkin tidak sengaja disetel — periksa Pengaturan</li>
-<li><strong>Pulihkan pembelian gagal?</strong> Verifikasi akun toko yang sama; instal ulang jika tetap ada</li>
+<li><strong>Pulihkan pembelian gagal?</strong> Verifikasi akun toko yang sama. Periksa koneksi internet Anda, lalu ketuk Pulihkan lagi. Jangan copot pemasangan aplikasi: itu menghapus riwayat dan material kustom Anda</li>
 <li><strong>Bidang menjadi 0?</strong> Input kosong/negatif auto-snap saat blur — masukkan kembali nilainya</li>
 <li><strong>Tombol stepper hilang?</strong> Muncul di samping bidang dengan <code>data-step</code> — mulai ulang aplikasi jika hilang</li>
 <li><strong>Peringatan suhu kedaluwarsa?</strong> Reset ke 20 setiap peluncuran — atur lagi untuk sesi ini</li>

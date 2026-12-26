@@ -22,8 +22,8 @@ En sammendrag på én side. For fullstendige detaljer, se **Brukerhåndbok**.
 | Fane | Utgang | Pro-felter? |
 |---|---|---|
 | 2-Sensor | Avstand langs linje | Nei (helt gratis) |
-| 3-Sensor | X, Y på en flate | Ja |
-| 3-Sen+ | X, Y med LSQ over 3 par | Ja |
+| 3-Sensor | Avstander fra A, B og C | Ja |
+| 3-Sen+ | Avstander fra A, B og C (LSQ: A–B, A–C, B–C) | Ja |
 | 4-Sensor | X, Y fra to par (A–B + C–D) | Ja |
 | 4-Sen+ | X, Y fra 4 sensorer, vilkårlig posisjon | Ja |
 | 3D | X, Y, Z fra 4 sensorer | Ja |
@@ -62,7 +62,7 @@ Innstillinger → Referansetemperatur, område **-40 til +200 °C**.
 - Gratis: 2-Sensor-fanen er fullt funksjonell, uten begrensninger
 - Pro: Andre faner er tilgjengelige, men har **felter med gylden hengelås** som viser paywall ved trykk
 
-Pro låser opp: 3-Sensor til 3D+, egendefinerte materialer, sikkerhetskopiering/gjenoppretting, PDF-rapporter, fotoanmerkning.
+Pro låser opp: 3-Sensor til 3D+. Rapporter, sikkerhetskopi, egne materialer og fotoannotering er gratis.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro låser opp: 3-Sensor til 3D+, egendefinerte materialer, sikkerhetskopiering/
 
 ## Rapporter og sikkerhetskopiering
 
-**Skriv ut resultat**-knappen på enhver resultatskjerm → PDF med overskrift, inndata, resultat, visualisering, bilde (hvis tatt) og temperaturbunntekst (når kompensasjon er aktiv).
+**Skriv ut resultat**-knappen på enhver resultatskjerm → PDF med overskrift, inndata, resultat, visualisering, bilde (hvis tatt) og referansetemperatur (hvis den ikke er 20 °C).
 
 Tilpass overskriften i Innstillinger → Rapportoverskrift.
 
@@ -91,7 +91,7 @@ Automatisk gjenoppretting skjer stille når du returnerer til appen etter å ha 
 
 - **Resultat utenfor område?** Sjekk tegnet på `tEvent` / Første sensor / sensoravstand
 - **Nærmeste materiale feil?** Referansetemperaturen er sannsynligvis utilsiktet satt — sjekk Innstillinger
-- **Gjenopprett kjøp mislykkes?** Verifiser samme butikkonto; installer på nytt hvis det vedvarer
+- **Gjenopprett kjøp mislykkes?** Verifiser samme butikkonto. Kontroller internettforbindelsen, og trykk på Gjenopprett igjen. Ikke avinstaller appen: da slettes historikken og dine egne materialer
 - **Felt satt til 0?** Tomme/negative inndata settes automatisk ved fokustap — skriv inn verdien på nytt
 - **Stegknapper borte?** De vises ved siden av felter med `data-step` — start appen på nytt hvis de mangler
 - **Foreldet temperaturadvarsel?** Tilbakestilles til 20 ved hver start — sett på nytt for denne økten

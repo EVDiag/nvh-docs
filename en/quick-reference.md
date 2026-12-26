@@ -22,8 +22,8 @@ A one-page refresher. For full details, see **User Guide**.
 | Tab | Output | Pro fields? |
 |---|---|---|
 | 2-Sensor | Distance along line | No (fully free) |
-| 3-Sensor | X, Y on a surface | Yes |
-| 3-Sen+ | X, Y with LSQ over 3 pairs | Yes |
+| 3-Sensor | Distances from A, B and C | Yes |
+| 3-Sen+ | Distances from A, B and C (LSQ: A–B, A–C, B–C) | Yes |
 | 4-Sensor | X, Y from two pairs (A–B + C–D) | Yes |
 | 4-Sen+ | X, Y from 4 sensors, any position | Yes |
 | 3D | X, Y, Z from 4 sensors | Yes |
@@ -62,7 +62,7 @@ Settings → Reference temperature, range **-40 to +200 °C**.
 - Free: 2-Sensor tab fully functional, no limits
 - Pro: Other tabs accessible but have **gold-padlock fields** that show paywall on tap
 
-Pro unlocks: 3-Sensor through 3D+, custom materials, backup/restore, PDF reports, photo annotation.
+Pro unlocks: 3-Sensor through 3D+. Reports, backup, own materials and photo annotation are free.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro unlocks: 3-Sensor through 3D+, custom materials, backup/restore, PDF reports
 
 ## Reports & Backup
 
-**Print result** button on any result screen → PDF with header, inputs, result, visualization, photo (if taken), and temperature footer (when compensation active).
+**Print result** button on any result screen → PDF with header, inputs, result, visualization, photo (if taken), and reference temperature (if it is not 20 °C).
 
 Customize header in Settings → Report header.
 
@@ -91,7 +91,7 @@ Auto-restore happens silently when you return to the app after redeeming a promo
 
 - **Result outside range?** Check `tEvent` sign / First sensor / sensor spacing
 - **Closest material wrong?** Reference temperature probably accidentally set — check Settings
-- **Restore purchase fails?** Verify same store account; reinstall if it persists
+- **Restore purchase fails?** Verify same store account. Check your internet connection, then tap Restore again. Do not uninstall the app: that deletes your history and custom materials
 - **Field snapped to 0?** Empty/negative inputs auto-snap on blur — re-enter the value
 - **Stepper buttons gone?** They appear next to fields with `data-step` — restart app if missing
 - **Stale temperature warning?** It resets to 20 every launch — set again for this session

@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y egy felületen</td>
+<td>Távolság A, B és C érzékelőtől</td>
 <td>Igen</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y LSQ-val 3 páron</td>
+<td>Távolság A, B és C érzékelőtől (LSQ: A–B, A–C, B–C)</td>
 <td>Igen</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro-modell">Pro modell</h2>
-<p><strong>Funkció-zárolt freemium</strong> ($19,99):
-- Ingyenes: 2-Sensor fül teljesen funkcionális, korlátozások nélkül
-- Pro: Más fülek elérhetők, de <strong>arany lakat mezőket</strong> tartalmaznak, amelyek koppintáskor megjelenítik a paywallt</p>
-<p>A Pro feloldja: 3-Sensor-tól 3D+-ig, egyéni anyagok, biztonsági mentés/visszaállítás, PDF jelentések, fénykép-annotáció.</p>
+<p><strong>Funkció-zárolt freemium</strong> ($19,99):</p>
+<ul>
+<li>Ingyenes: 2-Sensor fül teljesen funkcionális, korlátozások nélkül</li>
+<li>Pro: Más fülek elérhetők, de <strong>arany lakat mezőket</strong> tartalmaznak, amelyek koppintáskor megjelenítik a paywallt</li>
+</ul>
+<p>A Pro feloldja: 3-Sensor-tól 3D+-ig. A jelentések, a biztonsági mentés, a saját anyagok és a fényképek jelölése ingyenes.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="jelentesek-es-biztonsagi-mentes">Jelentések és biztonsági mentés</h2>
-<p>Az <strong>Eredmény nyomtatása</strong> gomb bármely eredményképernyőn → PDF fejléccel, bemenetekkel, eredménnyel, vizualizációval, fényképpel (ha készült) és hőmérsékleti lábléccel (amikor a kompenzáció aktív).</p>
+<p>Az <strong>Eredmény nyomtatása</strong> gomb bármely eredményképernyőn → PDF fejléccel, bemenetekkel, eredménnyel, vizualizációval, fényképpel (ha készült) és referencia-hőmérséklettel (ha nem 20 °C).</p>
 <p>A fejlécet a Beállítások → Jelentés fejléce alatt szabhatja testre.</p>
 <p><strong>Biztonsági mentés</strong>: Beállítások → Biztonsági mentés → megosztás felhőre/e-mailre.<br />
 <strong>Visszaállítás</strong>: Beállítások → Visszaállítás → mentési fájl kiválasztása.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Eredmény tartományon kívül?</strong> Ellenőrizze a <code>tEvent</code> előjelét / Első érzékelőt / érzékelők távolságát</li>
 <li><strong>Rossz legközelebbi anyag?</strong> A referencia hőmérséklet valószínűleg véletlenül van beállítva — ellenőrizze a Beállításokat</li>
-<li><strong>Vásárlás visszaállítása sikertelen?</strong> Ellenőrizze az azonos áruházi fiókot; ha továbbra is fennáll, telepítse újra</li>
+<li><strong>Vásárlás visszaállítása sikertelen?</strong> Ellenőrizze az azonos áruházi fiókot. Ellenőrizze az internetkapcsolatot, majd koppintson újra a visszaállításra. Ne távolítsa el az alkalmazást: azzal törlődnek az előzmények és az egyéni anyagok</li>
 <li><strong>Mező 0-ra állítva?</strong> Az üres/negatív bemenetek automatikusan beállnak a fókusz elvesztésekor — adja meg újra az értéket</li>
 <li><strong>Eltűntek a léptetőgombok?</strong> A <code>data-step</code> mezők mellett jelennek meg — indítsa újra az alkalmazást, ha hiányoznak</li>
 <li><strong>Elavult hőmérséklet figyelmeztetés?</strong> Minden induláskor 20-ra áll vissza — állítsa be újra ehhez a munkamenethez</li>

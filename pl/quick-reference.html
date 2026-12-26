@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y na powierzchni</td>
+<td>Odległości od A, B i C</td>
 <td>Tak</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y z LSQ na 3 parach</td>
+<td>Odległości od A, B i C (LSQ: A–B, A–C, B–C)</td>
 <td>Tak</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="model-pro">Model Pro</h2>
-<p><strong>Freemium z blokadą funkcji</strong> ($19,99):
-- Darmowy: karta 2-Sensor w pełni funkcjonalna, bez limitów
-- Pro: Pozostałe karty dostępne, ale z <strong>polami ze złotą kłódką</strong>, które wyświetlają paywall po dotknięciu</p>
-<p>Pro odblokowuje: od 3-Sensor do 3D+, własne materiały, kopię zapasową/przywracanie, raporty PDF, adnotacje zdjęć.</p>
+<p><strong>Freemium z blokadą funkcji</strong> ($19,99):</p>
+<ul>
+<li>Darmowy: karta 2-Sensor w pełni funkcjonalna, bez limitów</li>
+<li>Pro: Pozostałe karty dostępne, ale z <strong>polami ze złotą kłódką</strong>, które wyświetlają paywall po dotknięciu</li>
+</ul>
+<p>Pro odblokowuje: od 3-Sensor do 3D+. Raporty, kopia zapasowa, własne materiały i opisywanie zdjęć są bezpłatne.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="raporty-i-kopia-zapasowa">Raporty i kopia zapasowa</h2>
-<p>Przycisk <strong>Drukuj wynik</strong> na dowolnym ekranie wyników → PDF z nagłówkiem, danymi wejściowymi, wynikiem, wizualizacją, zdjęciem (jeśli wykonano) i stopką temperatury (gdy kompensacja jest aktywna).</p>
+<p>Przycisk <strong>Drukuj wynik</strong> na dowolnym ekranie wyników → PDF z nagłówkiem, danymi wejściowymi, wynikiem, wizualizacją, zdjęciem (jeśli wykonano) i temperaturą odniesienia (jeśli nie wynosi 20 °C).</p>
 <p>Dostosuj nagłówek w Ustawienia → Nagłówek raportu.</p>
 <p><strong>Kopia zapasowa</strong>: Ustawienia → Kopia zapasowa → udostępnij do chmury/e-maila.<br />
 <strong>Przywróć</strong>: Ustawienia → Przywróć → wybierz plik kopii zapasowej.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Wynik poza zakresem?</strong> Sprawdź znak <code>tEvent</code> / Pierwszy czujnik / odstęp między czujnikami</li>
 <li><strong>Nieprawidłowy najbliższy materiał?</strong> Temperatura odniesienia prawdopodobnie została przypadkowo ustawiona — sprawdź ustawienia</li>
-<li><strong>Niepowodzenie przywracania zakupu?</strong> Sprawdź to samo konto sklepu; zainstaluj ponownie, jeśli problem nie ustąpi</li>
+<li><strong>Niepowodzenie przywracania zakupu?</strong> Sprawdź to samo konto sklepu. Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały</li>
 <li><strong>Pole zresetowane do 0?</strong> Puste/ujemne dane są automatycznie ustawiane przy utracie focusu — wprowadź wartość ponownie</li>
 <li><strong>Brak przycisków steppera?</strong> Pojawiają się obok pól z <code>data-step</code> — uruchom ponownie aplikację, jeśli ich brakuje</li>
 <li><strong>Ostrzeżenie o nieaktualnej temperaturze?</strong> Resetuje się do 20 przy każdym uruchomieniu — ustaw ponownie dla tej sesji</li>

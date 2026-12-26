@@ -218,11 +218,13 @@
 <li><strong>Første sensor</strong>: hvilken sensor som hørte hendelsen først (A eller B)</li>
 </ul>
 <h3 id="trinn-4-les-resultatet">Trinn 4: Les resultatet</h3>
-<p>Appen viser kildeposisjonen som en avstand fra sensor A:
-- Resultat = 0: kilden er ved sensor A
-- Resultat = avstand: kilden er ved sensor B
-- Resultat mellom: kilden er mellom dem
-- Resultat utenfor: kilden er utenfor en av sensorene (toast vil advare)</p>
+<p>Appen viser kildeposisjonen som en avstand fra sensor A:</p>
+<ul>
+<li>Resultat = 0: kilden er ved sensor A</li>
+<li>Resultat = avstand: kilden er ved sensor B</li>
+<li>Resultat mellom: kilden er mellom dem</li>
+<li>Resultat utenfor: kilden er utenfor en av sensorene (toast vil advare)</li>
+</ul>
 <p>Resultatkortet viser begge avstandene (fra A, fra B) og angir hvilken sensor som er nærmere.</p>
 <h3 id="trinn-5-valgfritt-annoter-et-bilde">Trinn 5 (valgfritt): Annoter et bilde</h3>
 <p>Trykk på <strong>📷 Annoter bilde</strong> for å ta et bilde av oppsettet ditt. Appen legger til markører for sensorer A, B og kilden. Nyttig for rapporter.</p>
@@ -234,12 +236,14 @@
 <p>Plasser tre sensorer på strukturen din som danner en trekant. Likebenet, rettvinklet eller skjevvinklet — appen håndterer alle geometrier.</p>
 <h3 id="skriv-inn-dataene">Skriv inn dataene</h3>
 <p>I delen <strong>Trekantsidelengder</strong>, skriv inn fysisk avstand for alle tre sidene (A–B, A–C, B–C).</p>
-<p>For hvert par (A–B og A–C), skriv inn:
-- <strong>tCal</strong>: kalibreringstid (autofylles fra materialet)
-- <strong>tEvent</strong>: målt tidsforskjell for støyhendelsen
-- <strong>Første sensor</strong>: hvilken hørte den først</p>
+<p>For hvert par (A–B og A–C), skriv inn:</p>
+<ul>
+<li><strong>tCal</strong>: kalibreringstid (autofylles fra materialet)</li>
+<li><strong>tEvent</strong>: målt tidsforskjell for støyhendelsen</li>
+<li><strong>Første sensor</strong>: hvilken hørte den først</li>
+</ul>
 <h3 id="les-resultatet">Les resultatet</h3>
-<p>Appen viser kildeposisjonen som X-, Y-koordinater relativt til sensor A (sensor A ved origo, sensor B på X-aksen). Visualiseringen viser alle tre sensorene og kildens plassering.</p>
+<p>Appen viser hvor langt kilden er fra hver sensor (A, B og C), og kartet viser hvor den er. Hvis to posisjoner passer like godt med målingene, viser appen begge. Mål med <strong>4-Sen+</strong> for å finne ut hvilken som er riktig.</p>
 <p><img alt="Trekantresultat" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Pro+-moduser</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Samme trekantoppsett som 3-Sensor, men kalibrer OG mål alle tre par (A–B, A–C, B–C). Løseren bruker alle 3 TDOA i en minste kvadraters tilpasning — mer robust mot målingsstøy og anisotropiske materialer. Restverdier per par rapporteres slik at du kan oppdage inkonsistente målinger.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Plasser fire sensorer rundt området:
-- <strong>A–B</strong> = horisontalt par (venstre/høyre sider)
-- <strong>C–D</strong> = vertikalt par (øvre/nedre sider)</p>
+<p>Plasser fire sensorer rundt området:</p>
+<ul>
+<li><strong>A–B</strong> = horisontalt par (venstre/høyre sider)</li>
+<li><strong>C–D</strong> = vertikalt par (øvre/nedre sider)</li>
+</ul>
 <p>Kjør A–B-paret først (horisontalt), deretter C–D-paret (vertikalt). 2D-kartet viser skjæringspunktet. Hvert par kalibreres separat — nyttig når materialet varierer over strukturen.</p>
 <h3 id="4-sen-avansert-2d">4-Sen+ (Avansert 2D)</h3>
 <p>Fire sensorer i hvilken som helst posisjon (ikke tvunget rektangulær). Par A med hver av B, C, D og kalibrer separat. Den overbestemte minste kvadraters løseren gjennomsnittlig målingsstøyen per par og rapporterer restverdier per par.</p>
@@ -303,7 +309,7 @@
 <li>En toast bekrefter: <em>"Aluminium brukt (6 284 m/s @ 60 °C) — N par oppdatert"</em></li>
 <li>Tipset "Nærmeste materiale" sammenlignes med temperaturjusterte hastigheter</li>
 <li>Lagrede historikkoppføringer registrerer den aktive temperaturen</li>
-<li>Rapporter inkluderer en bunntekstlinje: <em>"Referansetemperatur: 60 °C, kompensasjon brukt"</em></li>
+<li>Rapporter viser referansetemperaturen hvis den ikke er 20 °C</li>
 </ul>
 <h3 id="tilbakestilling-ved-appstart">Tilbakestilling ved appstart</h3>
 <p>Referansetemperaturen <strong>tilbakestilles alltid til 20 °C</strong> når du starter appen. Dette forhindrer at gamle innstillinger fra en tidligere måleøkt stille påvirker dagens arbeid. En liten kursiv merknad i Innstillinger minner deg på denne oppførselen.</p>
@@ -312,14 +318,14 @@
 <p>De fleste ikke-metalliske materialer har ikke pålitelige publiserte temperaturkoeffisienter. Appen viser et <strong>"ref only"</strong>-merke for disse — deres oppførte hastighet brukes uavhengig av temperaturinnstillingen. Hvis du trenger nøyaktige målinger ved ikke-romtemperaturer for disse materialene, utfør en in-situ-kalibrering og lagre resultatet som et tilpasset materiale.</p>
 <hr />
 <h2 id="photo-annotation">Fotomerknad</h2>
-<p>Etter en vellykket beregning, trykk på knappen <strong>📷 Annoter bilde</strong> for å legge sensor- og kildemarkører på et bilde av oppsettet ditt.</p>
+<p>Etter en vellykket beregning, trykk på knappen <strong>📷 Annoter bilde</strong> for å legge sensor- og kildemarkører på et bilde av oppsettet ditt. Fotoannotering er tilgjengelig i alle moduser unntatt 3D og 3D+.</p>
 <p><img alt="Fotomerknad" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="flyt">Flyt</h3>
 <ol>
 <li>Trykk på <strong>Annoter bilde</strong> — systemkameraet åpnes</li>
 <li>Ta et bilde av sensorplasseringen din</li>
 <li>Appen laster bildet inn i merknadsoverlegget</li>
-<li>Sensormarkører (A, B, C, D, E, F etter behov — opptil 6 sensorer) og kildemarkøren plasseres automatisk basert på beregningen din</li>
+<li>Sensormarkører (A, B, C, D) og kildemarkøren plasseres automatisk basert på beregningen din</li>
 <li>Dra en hvilken som helst markør for å finjustere posisjonen. Mens du justerer, beregnes kildeposisjonen på nytt fra de korrigerte sensorposisjonene</li>
 <li>Trykk på <strong>Lagre</strong> for å beholde, eller <strong>Ta på nytt</strong> for å prøve igjen</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Konklusjonstekst</li>
 <li>Visualisering (geometrigraf)</li>
 <li>Annotert bilde (hvis du tok et)</li>
-<li>Bunntekstlinje for temperatur (hvis kompensasjon var aktiv)</li>
+<li>Referansetemperatur (hvis den ikke er 20 °C)</li>
 <li>Sidetall og kreditlinje</li>
 </ul>
 <h3 id="utdataformat">Utdataformat</h3>
@@ -354,7 +360,7 @@
 <p>Innstillinger → <strong>Sikkerhetskopiering</strong> → trykk på "Lagre sikkerhetskopifil". Appen genererer en JSON-fil og åpner telefonens delingsark. Lagre den til skystasjonen din (Google Drive, iCloud, OneDrive), e-post den til deg selv eller overfør på hvilken som helst måte.</p>
 <h3 id="gjenopprett">Gjenopprett</h3>
 <p>Innstillinger → <strong>Gjenopprett</strong> → velg sikkerhetskopifilen fra telefonens lagring. Appen importerer tilpassede materialer, favoritter, historikk og innstillinger.</p>
-<p>⚠️ <strong>Gjenoppretting erstatter dine nåværende data.</strong> Hvis du har viktige målinger på den nåværende enheten, sikkerhetskopier dem først før du gjenoppretter fra en annen sikkerhetskopi.</p>
+<p><strong>Gjenoppretting legger bare til det som mangler.</strong> Alt som allerede er på denne enheten, forblir uendret.</p>
 <hr />
 <h2 id="settings">Innstillinger</h2>
 <p>Tilgang via ⚙ tannhjul-ikonet i øvre høyre hjørne. Innstillinger er en modal, ikke en fane.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Tema</strong></td>
-<td>Lys, Mørk eller Auto (følg systemet)</td>
+<td>Lyst eller mørkt: knappen øverst til høyre, ved siden av ⚙</td>
 </tr>
 <tr>
 <td><strong>Avstandsenhet</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Alle andre faner har spesifikke inntastingsfelt låst. Paywallen vises når en gratisbruker trykker på et låst felt</li>
 </ul>
 <h3 id="hva-som-er-last">Hva som er låst</h3>
-<p>Pro-krevende felt er spredt over:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- 3D- og 3D+-moduser
-- Sikkerhetskopiering og Gjenoppretting
-- PDF-rapporter
-- Tilpassede materialer
-- Fotomerknad</p>
-<p>En gratisbruker kan ÅPNE en hvilken som helst fane og SE grensesnittet. De kan bare ikke skrive inn verdier i Pro-låste inntastingsfelt.</p>
+<p>Pro-krevende felt er spredt over:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>3D- og 3D+-moduser</li>
+</ul>
+<p>Rapporter, sikkerhetskopi, egne materialer og fotoannotering er gratis. En gratisbruker kan ÅPNE en hvilken som helst fane og SE grensesnittet. De kan bare ikke skrive inn verdier i Pro-låste inntastingsfelt.</p>
 <p><img alt="Pro-låst felt" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywallen">Paywallen</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Når en gratisbruker trykker på et låst felt, glir paywallen inn og viser:
-- App-ikon med PRO-merke
-- Funksjonsliste
-- Opplåsingsknapp med pris ($19,99 standard; kan variere etter region)
-- Innløsing av kampanjekode (kun Android — iOS bruker Apples separate Offer Code-flyt)
-- Valgfri kampanjelenke til samfunnskanaler</p>
+<p>Når en gratisbruker trykker på et låst felt, glir paywallen inn og viser:</p>
+<ul>
+<li>App-ikon med PRO-merke</li>
+<li>Funksjonsliste</li>
+<li>Opplåsingsknapp med pris ($19,99 standard; kan variere etter region)</li>
+<li>Innløsing av kampanjekode (kun Android — iOS bruker Apples separate Offer Code-flyt)</li>
+<li>Valgfri kampanjelenke til samfunnskanaler</li>
+</ul>
 <h3 id="kjpe-pro">Kjøpe Pro</h3>
 <p>Trykk på et hvilket som helst låst felt, eller trykk på <strong>Oppgrader til Pro</strong> i Innstillinger. Bruker plattformens offisielle betalingssystem (Google Play på Android, Apple App Store på iOS).</p>
 <h3 id="gjenopprette-pro-pa-en-ny-enhet">Gjenopprette Pro på en ny enhet</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Help-fanen og veiledninger</h2>
 <p><strong>Help</strong>-fanen inkluderer veiledninger i appen, beste praksis-guider og referanseinformasjon.</p>
 <p><img alt="Help-fane" src="../screenshots/10-help-tab.png" /></p>
-<p>Emner dekket:
-- Hvilket utstyr du trenger
-- Hvordan plassere sensorer for best nøyaktighet
-- Kalibreringstips
-- Vanlige målescenarier
-- Tips for triangulering og 3D-plasseringer
-- Kabelføring og signalkvalitet</p>
+<p>Emner dekket:</p>
+<ul>
+<li>Hvilket utstyr du trenger</li>
+<li>Hvordan plassere sensorer for best nøyaktighet</li>
+<li>Kalibreringstips</li>
+<li>Vanlige målescenarier</li>
+<li>Tips for triangulering og 3D-plasseringer</li>
+<li>Kabelføring og signalkvalitet</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Feilsøking</h2>
 <h3 id="beregningsresultatet-er-feil-eller-gir-ingen-mening">Beregningsresultatet er feil eller gir ingen mening</h3>
@@ -465,10 +473,12 @@
 <li>Verifiser avstandsmålingene dine. Feil på noen mm forplanter seg.</li>
 </ol>
 <h3 id="toast-sier-resultat-utenfor-omradet">Toast sier "Resultat utenfor området"</h3>
-<p>Matematikken sier at kilden ikke er mellom sensorene dine. Mulige årsaker:
-- Kilden er faktisk utenfor sensorlinjen/planet
-- En av inndataene dine er feil
-- Kalibreringshastigheten er for langt fra virkeligheten</p>
+<p>Matematikken sier at kilden ikke er mellom sensorene dine. Mulige årsaker:</p>
+<ul>
+<li>Kilden er faktisk utenfor sensorlinjen/planet</li>
+<li>En av inndataene dine er feil</li>
+<li>Kalibreringshastigheten er for langt fra virkeligheten</li>
+</ul>
 <h3 id="beregningshastighetstips-viser-en-advarselsfarge">Beregningshastighetstips viser en advarselsfarge</h3>
 <p>Den implisitte lydhastigheten fra inndataene dine er langt fra noe vanlig materiale (mindre enn 50 m/s eller mer enn 20 000 m/s). Sjekk inndataene dine — sannsynligvis en skrivefeil i tCal eller avstand.</p>
 <h3 id="materialvelgeren-viser-forskjellige-hastigheter-enn-forventet">Materialvelgeren viser forskjellige hastigheter enn forventet</h3>
@@ -489,11 +499,13 @@
 <h3 id="numerisk-inndata-snapper-uventet-til-0">Numerisk inndata snapper uventet til 0</h3>
 <p>Med hensikt: når du mister fokus på et numerisk felt (trykker andre steder), hvis det er tomt, negativt eller inneholder ikke-numerisk tekst, snapper det til 0. Forhindrer stille ødelagte beregninger fra utilsiktet slettede inndata. Temperaturinndataen er unntatt (den klemmes i stedet til -40/+200). Sensorkoordinater (X, Y, Z) er unntatt: de kan være negative.</p>
 <h3 id="trenger-mer-hjelp">Trenger mer hjelp</h3>
-<p>Kontakt <code>support@evdiag.net</code> med:
-- Enhetsmodell og OS-versjon
-- App-versjonen (Innstillinger → bunnen av siden)
-- Beskrivelse av hva du prøvde
-- Skjermbilder hvis mulig</p>
+<p>Kontakt <code>support@evdiag.net</code> med:</p>
+<ul>
+<li>Enhetsmodell og OS-versjon</li>
+<li>App-versjonen (Innstillinger → bunnen av siden)</li>
+<li>Beskrivelse av hva du prøvde</li>
+<li>Skjermbilder hvis mulig</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator utvikles av EVDiag. Besøk https://evdiag.net for oppdateringer og ressurser.</em></p>
 

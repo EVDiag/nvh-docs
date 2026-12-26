@@ -152,7 +152,7 @@ För varje par (A–B och A–C), ange:
 
 ### Läs resultatet
 
-Appen visar källpositionen som X-, Y-koordinater i förhållande till sensor A (sensor A vid origo, sensor B på X-axeln). Visualiseringen visar alla tre sensorerna och källans plats.
+Appen visar hur långt källan är från varje sensor (A, B och C), och kartan visar var den finns. Om två positioner stämmer lika bra med mätningarna visar appen båda. Mät med **4-Sen+** för att ta reda på vilken som är rätt.
 
 ![Triangelresultat](../screenshots/04-triangle-result.png)
 
@@ -254,7 +254,7 @@ Ljudhastigheten i material förändras med temperaturen. I bil-NVH-testning bety
 - En toast bekräftar: *"Aluminium tillämpat (6 284 m/s @ 60 °C) — N par uppdaterade"*
 - Tipset "Närmaste material" jämför med temperaturjusterade hastigheter
 - Sparade historikposter registrerar den aktiva temperaturen
-- Rapporter inkluderar en sidfotsrad: *"Referenstemperatur: 60 °C, kompensation tillämpad"*
+- Rapporter visar referenstemperaturen om den inte är 20 °C
 
 ### Återställ vid appstart
 
@@ -270,7 +270,7 @@ De flesta icke-metalliska material har inte tillförlitliga publicerade temperat
 
 ## Fotoannotering {#photo-annotation}
 
-Efter en lyckad beräkning, tryck på knappen **📷 Annotera foto** för att lägga till sensor- och källmarkörer på ett foto av din inställning.
+Efter en lyckad beräkning, tryck på knappen **📷 Annotera foto** för att lägga till sensor- och källmarkörer på ett foto av din inställning. Fotoannotering finns i alla lägen utom 3D och 3D+.
 
 ![Fotoannotering](../screenshots/08-photo-annotation.png)
 
@@ -279,7 +279,7 @@ Efter en lyckad beräkning, tryck på knappen **📷 Annotera foto** för att l�
 1. Tryck på **Annotera foto** — systemkameran öppnas
 2. Ta ett foto av din sensorplacering
 3. Appen laddar fotot i annoteringsöverlägg
-4. Sensormarkörer (A, B, C, D, E, F efter behov — upp till 6 sensorer) och källmarkören placeras automatiskt baserat på din beräkning
+4. Sensormarkörer (A, B, C, D) och källmarkören placeras automatiskt baserat på din beräkning
 5. Dra valfri markör för att finjustera positionen. När du justerar beräknas källpositionen om från de korrigerade sensorpositionerna
 6. Tryck på **Spara** för att behålla, eller **Ta om** för att försöka igen
 
@@ -302,7 +302,7 @@ Tryck på knappen **Skriv ut resultat** på vilken resultatskärm som helst för
 - Slutsatstext
 - Visualisering (geometridiagram)
 - Annoterat foto (om du tog ett)
-- Sidfotsrad för temperatur (om kompensation var aktiv)
+- Referenstemperatur (om den inte är 20 °C)
 - Sidnummer och kreditrad
 
 ### Utdataformat
@@ -328,7 +328,7 @@ Inställningar → **Säkerhetskopiering** → tryck på "Spara säkerhetskopia"
 
 Inställningar → **Återställ** → välj säkerhetskopian från telefonens lagring. Appen importerar anpassade material, favoriter, historik och inställningar.
 
-⚠️ **Återställning ersätter dina nuvarande data.** Om du har viktiga mätningar på den nuvarande enheten, säkerhetskopiera dem först innan du återställer från en annan säkerhetskopia.
+**Återställning lägger bara till det som saknas.** Allt som redan finns på den här enheten förblir oförändrat.
 
 ---
 
@@ -342,7 +342,7 @@ Inställningar → **Återställ** → välj säkerhetskopian från telefonens l
 |---|---|
 | **Uppgradera till Pro** | Köp eller lär om Pro-funktioner ($19,99) |
 | **Språk** | Appens visningsspråk (30 stöds) |
-| **Tema** | Ljust, Mörkt eller Auto (följ systemet) |
+| **Tema** | Ljust eller mörkt: knappen uppe till höger, bredvid ⚙ |
 | **Avståndsenhet** | cm eller tum |
 | **Referenstemperatur** | Aktiv temperatur för kompensation, -40 till +200 °C |
 | **Rapportrubrik** | Anpassad text överst i genererade rapporter |
@@ -364,12 +364,8 @@ NVH Source Locator använder en **funktionslåst freemium-modell**:
 Pro-krävande fält är spridda över:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D och 3D+ lägen
-- Säkerhetskopiering och Återställ
-- PDF-rapporter
-- Anpassade material
-- Fotoannotering
 
-En gratisanvändare kan ÖPPNA vilken flik som helst och SE gränssnittet. De kan bara inte mata in värden i Pro-låsta inmatningsfält.
+Rapporter, säkerhetskopiering, egna material och fotoannotering är gratis. En gratisanvändare kan ÖPPNA vilken flik som helst och SE gränssnittet. De kan bara inte mata in värden i Pro-låsta inmatningsfält.
 
 ![Pro-låst fält](../screenshots/11-pro-locked-field.png)
 
@@ -631,7 +627,7 @@ For hvert par (A–B og A–C), skriv inn:
 
 ### Les resultatet
 
-Appen viser kildeposisjonen som X-, Y-koordinater relativt til sensor A (sensor A ved origo, sensor B på X-aksen). Visualiseringen viser alle tre sensorene og kildens plassering.
+Appen viser hvor langt kilden er fra hver sensor (A, B og C), og kartet viser hvor den er. Hvis to posisjoner passer like godt med målingene, viser appen begge. Mål med **4-Sen+** for å finne ut hvilken som er riktig.
 
 ![Trekantresultat](../screenshots/04-triangle-result.png)
 
@@ -733,7 +729,7 @@ Lydhastigheten i materialer endrer seg med temperaturen. I bil-NVH-testing er de
 - En toast bekrefter: *"Aluminium brukt (6 284 m/s @ 60 °C) — N par oppdatert"*
 - Tipset "Nærmeste materiale" sammenlignes med temperaturjusterte hastigheter
 - Lagrede historikkoppføringer registrerer den aktive temperaturen
-- Rapporter inkluderer en bunntekstlinje: *"Referansetemperatur: 60 °C, kompensasjon brukt"*
+- Rapporter viser referansetemperaturen hvis den ikke er 20 °C
 
 ### Tilbakestilling ved appstart
 
@@ -749,7 +745,7 @@ De fleste ikke-metalliske materialer har ikke pålitelige publiserte temperaturk
 
 ## Fotomerknad {#photo-annotation}
 
-Etter en vellykket beregning, trykk på knappen **📷 Annoter bilde** for å legge sensor- og kildemarkører på et bilde av oppsettet ditt.
+Etter en vellykket beregning, trykk på knappen **📷 Annoter bilde** for å legge sensor- og kildemarkører på et bilde av oppsettet ditt. Fotoannotering er tilgjengelig i alle moduser unntatt 3D og 3D+.
 
 ![Fotomerknad](../screenshots/08-photo-annotation.png)
 
@@ -758,7 +754,7 @@ Etter en vellykket beregning, trykk på knappen **📷 Annoter bilde** for å le
 1. Trykk på **Annoter bilde** — systemkameraet åpnes
 2. Ta et bilde av sensorplasseringen din
 3. Appen laster bildet inn i merknadsoverlegget
-4. Sensormarkører (A, B, C, D, E, F etter behov — opptil 6 sensorer) og kildemarkøren plasseres automatisk basert på beregningen din
+4. Sensormarkører (A, B, C, D) og kildemarkøren plasseres automatisk basert på beregningen din
 5. Dra en hvilken som helst markør for å finjustere posisjonen. Mens du justerer, beregnes kildeposisjonen på nytt fra de korrigerte sensorposisjonene
 6. Trykk på **Lagre** for å beholde, eller **Ta på nytt** for å prøve igjen
 
@@ -781,7 +777,7 @@ Trykk på knappen **Skriv ut resultat** på en hvilken som helst resultatskjerm 
 - Konklusjonstekst
 - Visualisering (geometrigraf)
 - Annotert bilde (hvis du tok et)
-- Bunntekstlinje for temperatur (hvis kompensasjon var aktiv)
+- Referansetemperatur (hvis den ikke er 20 °C)
 - Sidetall og kreditlinje
 
 ### Utdataformat
@@ -807,7 +803,7 @@ Innstillinger → **Sikkerhetskopiering** → trykk på "Lagre sikkerhetskopifil
 
 Innstillinger → **Gjenopprett** → velg sikkerhetskopifilen fra telefonens lagring. Appen importerer tilpassede materialer, favoritter, historikk og innstillinger.
 
-⚠️ **Gjenoppretting erstatter dine nåværende data.** Hvis du har viktige målinger på den nåværende enheten, sikkerhetskopier dem først før du gjenoppretter fra en annen sikkerhetskopi.
+**Gjenoppretting legger bare til det som mangler.** Alt som allerede er på denne enheten, forblir uendret.
 
 ---
 
@@ -821,7 +817,7 @@ Tilgang via ⚙ tannhjul-ikonet i øvre høyre hjørne. Innstillinger er en moda
 |---|---|
 | **Oppgrader til Pro** | Kjøp eller lær om Pro-funksjoner ($19,99) |
 | **Språk** | Appens visningsspråk (30 støttes) |
-| **Tema** | Lys, Mørk eller Auto (følg systemet) |
+| **Tema** | Lyst eller mørkt: knappen øverst til høyre, ved siden av ⚙ |
 | **Avstandsenhet** | cm eller tommer |
 | **Referansetemperatur** | Aktiv temperatur for kompensasjon, -40 til +200 °C |
 | **Rapporttopptekst** | Egendefinert tekst øverst i genererte rapporter |
@@ -843,12 +839,8 @@ NVH Source Locator bruker en **funksjonslåst freemium-modell**:
 Pro-krevende felt er spredt over:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D- og 3D+-moduser
-- Sikkerhetskopiering og Gjenoppretting
-- PDF-rapporter
-- Tilpassede materialer
-- Fotomerknad
 
-En gratisbruker kan ÅPNE en hvilken som helst fane og SE grensesnittet. De kan bare ikke skrive inn verdier i Pro-låste inntastingsfelt.
+Rapporter, sikkerhetskopi, egne materialer og fotoannotering er gratis. En gratisbruker kan ÅPNE en hvilken som helst fane og SE grensesnittet. De kan bare ikke skrive inn verdier i Pro-låste inntastingsfelt.
 
 ![Pro-låst felt](../screenshots/11-pro-locked-field.png)
 
@@ -1110,7 +1102,7 @@ Kullekin parille (A–B ja A–C) syötä:
 
 ### Lue tulos
 
-Sovellus näyttää lähteen sijainnin X-, Y-koordinaatteina suhteessa anturiin A (anturi A origossa, anturi B X-akselilla). Visualisointi näyttää kaikki kolme anturia ja lähteen sijainnin.
+Sovellus näyttää, kuinka kaukana lähde on kustakin anturista (A, B ja C), ja kartta näyttää, missä se on. Jos kaksi sijaintia sopii mittauksiin yhtä hyvin, sovellus näyttää molemmat. Selvitä oikea mittaamalla **4-Sen+**-tilassa.
 
 ![Kolmion tulos](../screenshots/04-triangle-result.png)
 
@@ -1212,7 +1204,7 @@ Avaa Asetukset (⚙-kuvake) → Viitelämpötila. Syötä testiympäristösi lä
 - Toast vahvistaa: *"Alumiini sovellettu (6 284 m/s @ 60 °C) — N paria päivitetty"*
 - "Lähin materiaali" -vihje vertailee lämpötilan mukaan säädettyihin nopeuksiin
 - Tallennetut historiamerkinnät kirjaavat aktiivisen lämpötilan
-- Raportit sisältävät alatunnisteen: *"Viitelämpötila: 60 °C, kompensointi sovellettu"*
+- Raporteissa näkyy viitelämpötila, jos se ei ole 20 °C
 
 ### Nollaus sovelluksen käynnistyksessä
 
@@ -1228,7 +1220,7 @@ Useimmilla ei-metallisilla materiaaleilla ei ole luotettavia julkaistuja lämpö
 
 ## Valokuvan merkintä {#photo-annotation}
 
-Onnistuneen laskennan jälkeen, napauta **📷 Merkitse valokuva** -painiketta asettaaksesi anturi- ja lähdemerkit asennuksesi valokuvan päälle.
+Onnistuneen laskennan jälkeen, napauta **📷 Merkitse valokuva** -painiketta asettaaksesi anturi- ja lähdemerkit asennuksesi valokuvan päälle. Valokuvan merkintä on käytettävissä kaikissa tiloissa paitsi 3D ja 3D+.
 
 ![Valokuvan merkintä](../screenshots/08-photo-annotation.png)
 
@@ -1237,7 +1229,7 @@ Onnistuneen laskennan jälkeen, napauta **📷 Merkitse valokuva** -painiketta a
 1. Napauta **Merkitse valokuva** — järjestelmäkamera avautuu
 2. Ota valokuva anturien sijoittelusta
 3. Sovellus lataa valokuvan merkintätason
-4. Anturimerkit (A, B, C, D, E, F tarpeen mukaan — enintään 6 anturia) ja lähdemerkki sijoitetaan automaattisesti laskelmasi perusteella
+4. Anturimerkit (A, B, C, D) ja lähdemerkki sijoitetaan automaattisesti laskelmasi perusteella
 5. Vedä mitä tahansa merkkiä asennon hienosäätämiseksi. Säätäessäsi lähteen sijainti lasketaan uudelleen korjattujen anturien sijaintien perusteella
 6. Napauta **Tallenna** säilyttääksesi tai **Ota uudelleen** yrittääksesi uudelleen
 
@@ -1260,7 +1252,7 @@ Napauta **Tulosta tulos** -painiketta millä tahansa tulosnäytöllä luodaksesi
 - Päätelmäteksti
 - Visualisointi (geometriakuvaaja)
 - Merkitty valokuva (jos otit sellaisen)
-- Lämpötilan alatunniste (jos kompensointi oli aktiivinen)
+- Viitelämpötila (jos se ei ole 20 °C)
 - Sivunumero ja nimirivi
 
 ### Tulostusmuoto
@@ -1286,7 +1278,7 @@ Asetukset → **Varmuuskopiointi** → napauta "Tallenna varmuuskopiotiedosto". 
 
 Asetukset → **Palautus** → valitse varmuuskopiotiedosto puhelimesi tallennustilasta. Sovellus tuo mukautetut materiaalit, suosikit, historian ja asetukset.
 
-⚠️ **Palautus korvaa nykyiset tietosi.** Jos sinulla on tärkeitä mittauksia nykyisellä laitteella, varmuuskopioi ne ensin ennen palauttamista eri varmuuskopiosta.
+**Palautus vain lisää sen, mitä puuttuu.** Kaikki tässä laitteessa jo oleva säilyy ennallaan.
 
 ---
 
@@ -1300,7 +1292,7 @@ Pääsy ⚙ rataspyörän kuvakkeen kautta oikeassa yläkulmassa. Asetukset on m
 |---|---|
 | **Päivitä Pro:hon** | Osta tai opi Pro-ominaisuuksista ($19,99) |
 | **Kieli** | Sovelluksen näyttökieli (30 tuettu) |
-| **Teema** | Vaalea, Tumma tai Automaattinen (seuraa järjestelmää) |
+| **Teema** | Vaalea tai tumma: painike oikeassa yläkulmassa ⚙-kuvakkeen vieressä |
 | **Etäisyysyksikkö** | cm tai tuumat |
 | **Viitelämpötila** | Aktiivinen lämpötila kompensointia varten, -40 - +200 °C |
 | **Raportin otsikko** | Mukautettu teksti luotujen raporttien yläosassa |
@@ -1322,12 +1314,8 @@ NVH Source Locator käyttää **ominaisuuslukittua freemium-mallia**:
 Pro-vaativat kentät ovat hajallaan:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D- ja 3D+-tilat
-- Varmuuskopiointi ja Palautus
-- PDF-raportit
-- Mukautetut materiaalit
-- Valokuvan merkintä
 
-Ilmainen käyttäjä voi AVATA minkä tahansa välilehden ja NÄHDÄ käyttöliittymän. He eivät vain voi syöttää arvoja Pro-lukittuihin syöttökenttiin.
+Raportit, varmuuskopio, omat materiaalit ja valokuvan merkintä ovat maksuttomia. Ilmainen käyttäjä voi AVATA minkä tahansa välilehden ja NÄHDÄ käyttöliittymän. He eivät vain voi syöttää arvoja Pro-lukittuihin syöttökenttiin.
 
 ![Pro-lukittu kenttä](../screenshots/11-pro-locked-field.png)
 
@@ -1589,7 +1577,7 @@ Pentru fiecare pereche (A–B și A–C), introdu:
 
 ### Citește rezultatul
 
-Aplicația afișează poziția sursei ca coordonate X, Y relative la senzorul A (senzorul A în origine, senzorul B pe axa X). Vizualizarea arată toți cei trei senzori și locația sursei.
+Aplicația arată cât de departe este sursa de fiecare senzor (A, B și C), iar harta arată unde se află. Dacă două poziții se potrivesc la fel de bine cu măsurătorile, aplicația le arată pe ambele. Măsurați cu **4-Sen+** pentru a afla care este cea corectă.
 
 ![Rezultat triunghi](../screenshots/04-triangle-result.png)
 
@@ -1691,7 +1679,7 @@ Deschide Setări (pictogramă ⚙) → Temperatură de referință. Introdu temp
 - Un toast confirmă: *„Aluminiu aplicat (6.284 m/s @ 60 °C) — N pereche(i) actualizată(e)"*
 - Indiciul „Cel mai apropiat material" compară cu vitezele ajustate la temperatură
 - Intrările salvate ale istoricului înregistrează temperatura activă
-- Rapoartele includ o linie de subsol: *„Temperatura de referință: 60 °C, compensare aplicată"*
+- Rapoartele arată temperatura de referință dacă nu este 20 °C
 
 ### Resetare la lansarea aplicației
 
@@ -1707,7 +1695,7 @@ Majoritatea materialelor non-metalice nu au coeficienți de temperatură publica
 
 ## Adnotarea fotografiei {#photo-annotation}
 
-După un calcul reușit, atinge butonul **📷 Adnotează fotografie** pentru a suprapune markeri de senzor și sursă pe o fotografie a configurației tale.
+După un calcul reușit, atinge butonul **📷 Adnotează fotografie** pentru a suprapune markeri de senzor și sursă pe o fotografie a configurației tale. Adnotarea fotografiilor este disponibilă în toate modurile, cu excepția 3D și 3D+.
 
 ![Adnotarea fotografiei](../screenshots/08-photo-annotation.png)
 
@@ -1716,7 +1704,7 @@ După un calcul reușit, atinge butonul **📷 Adnotează fotografie** pentru a 
 1. Atinge **Adnotează fotografie** — camera sistemului se deschide
 2. Fă o fotografie a plasării senzorilor
 3. Aplicația încarcă fotografia în suprapunerea de adnotări
-4. Markerii senzorilor (A, B, C, D, E, F după caz — până la 6 senzori) și markerul sursei se plasează automat pe baza calculului tău
+4. Markerii senzorilor (A, B, C, D) și markerul sursei se plasează automat pe baza calculului tău
 5. Trage orice marker pentru a ajusta fin poziția. Pe măsură ce ajustezi, poziția sursei este recalculată din pozițiile corectate ale senzorilor
 6. Atinge **Salvează** pentru a păstra sau **Reia** pentru a încerca din nou
 
@@ -1739,7 +1727,7 @@ Atinge butonul **Tipărește rezultat** pe orice ecran de rezultat pentru a gene
 - Text de concluzie
 - Vizualizare (grafic de geometrie)
 - Fotografie adnotată (dacă ai făcut una)
-- Linia subsolului pentru temperatură (dacă compensarea era activă)
+- Temperatura de referință (dacă nu este 20 °C)
 - Numărul paginii și linia de credit
 
 ### Format de ieșire
@@ -1765,7 +1753,7 @@ Setări → **Backup** → atinge „Salvează fișier backup". Aplicația gener
 
 Setări → **Restaurare** → alege fișierul de backup din stocarea telefonului tău. Aplicația importă materiale personalizate, favorite, istoric și setări.
 
-⚠️ **Restaurarea înlocuiește datele tale actuale.** Dacă ai măsurători importante pe dispozitivul actual, fă mai întâi backup pentru ele înainte de a restaura dintr-un backup diferit.
+**Restaurarea adaugă doar ce lipsește.** Tot ce există deja pe acest dispozitiv rămâne neschimbat.
 
 ---
 
@@ -1779,7 +1767,7 @@ Acces prin pictograma roată dințată ⚙ din colțul din dreapta sus. Setări 
 |---|---|
 | **Upgrade la Pro** | Cumpără sau află despre funcțiile Pro ($19,99) |
 | **Limbă** | Limba de afișare a aplicației (30 suportate) |
-| **Temă** | Luminoasă, Întunecată sau Auto (urmează sistemul) |
+| **Temă** | Luminoasă sau întunecată: butonul din dreapta sus, lângă ⚙ |
 | **Unitate de distanță** | cm sau inci |
 | **Temperatură de referință** | Temperatură activă pentru compensare, -40 până la +200 °C |
 | **Antet raport** | Text personalizat în partea de sus a rapoartelor generate |
@@ -1801,12 +1789,8 @@ NVH Source Locator folosește un **model freemium cu blocare per funcție**:
 Câmpurile necesare Pro sunt împrăștiate prin:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Moduri 3D și 3D+
-- Backup și Restaurare
-- Rapoarte PDF
-- Materiale personalizate
-- Adnotarea fotografiei
 
-Un utilizator gratuit poate DESCHIDE orice filă și VEDEA interfața. Pur și simplu nu poate introduce valori în câmpurile de intrare blocate de Pro.
+Rapoartele, copia de rezervă, materialele proprii și adnotarea fotografiilor sunt gratuite. Un utilizator gratuit poate DESCHIDE orice filă și VEDEA interfața. Pur și simplu nu poate introduce valori în câmpurile de intrare blocate de Pro.
 
 ![Câmp blocat de Pro](../screenshots/11-pro-locked-field.png)
 
@@ -2068,7 +2052,7 @@ Her çift (A–B ve A–C) için girin:
 
 ### Sonucu okuyun
 
-Uygulama kaynak konumunu A sensörüne göre X, Y koordinatları olarak gösterir (A sensörü orijinde, B sensörü X ekseninde). Görselleştirme üç sensörü ve kaynak konumunu gösterir.
+Uygulama kaynağın her sensöre (A, B ve C) ne kadar uzak olduğunu, harita ise nerede olduğunu gösterir. Ölçümlere iki konum eşit derecede uyuyorsa uygulama ikisini de gösterir. Hangisinin doğru olduğunu bulmak için **4-Sen+** ile ölçün.
 
 ![Üçgen sonucu](../screenshots/04-triangle-result.png)
 
@@ -2170,7 +2154,7 @@ Ayarlar (⚙ simge) → Referans sıcaklığı açın. Test ortamınızın sıca
 - Bir toast onaylar: *"Alüminyum uygulandı (6.284 m/s @ 60 °C) — N çift güncellendi"*
 - "En yakın malzeme" ipucu sıcaklığa göre ayarlanmış hızlarla karşılaştırır
 - Kaydedilen geçmiş girişleri etkin sıcaklığı kaydeder
-- Raporlar bir altbilgi satırı içerir: *"Referans sıcaklığı: 60 °C, kompanzasyon uygulandı"*
+- Raporlar, 20 °C değilse referans sıcaklığını gösterir
 
 ### Uygulama başlatılırken sıfırlama
 
@@ -2186,7 +2170,7 @@ Geçmişteki bir ölçümü orijinal sıcaklığında yeniden oynatmak istiyorsa
 
 ## Fotoğraf açıklaması {#photo-annotation}
 
-Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve kaynak işaretlerini bindirmek için **📷 Fotoğrafı açıkla** düğmesine dokunun.
+Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve kaynak işaretlerini bindirmek için **📷 Fotoğrafı açıkla** düğmesine dokunun. Fotoğraf işaretleme 3D ve 3D+ dışındaki tüm modlarda kullanılabilir.
 
 ![Fotoğraf açıklaması](../screenshots/08-photo-annotation.png)
 
@@ -2195,7 +2179,7 @@ Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve k
 1. **Fotoğrafı açıkla**'ya dokunun — sistem kamerası açılır
 2. Sensör yerleşiminin bir fotoğrafını çekin
 3. Uygulama fotoğrafı açıklama bindirisine yükler
-4. Sensör işaretleri (uygun olarak A, B, C, D, E, F — 6 sensöre kadar) ve kaynak işareti hesaplamanıza göre otomatik olarak yerleştirilir
+4. Sensör işaretleri (A, B, C, D) ve kaynak işareti hesaplamanıza göre otomatik olarak yerleştirilir
 5. Konumu ince ayarlamak için herhangi bir işareti sürükleyin. Ayarladıkça, kaynak konumu düzeltilmiş sensör konumlarından yeniden hesaplanır
 6. Saklamak için **Kaydet**'e veya tekrar denemek için **Yeniden çek**'e dokunun
 
@@ -2218,7 +2202,7 @@ Biçimlendirilmiş bir rapor oluşturmak için herhangi bir sonuç ekranındaki 
 - Sonuç metni
 - Görselleştirme (geometri grafiği)
 - Açıklanan fotoğraf (bir tane çektiyseniz)
-- Sıcaklık altbilgi satırı (kompanzasyon aktifse)
+- Referans sıcaklığı (20 °C değilse)
 - Sayfa numarası ve teşekkür satırı
 
 ### Çıktı biçimi
@@ -2244,7 +2228,7 @@ Ayarlar → **Yedekleme** → "Yedek dosyasını kaydet"e dokunun. Uygulama bir 
 
 Ayarlar → **Geri yükleme** → telefonunuzun depolamasından yedek dosyasını seçin. Uygulama özel malzemeleri, favorileri, geçmişi ve ayarları içe aktarır.
 
-⚠️ **Geri yükleme mevcut verilerinizi değiştirir.** Mevcut cihazda önemli ölçümleriniz varsa, farklı bir yedekten geri yüklemeden önce bunları yedekleyin.
+**Geri yükleme yalnızca eksik olanları ekler.** Bu cihazda zaten bulunan her şey olduğu gibi kalır.
 
 ---
 
@@ -2258,7 +2242,7 @@ Sağ üst köşedeki ⚙ dişli simgesi aracılığıyla erişin. Ayarlar bir ka
 |---|---|
 | **Pro'ya Yükselt** | Pro özelliklerini satın alın veya hakkında bilgi edinin ($19,99) |
 | **Dil** | Uygulamanın görüntüleme dili (30 desteklenir) |
-| **Tema** | Açık, Koyu veya Otomatik (sistemi takip et) |
+| **Tema** | Açık veya koyu: sağ üstte, ⚙ yanındaki düğme |
 | **Mesafe birimi** | cm veya inç |
 | **Referans sıcaklığı** | Kompanzasyon için etkin sıcaklık, -40 ila +200 °C |
 | **Rapor başlığı** | Oluşturulan raporların üstünde özel metin |
@@ -2280,12 +2264,8 @@ NVH Source Locator bir **özellik kilitli freemium modeli** kullanır:
 Pro gerekli alanlar şunlara dağılmıştır:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D ve 3D+ modları
-- Yedekleme ve Geri yükleme
-- PDF raporları
-- Özel malzemeler
-- Fotoğraf açıklaması
 
-Bir ücretsiz kullanıcı herhangi bir sekmeyi AÇABİLİR ve arayüzü GÖREBİLİR. Sadece Pro kilitli giriş alanlarına değerler giremez.
+Raporlar, yedekleme, kendi malzemeleriniz ve fotoğraf işaretleme ücretsizdir. Bir ücretsiz kullanıcı herhangi bir sekmeyi AÇABİLİR ve arayüzü GÖREBİLİR. Sadece Pro kilitli giriş alanlarına değerler giremez.
 
 ![Pro kilitli alan](../screenshots/11-pro-locked-field.png)
 

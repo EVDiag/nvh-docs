@@ -218,11 +218,13 @@
 <li><strong>Sensor pertama</strong>: sensor mana yang mendengar peristiwa terlebih dahulu (A atau B)</li>
 </ul>
 <h3 id="langkah-4-baca-hasilnya">Langkah 4: Baca hasilnya</h3>
-<p>Aplikasi menampilkan posisi sumber sebagai jarak dari sensor A:
-- Hasil = 0: sumber berada di sensor A
-- Hasil = jarak: sumber berada di sensor B
-- Hasil di antara: sumber berada di antara keduanya
-- Hasil di luar: sumber berada di luar salah satu sensor (toast akan memperingatkan)</p>
+<p>Aplikasi menampilkan posisi sumber sebagai jarak dari sensor A:</p>
+<ul>
+<li>Hasil = 0: sumber berada di sensor A</li>
+<li>Hasil = jarak: sumber berada di sensor B</li>
+<li>Hasil di antara: sumber berada di antara keduanya</li>
+<li>Hasil di luar: sumber berada di luar salah satu sensor (toast akan memperingatkan)</li>
+</ul>
 <p>Kartu hasil menampilkan kedua jarak (dari A, dari B) dan menunjukkan sensor mana yang lebih dekat.</p>
 <h3 id="langkah-5-opsional-anotasi-foto">Langkah 5 (opsional): Anotasi foto</h3>
 <p>Ketuk <strong>📷 Anotasi foto</strong> untuk mengambil foto pengaturan Anda. Aplikasi menumpangkan penanda untuk sensor A, B dan sumber. Berguna untuk laporan.</p>
@@ -234,12 +236,14 @@
 <p>Tempatkan tiga sensor pada struktur Anda membentuk segitiga. Sama sisi, siku-siku, atau sembarang — aplikasi menangani semua geometri.</p>
 <h3 id="masukkan-data">Masukkan data</h3>
 <p>Di bagian <strong>Panjang sisi segitiga</strong>, masukkan jarak fisik untuk ketiga sisi (A–B, A–C, B–C).</p>
-<p>Untuk setiap pasangan (A–B dan A–C), masukkan:
-- <strong>tCal</strong>: waktu kalibrasi (terisi otomatis dari material)
-- <strong>tEvent</strong>: perbedaan waktu terukur untuk peristiwa kebisingan
-- <strong>Sensor pertama</strong>: yang mendengarnya terlebih dahulu</p>
+<p>Untuk setiap pasangan (A–B dan A–C), masukkan:</p>
+<ul>
+<li><strong>tCal</strong>: waktu kalibrasi (terisi otomatis dari material)</li>
+<li><strong>tEvent</strong>: perbedaan waktu terukur untuk peristiwa kebisingan</li>
+<li><strong>Sensor pertama</strong>: yang mendengarnya terlebih dahulu</li>
+</ul>
 <h3 id="baca-hasilnya">Baca hasilnya</h3>
-<p>Aplikasi menampilkan posisi sumber sebagai koordinat X, Y relatif terhadap sensor A (sensor A di asal, sensor B di sumbu X). Visualisasi menunjukkan ketiga sensor dan lokasi sumber.</p>
+<p>Aplikasi menampilkan seberapa jauh sumber dari setiap sensor (A, B, dan C), dan peta menampilkan letaknya. Jika dua posisi sama-sama cocok dengan pengukuran, aplikasi menampilkan keduanya. Ukur dengan <strong>4-Sen+</strong> untuk mengetahui mana yang benar.</p>
 <p><img alt="Hasil segitiga" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Mode Pro+</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Pengaturan segitiga yang sama dengan 3-Sensor, tetapi kalibrasi dan ukur ketiga pasangan (A–B, A–C, B–C). Solver menggunakan ketiga TDOA dalam fit kuadrat terkecil — lebih kuat terhadap kebisingan pengukuran dan material anisotropik. Residu per pasangan dilaporkan sehingga Anda dapat menemukan pengukuran yang tidak konsisten.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Tempatkan empat sensor di sekitar area:
-- <strong>A–B</strong> = pasangan horizontal (sisi kiri/kanan)
-- <strong>C–D</strong> = pasangan vertikal (sisi atas/bawah)</p>
+<p>Tempatkan empat sensor di sekitar area:</p>
+<ul>
+<li><strong>A–B</strong> = pasangan horizontal (sisi kiri/kanan)</li>
+<li><strong>C–D</strong> = pasangan vertikal (sisi atas/bawah)</li>
+</ul>
 <p>Jalankan pasangan A–B terlebih dahulu (horizontal), lalu pasangan C–D (vertikal). Peta 2D menampilkan persimpangan. Setiap pasangan dikalibrasi secara terpisah — berguna saat material bervariasi di seluruh struktur.</p>
 <h3 id="4-sen-2d-lanjutan">4-Sen+ (2D Lanjutan)</h3>
 <p>Empat sensor di posisi mana pun (tidak dipaksa persegi panjang). Pasangkan A dengan masing-masing B, C, D dan kalibrasi secara terpisah. Solver kuadrat terkecil yang ditentukan berlebih merata-ratakan kebisingan pengukuran per pasangan dan melaporkan residu per pasangan.</p>
@@ -303,7 +309,7 @@
 <li>Toast mengonfirmasi: <em>"Aluminium diterapkan (6.284 m/s @ 60 °C) — N pasangan diperbarui"</em></li>
 <li>Petunjuk "Material terdekat" membandingkan dengan kecepatan yang disesuaikan dengan suhu</li>
 <li>Entri riwayat tersimpan mencatat suhu aktif</li>
-<li>Laporan menyertakan baris footer: <em>"Suhu referensi: 60 °C, kompensasi diterapkan"</em></li>
+<li>Laporan menampilkan suhu referensi jika bukan 20 °C</li>
 </ul>
 <h3 id="reset-saat-aplikasi-diluncurkan">Reset saat aplikasi diluncurkan</h3>
 <p>Suhu referensi <strong>selalu direset ke 20 °C</strong> saat Anda meluncurkan aplikasi. Ini mencegah pengaturan basi dari sesi pengukuran masa lalu memengaruhi pekerjaan hari ini secara diam-diam. Catatan miring kecil di Pengaturan mengingatkan Anda tentang perilaku ini.</p>
@@ -312,14 +318,14 @@
 <p>Sebagian besar material non-logam tidak memiliki koefisien suhu yang dipublikasikan dengan andal. Aplikasi menampilkan lencana <strong>"ref only"</strong> untuk ini — kecepatan tercantum mereka digunakan terlepas dari pengaturan suhu. Jika Anda memerlukan pengukuran akurat pada suhu non-kamar untuk material ini, lakukan kalibrasi in-situ dan simpan hasilnya sebagai material kustom.</p>
 <hr />
 <h2 id="photo-annotation">Anotasi foto</h2>
-<p>Setelah perhitungan yang berhasil, ketuk tombol <strong>📷 Anotasi foto</strong> untuk menumpangkan penanda sensor dan sumber pada foto pengaturan Anda.</p>
+<p>Setelah perhitungan yang berhasil, ketuk tombol <strong>📷 Anotasi foto</strong> untuk menumpangkan penanda sensor dan sumber pada foto pengaturan Anda. Anotasi foto tersedia di semua mode kecuali 3D dan 3D+.</p>
 <p><img alt="Anotasi foto" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="alur">Alur</h3>
 <ol>
 <li>Ketuk <strong>Anotasi foto</strong> — kamera sistem terbuka</li>
 <li>Ambil foto penempatan sensor Anda</li>
 <li>Aplikasi memuat foto ke dalam overlay anotasi</li>
-<li>Penanda sensor (A, B, C, D, E, F sesuai berlaku — hingga 6 sensor) dan penanda sumber ditempatkan secara otomatis berdasarkan perhitungan Anda</li>
+<li>Penanda sensor (A, B, C, D) dan penanda sumber ditempatkan secara otomatis berdasarkan perhitungan Anda</li>
 <li>Seret penanda apa pun untuk menyesuaikan posisi. Saat Anda menyesuaikan, posisi sumber dihitung ulang dari posisi sensor yang dikoreksi</li>
 <li>Ketuk <strong>Simpan</strong> untuk menyimpan, atau <strong>Ambil ulang</strong> untuk mencoba lagi</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Teks kesimpulan</li>
 <li>Visualisasi (plot geometri)</li>
 <li>Foto beranotasi (jika Anda mengambilnya)</li>
-<li>Baris footer suhu (jika kompensasi aktif)</li>
+<li>Suhu referensi (jika bukan 20 °C)</li>
 <li>Nomor halaman dan baris kredit</li>
 </ul>
 <h3 id="format-output">Format output</h3>
@@ -354,7 +360,7 @@
 <p>Pengaturan → <strong>Cadangan</strong> → ketuk "Simpan file cadangan". Aplikasi menghasilkan file JSON dan membuka sheet berbagi ponsel Anda. Simpan ke cloud drive Anda (Google Drive, iCloud, OneDrive), email ke diri sendiri, atau transfer dengan cara apa pun yang Anda suka.</p>
 <h3 id="pemulihan">Pemulihan</h3>
 <p>Pengaturan → <strong>Pemulihan</strong> → pilih file cadangan dari penyimpanan ponsel Anda. Aplikasi mengimpor material kustom, favorit, riwayat, dan pengaturan.</p>
-<p>⚠️ <strong>Pemulihan menggantikan data Anda saat ini.</strong> Jika Anda memiliki pengukuran penting di perangkat saat ini, cadangkan terlebih dahulu sebelum memulihkan dari cadangan yang berbeda.</p>
+<p><strong>Pemulihan hanya menambahkan yang belum ada.</strong> Semua yang sudah ada di perangkat ini tetap seperti semula.</p>
 <hr />
 <h2 id="settings">Pengaturan</h2>
 <p>Diakses melalui ikon roda gigi ⚙ di sudut kanan atas. Pengaturan adalah modal, bukan tab.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Tema</strong></td>
-<td>Terang, Gelap, atau Otomatis (ikuti sistem)</td>
+<td>Terang atau gelap: tombol di kanan atas, di sebelah ⚙</td>
 </tr>
 <tr>
 <td><strong>Satuan jarak</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Semua tab lain memiliki bidang input tertentu yang dikunci. Paywall muncul ketika pengguna gratis mengetuk bidang yang terkunci</li>
 </ul>
 <h3 id="apa-yang-dikunci">Apa yang dikunci</h3>
-<p>Bidang yang memerlukan Pro tersebar di:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- Mode 3D dan 3D+
-- Cadangan dan Pemulihan
-- Laporan PDF
-- Material kustom
-- Anotasi foto</p>
-<p>Pengguna gratis dapat MEMBUKA tab apa pun dan MELIHAT antarmuka. Mereka hanya tidak dapat memasukkan nilai ke dalam bidang input yang dikunci Pro.</p>
+<p>Bidang yang memerlukan Pro tersebar di:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>Mode 3D dan 3D+</li>
+</ul>
+<p>Laporan, pencadangan, material kustom, dan anotasi foto gratis. Pengguna gratis dapat MEMBUKA tab apa pun dan MELIHAT antarmuka. Mereka hanya tidak dapat memasukkan nilai ke dalam bidang input yang dikunci Pro.</p>
 <p><img alt="Bidang yang dikunci Pro" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall">Paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Ketika pengguna gratis mengetuk bidang yang terkunci, paywall meluncur menampilkan:
-- Ikon aplikasi dengan lencana PRO
-- Daftar fitur
-- Tombol buka kunci dengan harga ($19,99 default; dapat bervariasi menurut wilayah)
-- Penukaran kode promo (hanya Android — iOS menggunakan alur Kode Penawaran terpisah Apple)
-- Tautan promo opsional ke saluran komunitas</p>
+<p>Ketika pengguna gratis mengetuk bidang yang terkunci, paywall meluncur menampilkan:</p>
+<ul>
+<li>Ikon aplikasi dengan lencana PRO</li>
+<li>Daftar fitur</li>
+<li>Tombol buka kunci dengan harga ($19,99 default; dapat bervariasi menurut wilayah)</li>
+<li>Penukaran kode promo (hanya Android — iOS menggunakan alur Kode Penawaran terpisah Apple)</li>
+<li>Tautan promo opsional ke saluran komunitas</li>
+</ul>
 <h3 id="membeli-pro">Membeli Pro</h3>
 <p>Ketuk bidang yang terkunci, atau ketuk <strong>Tingkatkan ke Pro</strong> di Pengaturan. Menggunakan sistem pembayaran resmi platform Anda (Google Play di Android, Apple App Store di iOS).</p>
 <h3 id="memulihkan-pro-di-perangkat-baru">Memulihkan Pro di perangkat baru</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Tab Help dan tutorial</h2>
 <p>Tab <strong>Help</strong> mencakup tutorial dalam aplikasi, panduan praktik terbaik, dan informasi referensi.</p>
 <p><img alt="Tab Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Topik yang dibahas:
-- Peralatan apa yang Anda perlukan
-- Cara menempatkan sensor untuk akurasi terbaik
-- Tip kalibrasi
-- Skenario pengukuran umum
-- Tip untuk triangulasi dan penempatan 3D
-- Perutean kabel dan kualitas sinyal</p>
+<p>Topik yang dibahas:</p>
+<ul>
+<li>Peralatan apa yang Anda perlukan</li>
+<li>Cara menempatkan sensor untuk akurasi terbaik</li>
+<li>Tip kalibrasi</li>
+<li>Skenario pengukuran umum</li>
+<li>Tip untuk triangulasi dan penempatan 3D</li>
+<li>Perutean kabel dan kualitas sinyal</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Pemecahan masalah</h2>
 <h3 id="hasil-perhitungan-salah-atau-tidak-masuk-akal">Hasil perhitungan salah atau tidak masuk akal</h3>
@@ -465,10 +473,12 @@
 <li>Verifikasi pengukuran jarak Anda. Kesalahan beberapa mm menyebar.</li>
 </ol>
 <h3 id="toast-mengatakan-hasil-di-luar-rentang">Toast mengatakan "Hasil di luar rentang"</h3>
-<p>Matematika mengatakan sumbernya tidak berada di antara sensor Anda. Kemungkinan penyebab:
-- Sumber sebenarnya di luar garis/bidang sensor
-- Salah satu input Anda salah
-- Kecepatan kalibrasi terlalu jauh dari kenyataan</p>
+<p>Matematika mengatakan sumbernya tidak berada di antara sensor Anda. Kemungkinan penyebab:</p>
+<ul>
+<li>Sumber sebenarnya di luar garis/bidang sensor</li>
+<li>Salah satu input Anda salah</li>
+<li>Kecepatan kalibrasi terlalu jauh dari kenyataan</li>
+</ul>
 <h3 id="petunjuk-kecepatan-perhitungan-menampilkan-warna-peringatan">Petunjuk kecepatan perhitungan menampilkan warna peringatan</h3>
 <p>Kecepatan suara yang tersirat dari input Anda jauh dari material umum mana pun (kurang dari 50 m/s atau lebih dari 20.000 m/s). Periksa input Anda — kemungkinan kesalahan ketik di tCal atau jarak.</p>
 <h3 id="pemilih-materials-menampilkan-kecepatan-yang-berbeda-dari-yang-diharapkan">Pemilih Materials menampilkan kecepatan yang berbeda dari yang diharapkan</h3>
@@ -489,11 +499,13 @@
 <h3 id="input-numerik-secara-tak-terduga-melompat-ke-0">Input numerik secara tak terduga melompat ke 0</h3>
 <p>Berdasarkan desain: ketika Anda keluar fokus dari bidang numerik (ketuk di tempat lain), jika kosong, negatif, atau berisi teks non-numerik, ia melompat ke 0. Mencegah perhitungan yang rusak secara diam-diam dari input yang dihapus secara tidak sengaja. Input suhu dikecualikan (sebaliknya dikunci ke -40/+200). Koordinat sensor (X, Y, Z) adalah pengecualian: nilainya boleh negatif.</p>
 <h3 id="perlu-bantuan-lebih-lanjut">Perlu bantuan lebih lanjut</h3>
-<p>Hubungi <code>support@evdiag.net</code> dengan:
-- Model perangkat dan versi OS Anda
-- Versi aplikasi (Pengaturan → bagian bawah halaman)
-- Deskripsi tentang apa yang Anda coba
-- Tangkapan layar jika memungkinkan</p>
+<p>Hubungi <code>support@evdiag.net</code> dengan:</p>
+<ul>
+<li>Model perangkat dan versi OS Anda</li>
+<li>Versi aplikasi (Pengaturan → bagian bawah halaman)</li>
+<li>Deskripsi tentang apa yang Anda coba</li>
+<li>Tangkapan layar jika memungkinkan</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator dikembangkan oleh EVDiag. Kunjungi https://evdiag.net untuk pembaruan dan sumber daya.</em></p>
 

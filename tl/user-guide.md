@@ -145,7 +145,7 @@ Para sa bawat pares (A–B at A–C), ipasok ang:
 
 ### Basahin ang resulta
 
-Ipinapakita ng app ang posisyon ng pinagmulan bilang mga X, Y coordinate na nauugnay sa sensor A (sensor A sa origin, sensor B sa X axis). Ipinapakita ng visualization ang lahat ng tatlong sensor at ang lokasyon ng pinagmulan.
+Ipinapakita ng app kung gaano kalayo ang pinagmulan sa bawat sensor (A, B at C), at ipinapakita ng mapa kung nasaan ito. Kung dalawang posisyon ang pantay na tugma sa mga sukat, parehong ipinapakita ng app. Sumukat gamit ang **4-Sen+** para malaman kung alin ang tama.
 
 ![Resulta ng tatsulok](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Buksan ang Mga Setting (icon na ⚙) → Reference temperature. Ipasok ang tempe
 - Ang isang toast ay nagkukumpirma: *"Aluminum applied (6,284 m/s @ 60 °C) — N pares na-update"*
 - Ang "Closest material" hint ay naghahambing sa temperature-adjusted speeds
 - Ang mga naka-save na history entry ay nagre-record ng active temperature
-- Ang mga ulat ay may kasamang footer line: *"Reference temperature: 60 °C, compensation applied"*
+- Ipinapakita sa mga ulat ang reference temperature kung hindi ito 20 °C
 
 ### Reset sa app launch
 
@@ -263,7 +263,7 @@ Karamihan sa mga di-metal na materyal ay walang maaasahang inilathalang temperat
 
 ## Anotasyon ng larawan {#photo-annotation}
 
-Pagkatapos ng matagumpay na pagkalkula, i-tap ang button na **📷 I-annotate ang larawan** upang ilagay ang mga sensor at source marker sa isang larawan ng iyong setup.
+Pagkatapos ng matagumpay na pagkalkula, i-tap ang button na **📷 I-annotate ang larawan** upang ilagay ang mga sensor at source marker sa isang larawan ng iyong setup. Magagamit ang anotasyon ng larawan sa lahat ng mode maliban sa 3D at 3D+.
 
 ![Anotasyon ng larawan](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Pagkatapos ng matagumpay na pagkalkula, i-tap ang button na **📷 I-annotate an
 1. I-tap ang **I-annotate ang larawan** — bubukas ang system camera
 2. Kumuha ng larawan ng iyong sensor placement
 3. Niloload ng app ang larawan sa annotation overlay
-4. Awtomatikong inilalagay ang mga sensor marker (A, B, C, D, E, F kung naaangkop — hanggang 6 sensor) at ang source marker batay sa iyong pagkalkula
+4. Awtomatikong inilalagay ang mga sensor marker (A, B, C, D) at ang source marker batay sa iyong pagkalkula
 5. I-drag ang anumang marker upang ayusin nang maayos ang posisyon. Habang ina-adjust mo, ang posisyon ng pinagmulan ay kinakalkula muli mula sa mga itinatamang posisyon ng sensor
 6. I-tap ang **I-save** upang panatilihin, o **Kunin muli** upang subukan muli
 
@@ -295,7 +295,7 @@ I-tap ang button na **I-print ang resulta** sa anumang result screen upang makab
 - Konklusyon na teksto
 - Visualization (geometry plot)
 - Naka-annotate na larawan (kung kumuha ka ng isa)
-- Footer line ng temperatura (kung aktibo ang compensation)
+- Reference temperature (kung hindi 20 °C)
 - Numero ng pahina at linya ng kredito
 
 ### Format ng output
@@ -321,7 +321,7 @@ Mga Setting → **Backup** → i-tap ang "I-save ang backup file". Bumubuo ang a
 
 Mga Setting → **Pagpapanumbalik** → piliin ang backup file mula sa storage ng iyong telepono. Ini-import ng app ang mga custom na materyal, mga paborito, history, at mga setting.
 
-⚠️ **Pinapalitan ng pagpapanumbalik ang iyong kasalukuyang data.** Kung may mahalaga kang pagsukat sa kasalukuyang device, i-backup muna ang mga ito bago i-restore mula sa ibang backup.
+**Idinadagdag lang ng Restore ang kulang.** Mananatili ang lahat ng nasa device na ito na.
 
 ---
 
@@ -335,7 +335,7 @@ Naa-access sa pamamagitan ng ⚙ gear icon sa kanang itaas. Ang Mga Setting ay i
 |---|---|
 | **Mag-upgrade sa Pro** | Bumili o matuto tungkol sa mga tampok ng Pro ($19.99) |
 | **Wika** | Wika ng display ng app (30 suportado) |
-| **Tema** | Light, Dark, o Auto (sundan ang sistema) |
+| **Tema** | Maliwanag o madilim: button sa kanang itaas, katabi ng ⚙ |
 | **Yunit ng distansya** | cm o pulgada |
 | **Reference temperature** | Aktibong temperatura para sa compensation, -40 hanggang +200 °C |
 | **Header ng ulat** | Custom na teksto sa tuktok ng mga nabuong ulat |
@@ -357,12 +357,8 @@ Ginagamit ng NVH Source Locator ang isang **feature-locked freemium model**:
 Ang mga field na kailangan ng Pro ay nakakalat sa:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Mga 3D at 3D+ na mode
-- Backup at Pagpapanumbalik
-- Mga PDF na ulat
-- Mga custom na materyal
-- Anotasyon ng larawan
 
-Maaaring BUKSAN ng isang libreng user ang anumang tab at MAKITA ang interface. Hindi lang sila maaaring maglagay ng mga halaga sa mga Pro-locked na input field.
+Libre ang mga ulat, backup, sariling materyales at anotasyon ng larawan. Maaaring BUKSAN ng isang libreng user ang anumang tab at MAKITA ang interface. Hindi lang sila maaaring maglagay ng mga halaga sa mga Pro-locked na input field.
 
 ![Pro-locked na field](../screenshots/11-pro-locked-field.png)
 

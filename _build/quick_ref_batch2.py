@@ -29,8 +29,8 @@ Jednostránkový přehled. Úplné podrobnosti naleznete v **Uživatelská pří
 | Záložka | Výstup | Pole Pro? |
 |---|---|---|
 | 2-Sensor | Vzdálenost podél čáry | Ne (zcela zdarma) |
-| 3-Sensor | X, Y na ploše | Ano |
-| 3-Sen+ | X, Y s LSQ ze 3 párů | Ano |
+| 3-Sensor | Vzdálenosti od A, B a C | Ano |
+| 3-Sen+ | Vzdálenosti od A, B a C (LSQ: A–B, A–C, B–C) | Ano |
 | 4-Sensor | X, Y ze dvou párů (A–B + C–D) | Ano |
 | 4-Sen+ | X, Y ze 4 senzorů, libovolná poloha | Ano |
 | 3D | X, Y, Z ze 4 senzorů | Ano |
@@ -69,7 +69,7 @@ Nastavení → Referenční teplota, rozsah **-40 až +200 °C**.
 - Zdarma: záložka 2-Sensor plně funkční, bez omezení
 - Pro: Ostatní záložky jsou přístupné, ale obsahují **pole se zlatým zámkem**, která po klepnutí zobrazí paywall
 
-Pro odemyká: 3-Sensor až 3D+, vlastní materiály, zálohu/obnovu, PDF zprávy, popisky fotografií.
+Pro odemyká: 3-Sensor až 3D+. Zprávy, záloha, vlastní materiály a popis fotografií jsou zdarma.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -77,7 +77,7 @@ Pro odemyká: 3-Sensor až 3D+, vlastní materiály, zálohu/obnovu, PDF zprávy
 
 ## Zprávy a záloha
 
-Tlačítko **Tisk výsledku** na libovolné obrazovce s výsledky → PDF s hlavičkou, vstupy, výsledkem, vizualizací, fotografií (pokud byla pořízena) a zápatím s teplotou (když je kompenzace aktivní).
+Tlačítko **Tisk výsledku** na libovolné obrazovce s výsledky → PDF s hlavičkou, vstupy, výsledkem, vizualizací, fotografií (pokud byla pořízena) a referenční teplotou (pokud není 20 °C).
 
 Hlavičku přizpůsobte v Nastavení → Hlavička zprávy.
 
@@ -98,7 +98,7 @@ Automatické obnovení proběhne tiše, když se po externím uplatnění promo 
 
 - **Výsledek mimo rozsah?** Zkontrolujte znaménko `tEvent` / První senzor / vzdálenost senzorů
 - **Špatný nejbližší materiál?** Referenční teplota je pravděpodobně nastavená omylem — zkontrolujte Nastavení
-- **Obnovení nákupu selhává?** Ověřte stejný účet obchodu; pokud problém přetrvává, přeinstalujte
+- **Obnovení nákupu selhává?** Ověřte stejný účet obchodu. Zkontrolujte připojení k internetu a znovu klepněte na obnovení. Aplikaci neodinstalujte: tím se smaže historie i vlastní materiály
 - **Pole nastaveno na 0?** Prázdné/záporné vstupy se automaticky nastaví při ztrátě fokusu — zadejte hodnotu znovu
 - **Tlačítka stepperu zmizela?** Zobrazují se vedle polí s `data-step` — restartujte aplikaci, pokud chybí
 - **Varování o zastaralé teplotě?** Při každém spuštění se resetuje na 20 — pro tuto relaci znovu nastavte
@@ -132,8 +132,8 @@ Jednostranový prehľad. Úplné podrobnosti nájdete v **Používateľská prí
 | Záložka | Výstup | Polia Pro? |
 |---|---|---|
 | 2-Sensor | Vzdialenosť pozdĺž čiary | Nie (úplne zadarmo) |
-| 3-Sensor | X, Y na ploche | Áno |
-| 3-Sen+ | X, Y s LSQ z 3 párov | Áno |
+| 3-Sensor | Vzdialenosti od A, B a C | Áno |
+| 3-Sen+ | Vzdialenosti od A, B a C (LSQ: A–B, A–C, B–C) | Áno |
 | 4-Sensor | X, Y z dvoch párov (A–B + C–D) | Áno |
 | 4-Sen+ | X, Y zo 4 senzorov, ľubovoľná poloha | Áno |
 | 3D | X, Y, Z zo 4 senzorov | Áno |
@@ -172,7 +172,7 @@ Nastavenia → Referenčná teplota, rozsah **-40 až +200 °C**.
 - Zadarmo: záložka 2-Sensor plne funkčná, bez obmedzení
 - Pro: Ostatné záložky sú prístupné, ale obsahujú **polia so zlatým zámkom**, ktoré po klepnutí zobrazia paywall
 
-Pro odomkne: 3-Sensor až 3D+, vlastné materiály, zálohu/obnovu, PDF správy, popisky fotografií.
+Pro odomkne: 3-Sensor až 3D+. Správy, záloha, vlastné materiály a popis fotografií sú zadarmo.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -180,7 +180,7 @@ Pro odomkne: 3-Sensor až 3D+, vlastné materiály, zálohu/obnovu, PDF správy,
 
 ## Správy a záloha
 
-Tlačidlo **Tlačiť výsledok** na ľubovoľnej obrazovke s výsledkami → PDF s hlavičkou, vstupmi, výsledkom, vizualizáciou, fotografiou (ak bola urobená) a pätou s teplotou (keď je kompenzácia aktívna).
+Tlačidlo **Tlačiť výsledok** na ľubovoľnej obrazovke s výsledkami → PDF s hlavičkou, vstupmi, výsledkom, vizualizáciou, fotografiou (ak bola urobená) a referenčnou teplotou (ak nie je 20 °C).
 
 Hlavičku prispôsobte v Nastavenia → Hlavička správy.
 
@@ -201,7 +201,7 @@ Automatické obnovenie prebehne potichu, keď sa po externom uplatnení promo k�
 
 - **Výsledok mimo rozsah?** Skontrolujte znamienko `tEvent` / Prvý senzor / vzdialenosť senzorov
 - **Nesprávny najbližší materiál?** Referenčná teplota je pravdepodobne nastavená omylom — skontrolujte Nastavenia
-- **Obnovenie nákupu zlyháva?** Overte rovnaký účet obchodu; ak problém pretrváva, preinštalujte
+- **Obnovenie nákupu zlyháva?** Overte rovnaký účet obchodu. Skontrolujte pripojenie k internetu a znova ťuknite na obnovenie. Aplikáciu neodinštalujte: tým sa vymaže história aj vlastné materiály
 - **Pole nastavené na 0?** Prázdne/záporné vstupy sa automaticky nastavia pri strate fokusu — zadajte hodnotu znova
 - **Tlačidlá stepperu zmizli?** Zobrazujú sa vedľa polí s `data-step` — reštartujte aplikáciu, ak chýbajú
 - **Varovanie o zastaranej teplote?** Pri každom spustení sa resetuje na 20 — pre túto reláciu znova nastavte
@@ -235,8 +235,8 @@ Egyoldalas összefoglaló. A teljes részletekért lásd **Felhasználói kézik
 | Fül | Kimenet | Pro mezők? |
 |---|---|---|
 | 2-Sensor | Távolság a vonal mentén | Nem (teljesen ingyenes) |
-| 3-Sensor | X, Y egy felületen | Igen |
-| 3-Sen+ | X, Y LSQ-val 3 páron | Igen |
+| 3-Sensor | Távolság A, B és C érzékelőtől | Igen |
+| 3-Sen+ | Távolság A, B és C érzékelőtől (LSQ: A–B, A–C, B–C) | Igen |
 | 4-Sensor | X, Y két párból (A–B + C–D) | Igen |
 | 4-Sen+ | X, Y 4 érzékelőből, tetszőleges pozíció | Igen |
 | 3D | X, Y, Z 4 érzékelőből | Igen |
@@ -275,7 +275,7 @@ Beállítások → Referencia hőmérséklet, tartomány **-40 - +200 °C**.
 - Ingyenes: 2-Sensor fül teljesen funkcionális, korlátozások nélkül
 - Pro: Más fülek elérhetők, de **arany lakat mezőket** tartalmaznak, amelyek koppintáskor megjelenítik a paywallt
 
-A Pro feloldja: 3-Sensor-tól 3D+-ig, egyéni anyagok, biztonsági mentés/visszaállítás, PDF jelentések, fénykép-annotáció.
+A Pro feloldja: 3-Sensor-tól 3D+-ig. A jelentések, a biztonsági mentés, a saját anyagok és a fényképek jelölése ingyenes.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -283,7 +283,7 @@ A Pro feloldja: 3-Sensor-tól 3D+-ig, egyéni anyagok, biztonsági mentés/vissz
 
 ## Jelentések és biztonsági mentés
 
-Az **Eredmény nyomtatása** gomb bármely eredményképernyőn → PDF fejléccel, bemenetekkel, eredménnyel, vizualizációval, fényképpel (ha készült) és hőmérsékleti lábléccel (amikor a kompenzáció aktív).
+Az **Eredmény nyomtatása** gomb bármely eredményképernyőn → PDF fejléccel, bemenetekkel, eredménnyel, vizualizációval, fényképpel (ha készült) és referencia-hőmérséklettel (ha nem 20 °C).
 
 A fejlécet a Beállítások → Jelentés fejléce alatt szabhatja testre.
 
@@ -304,7 +304,7 @@ Az automatikus visszaállítás csendben történik, amikor visszatér az alkalm
 
 - **Eredmény tartományon kívül?** Ellenőrizze a `tEvent` előjelét / Első érzékelőt / érzékelők távolságát
 - **Rossz legközelebbi anyag?** A referencia hőmérséklet valószínűleg véletlenül van beállítva — ellenőrizze a Beállításokat
-- **Vásárlás visszaállítása sikertelen?** Ellenőrizze az azonos áruházi fiókot; ha továbbra is fennáll, telepítse újra
+- **Vásárlás visszaállítása sikertelen?** Ellenőrizze az azonos áruházi fiókot. Ellenőrizze az internetkapcsolatot, majd koppintson újra a visszaállításra. Ne távolítsa el az alkalmazást: azzal törlődnek az előzmények és az egyéni anyagok
 - **Mező 0-ra állítva?** Az üres/negatív bemenetek automatikusan beállnak a fókusz elvesztésekor — adja meg újra az értéket
 - **Eltűntek a léptetőgombok?** A `data-step` mezők mellett jelennek meg — indítsa újra az alkalmazást, ha hiányoznak
 - **Elavult hőmérséklet figyelmeztetés?** Minden induláskor 20-ra áll vissza — állítsa be újra ehhez a munkamenethez
@@ -338,8 +338,8 @@ Jednostranični pregled. Za pune detalje pogledajte **Korisnički priručnik**.
 | Kartica | Izlaz | Pro polja? |
 |---|---|---|
 | 2-Sensor | Udaljenost duž linije | Ne (potpuno besplatno) |
-| 3-Sensor | X, Y na površini | Da |
-| 3-Sen+ | X, Y s LSQ-om iz 3 para | Da |
+| 3-Sensor | Udaljenosti od A, B i C | Da |
+| 3-Sen+ | Udaljenosti od A, B i C (LSQ: A–B, A–C, B–C) | Da |
 | 4-Sensor | X, Y iz dva para (A–B + C–D) | Da |
 | 4-Sen+ | X, Y iz 4 senzora, bilo koja pozicija | Da |
 | 3D | X, Y, Z iz 4 senzora | Da |
@@ -378,7 +378,7 @@ Postavke → Referentna temperatura, raspon **-40 do +200 °C**.
 - Besplatno: kartica 2-Sensor potpuno funkcionalna, bez ograničenja
 - Pro: Druge kartice dostupne, ali sa **zlatnim katancima na poljima** koji pri dodiru prikazuju paywall
 
-Pro otključava: 3-Sensor do 3D+, prilagođene materijale, sigurnosno kopiranje/vraćanje, PDF izvješća, označavanje fotografija.
+Pro otključava: 3-Sensor do 3D+. Izvješća, sigurnosna kopija, vlastiti materijali i označavanje fotografija besplatni su.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -386,7 +386,7 @@ Pro otključava: 3-Sensor do 3D+, prilagođene materijale, sigurnosno kopiranje/
 
 ## Izvješća i sigurnosno kopiranje
 
-Gumb **Ispiši rezultat** na bilo kojem zaslonu rezultata → PDF sa zaglavljem, ulazima, rezultatom, vizualizacijom, fotografijom (ako je snimljena) i podnožjem s temperaturom (kada je kompenzacija aktivna).
+Gumb **Ispiši rezultat** na bilo kojem zaslonu rezultata → PDF sa zaglavljem, ulazima, rezultatom, vizualizacijom, fotografijom (ako je snimljena) i referentnom temperaturom (ako nije 20 °C).
 
 Prilagodite zaglavlje u Postavke → Zaglavlje izvješća.
 
@@ -407,7 +407,7 @@ Automatsko vraćanje događa se tiho kada se vratite u aplikaciju nakon vanjske 
 
 - **Rezultat izvan raspona?** Provjerite predznak `tEvent` / Prvi senzor / razmak senzora
 - **Pogrešan najbliži materijal?** Referentna temperatura vjerojatno je slučajno postavljena — provjerite postavke
-- **Vraćanje kupnje ne uspijeva?** Provjerite isti račun trgovine; ponovno instalirajte ako problem traje
+- **Vraćanje kupnje ne uspijeva?** Provjerite isti račun trgovine. Provjerite internetsku vezu, a zatim ponovno dodirnite vraćanje kupnje. Nemojte deinstalirati aplikaciju: time se brišu povijest i vlastiti materijali
 - **Polje postavljeno na 0?** Prazni/negativni unosi automatski se postavljaju pri gubitku fokusa — ponovno unesite vrijednost
 - **Nestale tipke step-pera?** Pojavljuju se uz polja s `data-step` — ponovno pokrenite aplikaciju ako nedostaju
 - **Upozorenje o zastarjeloj temperaturi?** Resetira se na 20 pri svakom pokretanju — ponovno postavite za ovu sesiju
@@ -441,8 +441,8 @@ Kontakt `support@evdiag.net` — navedite model uređaja, verziju aplikacije (Po
 | Раздел | Изход | Полета Pro? |
 |---|---|---|
 | 2-Sensor | Разстояние по линия | Не (изцяло безплатно) |
-| 3-Sensor | X, Y на повърхност | Да |
-| 3-Sen+ | X, Y с LSQ от 3 двойки | Да |
+| 3-Sensor | Разстояния от A, B и C | Да |
+| 3-Sen+ | Разстояния от A, B и C (LSQ: A–B, A–C, B–C) | Да |
 | 4-Sensor | X, Y от две двойки (A–B + C–D) | Да |
 | 4-Sen+ | X, Y от 4 сензора, произволна позиция | Да |
 | 3D | X, Y, Z от 4 сензора | Да |
@@ -481,7 +481,7 @@ Kontakt `support@evdiag.net` — navedite model uređaja, verziju aplikacije (Po
 - Безплатно: разделът 2-Sensor е напълно функционален, без ограничения
 - Pro: Други раздели са достъпни, но имат **полета със златен катинар**, които показват paywall при докосване
 
-Pro отключва: 3-Sensor до 3D+, потребителски материали, архивиране/възстановяване, PDF отчети, анотация на снимки.
+Pro отключва: 3-Sensor до 3D+. Отчетите, резервното копие, собствените материали и анотирането на снимки са безплатни.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -489,7 +489,7 @@ Pro отключва: 3-Sensor до 3D+, потребителски матери
 
 ## Отчети и архивиране
 
-Бутонът **Печат на резултата** на всеки екран с резултати → PDF с заглавна част, входни данни, резултат, визуализация, снимка (ако е направена) и долен колонтитул с температура (когато компенсацията е активна).
+Бутонът **Печат на резултата** на всеки екран с резултати → PDF с заглавна част, входни данни, резултат, визуализация, снимка (ако е направена) и референтна температура (ако не е 20 °C).
 
 Персонализирайте заглавната част в Настройки → Заглавна част на отчета.
 
@@ -510,7 +510,7 @@ Pro отключва: 3-Sensor до 3D+, потребителски матери
 
 - **Резултат извън диапазона?** Проверете знака на `tEvent` / Първи сензор / разстоянието между сензорите
 - **Грешен най-близък материал?** Референтната температура вероятно е зададена случайно — проверете Настройките
-- **Възстановяването на покупката е неуспешно?** Проверете същия акаунт на магазина; преинсталирайте, ако проблемът продължава
+- **Възстановяването на покупката е неуспешно?** Проверете същия акаунт на магазина. Проверете интернет връзката си и отново докоснете възстановяването. Не деинсталирайте приложението: това изтрива историята и собствените ви материали
 - **Полето е зададено на 0?** Празните/отрицателни входни данни автоматично се настройват при загуба на фокус — въведете отново стойността
 - **Изчезнали бутони на стъпковия инструмент?** Появяват се до полета с `data-step` — рестартирайте приложението, ако липсват
 - **Предупреждение за остаряла температура?** Нулира се до 20 при всяко стартиране — задайте отново за тази сесия
@@ -544,8 +544,8 @@ En sammanfattning på en sida. För fullständiga detaljer, se **Användarhandbo
 | Flik | Utdata | Pro-fält? |
 |---|---|---|
 | 2-Sensor | Avstånd längs linje | Nej (helt gratis) |
-| 3-Sensor | X, Y på en yta | Ja |
-| 3-Sen+ | X, Y med LSQ över 3 par | Ja |
+| 3-Sensor | Avstånd från A, B och C | Ja |
+| 3-Sen+ | Avstånd från A, B och C (LSQ: A–B, A–C, B–C) | Ja |
 | 4-Sensor | X, Y från två par (A–B + C–D) | Ja |
 | 4-Sen+ | X, Y från 4 sensorer, valfri position | Ja |
 | 3D | X, Y, Z från 4 sensorer | Ja |
@@ -584,7 +584,7 @@ Inställningar → Referenstemperatur, intervall **-40 till +200 °C**.
 - Gratis: 2-Sensor flik fullt funktionell, utan begränsningar
 - Pro: Andra flikar är tillgängliga men har **fält med guldlås** som visar paywall vid tryck
 
-Pro låser upp: 3-Sensor till 3D+, anpassade material, säkerhetskopiering/återställning, PDF-rapporter, fotoannotering.
+Pro låser upp: 3-Sensor till 3D+. Rapporter, säkerhetskopiering, egna material och fotoannotering är gratis.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -592,7 +592,7 @@ Pro låser upp: 3-Sensor till 3D+, anpassade material, säkerhetskopiering/åter
 
 ## Rapporter och säkerhetskopiering
 
-**Skriv ut resultat**-knappen på vilken resultatskärm som helst → PDF med rubrik, indata, resultat, visualisering, foto (om taget) och temperaturfot (när kompensation är aktiv).
+**Skriv ut resultat**-knappen på vilken resultatskärm som helst → PDF med rubrik, indata, resultat, visualisering, foto (om taget) och referenstemperatur (om den inte är 20 °C).
 
 Anpassa rubriken i Inställningar → Rapportrubrik.
 
@@ -613,7 +613,7 @@ Automatisk återställning sker tyst när du återvänder till appen efter att h
 
 - **Resultat utanför intervallet?** Kontrollera tecknet på `tEvent` / Första sensor / sensoravstånd
 - **Närmaste material fel?** Referenstemperaturen är förmodligen oavsiktligt inställd — kontrollera Inställningar
-- **Återställ köp misslyckas?** Verifiera samma butikskonto; installera om om det kvarstår
+- **Återställ köp misslyckas?** Verifiera samma butikskonto. Kontrollera internetanslutningen och tryck på Återställ igen. Avinstallera inte appen: då raderas din historik och dina egna material
 - **Fältet snappat till 0?** Tomma/negativa indata snappar automatiskt vid fokusförlust — ange värdet igen
 - **Stegknappar borta?** De visas bredvid fält med `data-step` — starta om appen om de saknas
 - **Föråldrad temperaturvarning?** Återställs till 20 vid varje start — ställ in igen för denna session
@@ -647,8 +647,8 @@ En sammendrag på én side. For fullstendige detaljer, se **Brukerhåndbok**.
 | Fane | Utgang | Pro-felter? |
 |---|---|---|
 | 2-Sensor | Avstand langs linje | Nei (helt gratis) |
-| 3-Sensor | X, Y på en flate | Ja |
-| 3-Sen+ | X, Y med LSQ over 3 par | Ja |
+| 3-Sensor | Avstander fra A, B og C | Ja |
+| 3-Sen+ | Avstander fra A, B og C (LSQ: A–B, A–C, B–C) | Ja |
 | 4-Sensor | X, Y fra to par (A–B + C–D) | Ja |
 | 4-Sen+ | X, Y fra 4 sensorer, vilkårlig posisjon | Ja |
 | 3D | X, Y, Z fra 4 sensorer | Ja |
@@ -687,7 +687,7 @@ Innstillinger → Referansetemperatur, område **-40 til +200 °C**.
 - Gratis: 2-Sensor-fanen er fullt funksjonell, uten begrensninger
 - Pro: Andre faner er tilgjengelige, men har **felter med gylden hengelås** som viser paywall ved trykk
 
-Pro låser opp: 3-Sensor til 3D+, egendefinerte materialer, sikkerhetskopiering/gjenoppretting, PDF-rapporter, fotoanmerkning.
+Pro låser opp: 3-Sensor til 3D+. Rapporter, sikkerhetskopi, egne materialer og fotoannotering er gratis.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -695,7 +695,7 @@ Pro låser opp: 3-Sensor til 3D+, egendefinerte materialer, sikkerhetskopiering/
 
 ## Rapporter og sikkerhetskopiering
 
-**Skriv ut resultat**-knappen på enhver resultatskjerm → PDF med overskrift, inndata, resultat, visualisering, bilde (hvis tatt) og temperaturbunntekst (når kompensasjon er aktiv).
+**Skriv ut resultat**-knappen på enhver resultatskjerm → PDF med overskrift, inndata, resultat, visualisering, bilde (hvis tatt) og referansetemperatur (hvis den ikke er 20 °C).
 
 Tilpass overskriften i Innstillinger → Rapportoverskrift.
 
@@ -716,7 +716,7 @@ Automatisk gjenoppretting skjer stille når du returnerer til appen etter å ha 
 
 - **Resultat utenfor område?** Sjekk tegnet på `tEvent` / Første sensor / sensoravstand
 - **Nærmeste materiale feil?** Referansetemperaturen er sannsynligvis utilsiktet satt — sjekk Innstillinger
-- **Gjenopprett kjøp mislykkes?** Verifiser samme butikkonto; installer på nytt hvis det vedvarer
+- **Gjenopprett kjøp mislykkes?** Verifiser samme butikkonto. Kontroller internettforbindelsen, og trykk på Gjenopprett igjen. Ikke avinstaller appen: da slettes historikken og dine egne materialer
 - **Felt satt til 0?** Tomme/negative inndata settes automatisk ved fokustap — skriv inn verdien på nytt
 - **Stegknapper borte?** De vises ved siden av felter med `data-step` — start appen på nytt hvis de mangler
 - **Foreldet temperaturadvarsel?** Tilbakestilles til 20 ved hver start — sett på nytt for denne økten
@@ -750,8 +750,8 @@ Yhden sivun yhteenveto. Täydet tiedot löytyvät **Käyttöopas** -tiedostosta.
 | Välilehti | Tuloste | Pro-kentät? |
 |---|---|---|
 | 2-Sensor | Etäisyys viivaa pitkin | Ei (täysin ilmainen) |
-| 3-Sensor | X, Y pinnalla | Kyllä |
-| 3-Sen+ | X, Y LSQ:lla 3 parista | Kyllä |
+| 3-Sensor | Etäisyydet antureista A, B ja C | Kyllä |
+| 3-Sen+ | Etäisyydet antureista A, B ja C (LSQ: A–B, A–C, B–C) | Kyllä |
 | 4-Sensor | X, Y kahdesta parista (A–B + C–D) | Kyllä |
 | 4-Sen+ | X, Y 4 anturista, mikä tahansa sijainti | Kyllä |
 | 3D | X, Y, Z 4 anturista | Kyllä |
@@ -790,7 +790,7 @@ Asetukset → Vertailulämpötila, alue **-40 - +200 °C**.
 - Ilmainen: 2-Sensor välilehti täysin toimiva, ei rajoituksia
 - Pro: Muut välilehdet käytettävissä, mutta sisältävät **kultaisia lukko-kenttiä**, jotka näyttävät paywallin napautettaessa
 
-Pro avaa: 3-Sensor - 3D+, mukautetut materiaalit, varmuuskopiointi/palautus, PDF-raportit, valokuvan annotointi.
+Pro avaa: 3-Sensor - 3D+. Raportit, varmuuskopio, omat materiaalit ja valokuvan merkintä ovat maksuttomia.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -798,7 +798,7 @@ Pro avaa: 3-Sensor - 3D+, mukautetut materiaalit, varmuuskopiointi/palautus, PDF
 
 ## Raportit ja varmuuskopiointi
 
-**Tulosta tulos** -painike millä tahansa tulosnäytöllä → PDF, jossa on otsikko, syötteet, tulos, visualisointi, valokuva (jos otettu) ja lämpötila-alatunniste (kun kompensointi on aktiivinen).
+**Tulosta tulos** -painike millä tahansa tulosnäytöllä → PDF, jossa on otsikko, syötteet, tulos, visualisointi, valokuva (jos otettu) ja viitelämpötila (jos se ei ole 20 °C).
 
 Mukauta otsikkoa kohdassa Asetukset → Raportin otsikko.
 
@@ -819,7 +819,7 @@ Automaattinen palautus tapahtuu hiljaa, kun palaat sovellukseen lunastettuasi pr
 
 - **Tulos alueen ulkopuolella?** Tarkista `tEvent`-merkki / Ensimmäinen anturi / antureiden välimatka
 - **Väärä lähin materiaali?** Vertailulämpötila on todennäköisesti vahingossa asetettu — tarkista Asetukset
-- **Ostoksen palauttaminen epäonnistuu?** Vahvista sama kaupan tili; asenna uudelleen, jos ongelma jatkuu
+- **Ostoksen palauttaminen epäonnistuu?** Vahvista sama kaupan tili. Tarkista internetyhteys ja napauta palautusta uudelleen. Älä poista sovellusta: se poistaa historiasi ja omat materiaalisi
 - **Kenttä asetettu nollaan?** Tyhjät/negatiiviset syötteet asettuvat automaattisesti kohdistuksen menetyksessä — syötä arvo uudelleen
 - **Lisäyspainikkeet poissa?** Ne näkyvät `data-step`-kenttien vieressä — käynnistä sovellus uudelleen, jos puuttuvat
 - **Vanhentunut lämpötilavaroitus?** Palautuu 20:een jokaisella käynnistyksellä — aseta uudelleen tälle istunnolle

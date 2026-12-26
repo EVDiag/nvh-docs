@@ -218,11 +218,13 @@
 <li><strong>Ensimmäinen anturi</strong>: mikä anturi kuuli tapahtuman ensimmäisenä (A vai B)</li>
 </ul>
 <h3 id="vaihe-4-lue-tulos">Vaihe 4: Lue tulos</h3>
-<p>Sovellus näyttää lähteen sijainnin etäisyytenä anturista A:
-- Tulos = 0: lähde on anturin A kohdalla
-- Tulos = etäisyys: lähde on anturin B kohdalla
-- Tulos välissä: lähde on niiden välissä
-- Tulos ulkopuolella: lähde on yhden anturin takana (toast varoittaa)</p>
+<p>Sovellus näyttää lähteen sijainnin etäisyytenä anturista A:</p>
+<ul>
+<li>Tulos = 0: lähde on anturin A kohdalla</li>
+<li>Tulos = etäisyys: lähde on anturin B kohdalla</li>
+<li>Tulos välissä: lähde on niiden välissä</li>
+<li>Tulos ulkopuolella: lähde on yhden anturin takana (toast varoittaa)</li>
+</ul>
 <p>Tuloskortti näyttää molemmat etäisyydet (A:sta, B:stä) ja osoittaa, mikä anturi on lähempänä.</p>
 <h3 id="vaihe-5-valinnainen-merkitse-valokuva">Vaihe 5 (valinnainen): Merkitse valokuva</h3>
 <p>Napauta <strong>📷 Merkitse valokuva</strong> ottaaksesi valokuvan asennuksesta. Sovellus asettaa merkit antureille A, B ja lähteelle. Hyödyllinen raportteihin.</p>
@@ -234,12 +236,14 @@
 <p>Aseta kolme anturia rakenteellesi muodostaen kolmion. Tasakylkinen, suorakulmainen tai eripuolinen — sovellus käsittelee kaikki geometriat.</p>
 <h3 id="syota-tiedot">Syötä tiedot</h3>
 <p><strong>Kolmion sivun pituudet</strong> -osiossa, syötä fyysinen etäisyys kaikille kolmelle sivulle (A–B, A–C, B–C).</p>
-<p>Kullekin parille (A–B ja A–C) syötä:
-- <strong>tCal</strong>: kalibrointiaika (täyttyy automaattisesti materiaalista)
-- <strong>tEvent</strong>: mitattu aikaero melutapahtumalle
-- <strong>Ensimmäinen anturi</strong>: mikä kuuli sen ensimmäisenä</p>
+<p>Kullekin parille (A–B ja A–C) syötä:</p>
+<ul>
+<li><strong>tCal</strong>: kalibrointiaika (täyttyy automaattisesti materiaalista)</li>
+<li><strong>tEvent</strong>: mitattu aikaero melutapahtumalle</li>
+<li><strong>Ensimmäinen anturi</strong>: mikä kuuli sen ensimmäisenä</li>
+</ul>
 <h3 id="lue-tulos">Lue tulos</h3>
-<p>Sovellus näyttää lähteen sijainnin X-, Y-koordinaatteina suhteessa anturiin A (anturi A origossa, anturi B X-akselilla). Visualisointi näyttää kaikki kolme anturia ja lähteen sijainnin.</p>
+<p>Sovellus näyttää, kuinka kaukana lähde on kustakin anturista (A, B ja C), ja kartta näyttää, missä se on. Jos kaksi sijaintia sopii mittauksiin yhtä hyvin, sovellus näyttää molemmat. Selvitä oikea mittaamalla <strong>4-Sen+</strong>-tilassa.</p>
 <p><img alt="Kolmion tulos" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Pro+-tilat</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Sama kolmioasennus kuin 3-Sensor, mutta kalibroi JA mittaa kaikki kolme paria (A–B, A–C, B–C). Ratkaisija käyttää kaikkia 3 TDOA:ta pienimmän neliösumman sovituksessa — vahvempi mittausäänekohinaa ja anisotrooppisia materiaaleja vastaan. Parikohtaiset jäännökset raportoidaan, joten voit havaita epäjohdonmukaiset mittaukset.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Aseta neljä anturia alueen ympärille:
-- <strong>A–B</strong> = vaakatasoinen pari (vasen/oikea sivu)
-- <strong>C–D</strong> = pystysuora pari (ylä/ala sivut)</p>
+<p>Aseta neljä anturia alueen ympärille:</p>
+<ul>
+<li><strong>A–B</strong> = vaakatasoinen pari (vasen/oikea sivu)</li>
+<li><strong>C–D</strong> = pystysuora pari (ylä/ala sivut)</li>
+</ul>
 <p>Suorita ensin pari A–B (vaakatasoinen), sitten pari C–D (pystysuora). 2D-kartta näyttää leikkauspisteen. Jokainen pari kalibroidaan erikseen — hyödyllistä, kun materiaali vaihtelee rakenteen yli.</p>
 <h3 id="4-sen-edistynyt-2d">4-Sen+ (Edistynyt 2D)</h3>
 <p>Neljä anturia missä tahansa sijainnissa (ei pakotettu suorakaiteeksi). Parita A jokaisen B:n, C:n, D:n kanssa ja kalibroi erikseen. Ylidefinoituun pienimmän neliösumman ratkaisija laskee parikohtaisen mittausäänen keskimäärän ja raportoi parikohtaiset jäännökset.</p>
@@ -303,7 +309,7 @@
 <li>Toast vahvistaa: <em>"Alumiini sovellettu (6 284 m/s @ 60 °C) — N paria päivitetty"</em></li>
 <li>"Lähin materiaali" -vihje vertailee lämpötilan mukaan säädettyihin nopeuksiin</li>
 <li>Tallennetut historiamerkinnät kirjaavat aktiivisen lämpötilan</li>
-<li>Raportit sisältävät alatunnisteen: <em>"Viitelämpötila: 60 °C, kompensointi sovellettu"</em></li>
+<li>Raporteissa näkyy viitelämpötila, jos se ei ole 20 °C</li>
 </ul>
 <h3 id="nollaus-sovelluksen-kaynnistyksessa">Nollaus sovelluksen käynnistyksessä</h3>
 <p>Viitelämpötila <strong>nollautuu aina 20 °C:hen</strong>, kun käynnistät sovelluksen. Tämä estää vanhentuneita asetuksia aiemmasta mittausistunnosta hiljaa vaikuttamasta tämän päivän työhön. Pieni kursiivinen merkintä Asetuksissa muistuttaa sinua tästä käyttäytymisestä.</p>
@@ -312,14 +318,14 @@
 <p>Useimmilla ei-metallisilla materiaaleilla ei ole luotettavia julkaistuja lämpötilakertoimia. Sovellus näyttää niille <strong>"ref only"</strong>-merkin — niiden listattu nopeus käytetään riippumatta lämpötila-asetuksesta. Jos tarvitset tarkkoja mittauksia ei-huoneenlämpötiloissa näille materiaaleille, suorita in-situ-kalibrointi ja tallenna tulos mukautettuna materiaalina.</p>
 <hr />
 <h2 id="photo-annotation">Valokuvan merkintä</h2>
-<p>Onnistuneen laskennan jälkeen, napauta <strong>📷 Merkitse valokuva</strong> -painiketta asettaaksesi anturi- ja lähdemerkit asennuksesi valokuvan päälle.</p>
+<p>Onnistuneen laskennan jälkeen, napauta <strong>📷 Merkitse valokuva</strong> -painiketta asettaaksesi anturi- ja lähdemerkit asennuksesi valokuvan päälle. Valokuvan merkintä on käytettävissä kaikissa tiloissa paitsi 3D ja 3D+.</p>
 <p><img alt="Valokuvan merkintä" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="kulku">Kulku</h3>
 <ol>
 <li>Napauta <strong>Merkitse valokuva</strong> — järjestelmäkamera avautuu</li>
 <li>Ota valokuva anturien sijoittelusta</li>
 <li>Sovellus lataa valokuvan merkintätason</li>
-<li>Anturimerkit (A, B, C, D, E, F tarpeen mukaan — enintään 6 anturia) ja lähdemerkki sijoitetaan automaattisesti laskelmasi perusteella</li>
+<li>Anturimerkit (A, B, C, D) ja lähdemerkki sijoitetaan automaattisesti laskelmasi perusteella</li>
 <li>Vedä mitä tahansa merkkiä asennon hienosäätämiseksi. Säätäessäsi lähteen sijainti lasketaan uudelleen korjattujen anturien sijaintien perusteella</li>
 <li>Napauta <strong>Tallenna</strong> säilyttääksesi tai <strong>Ota uudelleen</strong> yrittääksesi uudelleen</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Päätelmäteksti</li>
 <li>Visualisointi (geometriakuvaaja)</li>
 <li>Merkitty valokuva (jos otit sellaisen)</li>
-<li>Lämpötilan alatunniste (jos kompensointi oli aktiivinen)</li>
+<li>Viitelämpötila (jos se ei ole 20 °C)</li>
 <li>Sivunumero ja nimirivi</li>
 </ul>
 <h3 id="tulostusmuoto">Tulostusmuoto</h3>
@@ -354,7 +360,7 @@
 <p>Asetukset → <strong>Varmuuskopiointi</strong> → napauta "Tallenna varmuuskopiotiedosto". Sovellus luo JSON-tiedoston ja avaa puhelimesi jakovalikon. Tallenna se pilvitallennuksessasi (Google Drive, iCloud, OneDrive), lähetä se sähköpostitse itsellesi tai siirrä haluamallasi tavalla.</p>
 <h3 id="palautus">Palautus</h3>
 <p>Asetukset → <strong>Palautus</strong> → valitse varmuuskopiotiedosto puhelimesi tallennustilasta. Sovellus tuo mukautetut materiaalit, suosikit, historian ja asetukset.</p>
-<p>⚠️ <strong>Palautus korvaa nykyiset tietosi.</strong> Jos sinulla on tärkeitä mittauksia nykyisellä laitteella, varmuuskopioi ne ensin ennen palauttamista eri varmuuskopiosta.</p>
+<p><strong>Palautus vain lisää sen, mitä puuttuu.</strong> Kaikki tässä laitteessa jo oleva säilyy ennallaan.</p>
 <hr />
 <h2 id="settings">Asetukset</h2>
 <p>Pääsy ⚙ rataspyörän kuvakkeen kautta oikeassa yläkulmassa. Asetukset on modaalinen, ei välilehti.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Teema</strong></td>
-<td>Vaalea, Tumma tai Automaattinen (seuraa järjestelmää)</td>
+<td>Vaalea tai tumma: painike oikeassa yläkulmassa ⚙-kuvakkeen vieressä</td>
 </tr>
 <tr>
 <td><strong>Etäisyysyksikkö</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Kaikilla muilla välilehdillä on tiettyjä syöttökenttiä lukittuna. Paywall ilmestyy, kun ilmainen käyttäjä napauttaa lukittua kenttää</li>
 </ul>
 <h3 id="mita-on-lukittu">Mitä on lukittu</h3>
-<p>Pro-vaativat kentät ovat hajallaan:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- 3D- ja 3D+-tilat
-- Varmuuskopiointi ja Palautus
-- PDF-raportit
-- Mukautetut materiaalit
-- Valokuvan merkintä</p>
-<p>Ilmainen käyttäjä voi AVATA minkä tahansa välilehden ja NÄHDÄ käyttöliittymän. He eivät vain voi syöttää arvoja Pro-lukittuihin syöttökenttiin.</p>
+<p>Pro-vaativat kentät ovat hajallaan:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>3D- ja 3D+-tilat</li>
+</ul>
+<p>Raportit, varmuuskopio, omat materiaalit ja valokuvan merkintä ovat maksuttomia. Ilmainen käyttäjä voi AVATA minkä tahansa välilehden ja NÄHDÄ käyttöliittymän. He eivät vain voi syöttää arvoja Pro-lukittuihin syöttökenttiin.</p>
 <p><img alt="Pro-lukittu kenttä" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall">Paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Kun ilmainen käyttäjä napauttaa lukittua kenttää, paywall liukuu esiin näyttäen:
-- Sovelluksen kuvake PRO-merkillä
-- Ominaisuusluettelo
-- Avauspainike hinnan kanssa ($19,99 oletus; voi vaihdella alueittain)
-- Promokoodin lunastus (vain Android — iOS käyttää Applen erillistä Offer Code -kulkua)
-- Valinnainen promo-linkki yhteisökanaviin</p>
+<p>Kun ilmainen käyttäjä napauttaa lukittua kenttää, paywall liukuu esiin näyttäen:</p>
+<ul>
+<li>Sovelluksen kuvake PRO-merkillä</li>
+<li>Ominaisuusluettelo</li>
+<li>Avauspainike hinnan kanssa ($19,99 oletus; voi vaihdella alueittain)</li>
+<li>Promokoodin lunastus (vain Android — iOS käyttää Applen erillistä Offer Code -kulkua)</li>
+<li>Valinnainen promo-linkki yhteisökanaviin</li>
+</ul>
 <h3 id="pron-osto">Pron osto</h3>
 <p>Napauta mitä tahansa lukittua kenttää tai napauta <strong>Päivitä Pro:hon</strong> Asetuksissa. Käyttää alustasi virallista maksujärjestelmää (Google Play Androidilla, Apple App Store iOS:ssä).</p>
 <h3 id="pron-palauttaminen-uudella-laitteella">Pron palauttaminen uudella laitteella</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Help-välilehti ja opetusohjelmat</h2>
 <p><strong>Help</strong>-välilehti sisältää sovelluksen sisäisiä opetusohjelmia, parhaiden käytäntöjen oppaita ja viitetietoja.</p>
 <p><img alt="Help-välilehti" src="../screenshots/10-help-tab.png" /></p>
-<p>Käsitellyt aiheet:
-- Mitä laitteita tarvitset
-- Kuinka sijoittaa anturit parhaan tarkkuuden saavuttamiseksi
-- Kalibrointivinkit
-- Yleiset mittausskenaariot
-- Vinkit triangulaatioon ja 3D-sijoitteluihin
-- Kaapelireititys ja signaalin laatu</p>
+<p>Käsitellyt aiheet:</p>
+<ul>
+<li>Mitä laitteita tarvitset</li>
+<li>Kuinka sijoittaa anturit parhaan tarkkuuden saavuttamiseksi</li>
+<li>Kalibrointivinkit</li>
+<li>Yleiset mittausskenaariot</li>
+<li>Vinkit triangulaatioon ja 3D-sijoitteluihin</li>
+<li>Kaapelireititys ja signaalin laatu</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Vianmääritys</h2>
 <h3 id="laskennan-tulos-on-vaara-tai-ei-ole-jarkeenkaypa">Laskennan tulos on väärä tai ei ole järkeenkäypä</h3>
@@ -465,10 +473,12 @@
 <li>Vahvista etäisyysmittauksesi. Muutaman millimetrin virheet leviävät.</li>
 </ol>
 <h3 id="toast-sanoo-tulos-alueen-ulkopuolella">Toast sanoo "Tulos alueen ulkopuolella"</h3>
-<p>Matematiikka sanoo, että lähde ei ole anturiensisi välillä. Mahdolliset syyt:
-- Lähde on todella anturin linjan/tason ulkopuolella
-- Yksi syötteistäsi on väärin
-- Kalibrointinopeus on liian kaukana todellisuudesta</p>
+<p>Matematiikka sanoo, että lähde ei ole anturiensisi välillä. Mahdolliset syyt:</p>
+<ul>
+<li>Lähde on todella anturin linjan/tason ulkopuolella</li>
+<li>Yksi syötteistäsi on väärin</li>
+<li>Kalibrointinopeus on liian kaukana todellisuudesta</li>
+</ul>
 <h3 id="laskennan-nopeuden-vihje-nayttaa-varoitusvarin">Laskennan nopeuden vihje näyttää varoitusvärin</h3>
 <p>Implisiittinen äänennopeus syötteistäsi on kaukana mistä tahansa yleisestä materiaalista (alle 50 m/s tai yli 20 000 m/s). Tarkista syötteet — todennäköisesti kirjoitusvirhe tCal:ssa tai etäisyydessä.</p>
 <h3 id="materials-valitsin-nayttaa-eri-nopeuksia-kuin-odotettu">Materials-valitsin näyttää eri nopeuksia kuin odotettu</h3>
@@ -489,11 +499,13 @@
 <h3 id="numeerinen-syote-hyppaa-odottamatta-0aan">Numeerinen syöte hyppää odottamatta 0:aan</h3>
 <p>Suunnittelulla: kun lopetat fokuksen numeerisesta kentästä (napautat muualta), jos se on tyhjä, negatiivinen tai sisältää ei-numeerista tekstiä, se hyppää 0:aan. Estää hiljaa rikkoutuneet laskelmat vahingossa tyhjennetyistä syötteistä. Lämpötilasyöte on poikkeus (sen sijaan se rajoittuu -40/+200:aan). Anturien koordinaatit (X, Y, Z) ovat poikkeus: ne voivat olla negatiivisia.</p>
 <h3 id="tarvitsen-lisaa-apua">Tarvitsen lisää apua</h3>
-<p>Ota yhteyttä <code>support@evdiag.net</code>:iin:
-- Laitteesi malli ja OS-versio
-- Sovelluksen versio (Asetukset → sivun alaosa)
-- Kuvaus siitä, mitä yritit
-- Kuvakaappauksia, jos mahdollista</p>
+<p>Ota yhteyttä <code>support@evdiag.net</code>:iin:</p>
+<ul>
+<li>Laitteesi malli ja OS-versio</li>
+<li>Sovelluksen versio (Asetukset → sivun alaosa)</li>
+<li>Kuvaus siitä, mitä yritit</li>
+<li>Kuvakaappauksia, jos mahdollista</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator on EVDiagin kehittämä. Vieraile osoitteessa https://evdiag.net päivityksiä ja resursseja varten.</em></p>
 

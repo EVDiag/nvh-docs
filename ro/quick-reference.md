@@ -22,8 +22,8 @@ Un rezumat pe o pagină. Pentru detalii complete, consultați **Ghidul utilizato
 | Filă | Ieșire | Câmpuri Pro? |
 |---|---|---|
 | 2-Sensor | Distanța de-a lungul liniei | Nu (complet gratuit) |
-| 3-Sensor | X, Y pe o suprafață | Da |
-| 3-Sen+ | X, Y cu LSQ peste 3 perechi | Da |
+| 3-Sensor | Distanțe față de A, B și C | Da |
+| 3-Sen+ | Distanțe față de A, B și C (LSQ: A–B, A–C, B–C) | Da |
 | 4-Sensor | X, Y din două perechi (A–B + C–D) | Da |
 | 4-Sen+ | X, Y din 4 senzori, orice poziție | Da |
 | 3D | X, Y, Z din 4 senzori | Da |
@@ -62,7 +62,7 @@ Setări → Temperatura de referință, interval **-40 până la +200 °C**.
 - Gratuit: fila 2-Sensor complet funcțională, fără limite
 - Pro: Alte file sunt accesibile, dar au **câmpuri cu lacăt auriu** care afișează paywall la atingere
 
-Pro deblochează: de la 3-Sensor la 3D+, materiale personalizate, backup/restaurare, rapoarte PDF, adnotare foto.
+Pro deblochează: de la 3-Sensor la 3D+. Rapoartele, copia de rezervă, materialele proprii și adnotarea fotografiilor sunt gratuite.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro deblochează: de la 3-Sensor la 3D+, materiale personalizate, backup/restaur
 
 ## Rapoarte și backup
 
-Butonul **Imprimare rezultat** pe orice ecran de rezultate → PDF cu antet, intrări, rezultat, vizualizare, fotografie (dacă a fost făcută) și subsol cu temperatura (când compensarea este activă).
+Butonul **Imprimare rezultat** pe orice ecran de rezultate → PDF cu antet, intrări, rezultat, vizualizare, fotografie (dacă a fost făcută) și temperatura de referință (dacă nu este 20 °C).
 
 Personalizați antetul în Setări → Antet raport.
 
@@ -91,7 +91,7 @@ Restaurarea automată se face în mod silențios când vă întoarceți la aplic
 
 - **Rezultat în afara intervalului?** Verificați semnul `tEvent` / Primul senzor / distanța senzorilor
 - **Cel mai apropiat material greșit?** Temperatura de referință este probabil setată accidental — verificați Setările
-- **Restaurarea achiziției eșuează?** Verificați același cont al magazinului; reinstalați dacă persistă
+- **Restaurarea achiziției eșuează?** Verificați același cont al magazinului. Verifică conexiunea la internet, apoi atinge din nou Restaurare. Nu dezinstala aplicația: astfel se șterg istoricul și materialele personalizate
 - **Câmp resetat la 0?** Intrările goale/negative se setează automat la pierderea focusului — reintroduceți valoarea
 - **Butoanele stepper au dispărut?** Apar lângă câmpurile cu `data-step` — reporniți aplicația dacă lipsesc
 - **Avertisment temperatură depășită?** Se resetează la 20 la fiecare pornire — setați din nou pentru această sesiune

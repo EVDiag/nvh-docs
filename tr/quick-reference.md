@@ -22,8 +22,8 @@ Tek sayfalık özet. Tam ayrıntılar için bkz **Kullanım Kılavuzu**.
 | Sekme | Çıktı | Pro alanlar? |
 |---|---|---|
 | 2-Sensor | Çizgi boyunca mesafe | Hayır (tamamen ücretsiz) |
-| 3-Sensor | Yüzey üzerinde X, Y | Evet |
-| 3-Sen+ | 3 çift üzerinden LSQ ile X, Y | Evet |
+| 3-Sensor | A, B ve C'ye uzaklıklar | Evet |
+| 3-Sen+ | A, B ve C'ye uzaklıklar (LSQ: A–B, A–C, B–C) | Evet |
 | 4-Sensor | İki çiftten X, Y (A–B + C–D) | Evet |
 | 4-Sen+ | 4 sensörden X, Y, herhangi bir konum | Evet |
 | 3D | 4 sensörden X, Y, Z | Evet |
@@ -62,7 +62,7 @@ Ayarlar → Referans sıcaklığı, aralık **-40 ile +200 °C**.
 - Ücretsiz: 2-Sensor sekmesi tamamen işlevsel, sınırsız
 - Pro: Diğer sekmeler erişilebilir ama dokunulduğunda paywall gösteren **altın kilitli alanlara** sahiptir
 
-Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar, özel malzemeler, yedekleme/geri yükleme, PDF raporları, fotoğraf açıklaması.
+Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar. Raporlar, yedekleme, kendi malzemeleriniz ve fotoğraf işaretleme ücretsizdir.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar, özel malzemeler, yedek
 
 ## Raporlar ve yedekleme
 
-Herhangi bir sonuç ekranındaki **Sonucu yazdır** düğmesi → başlık, girişler, sonuç, görselleştirme, fotoğraf (çekildiyse) ve sıcaklık altbilgisi (dengeleme aktif olduğunda) ile PDF.
+Herhangi bir sonuç ekranındaki **Sonucu yazdır** düğmesi → başlık, girişler, sonuç, görselleştirme, fotoğraf (çekildiyse) ve referans sıcaklığı (20 °C değilse) ile PDF.
 
 Başlığı Ayarlar → Rapor başlığı altında özelleştirin.
 
@@ -91,7 +91,7 @@ Bir promosyon kodunu harici olarak kullandıktan sonra uygulamaya geri döndüğ
 
 - **Sonuç aralık dışında mı?** `tEvent` işaretini / İlk sensörü / sensör aralığını kontrol edin
 - **En yakın malzeme yanlış mı?** Referans sıcaklığı muhtemelen yanlışlıkla ayarlanmış — Ayarları kontrol edin
-- **Satın alma geri yüklemesi başarısız mı?** Aynı mağaza hesabını doğrulayın; devam ederse yeniden yükleyin
+- **Satın alma geri yüklemesi başarısız mı?** Aynı mağaza hesabını doğrulayın. İnternet bağlantınızı kontrol edin, ardından Geri Yükle'ye yeniden dokunun. Uygulamayı kaldırmayın: bu, geçmişinizi ve özel malzemelerinizi siler
 - **Alan 0'a mı geçti?** Boş/negatif girişler odak kaybında otomatik olarak ayarlanır — değeri tekrar girin
 - **Adım düğmeleri kayıp mı?** `data-step` olan alanların yanında görünürler — eksiklerse uygulamayı yeniden başlatın
 - **Eski sıcaklık uyarısı mı?** Her başlangıçta 20'ye sıfırlanır — bu oturum için tekrar ayarlayın

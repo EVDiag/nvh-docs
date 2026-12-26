@@ -218,11 +218,13 @@
 <li><strong>Primul senzor</strong>: care senzor a auzit primul evenimentul (A sau B)</li>
 </ul>
 <h3 id="pasul-4-citeste-rezultatul">Pasul 4: Citește rezultatul</h3>
-<p>Aplicația afișează poziția sursei ca o distanță de la senzorul A:
-- Rezultat = 0: sursa este la senzorul A
-- Rezultat = distanță: sursa este la senzorul B
-- Rezultat între: sursa este între ei
-- Rezultat în afară: sursa este dincolo de unul dintre senzori (toastul va avertiza)</p>
+<p>Aplicația afișează poziția sursei ca o distanță de la senzorul A:</p>
+<ul>
+<li>Rezultat = 0: sursa este la senzorul A</li>
+<li>Rezultat = distanță: sursa este la senzorul B</li>
+<li>Rezultat între: sursa este între ei</li>
+<li>Rezultat în afară: sursa este dincolo de unul dintre senzori (toastul va avertiza)</li>
+</ul>
 <p>Cardul de rezultat arată ambele distanțe (de la A, de la B) și indică care senzor este mai aproape.</p>
 <h3 id="pasul-5-optional-adnoteaza-o-fotografie">Pasul 5 (opțional): Adnotează o fotografie</h3>
 <p>Atinge <strong>📷 Adnotează fotografie</strong> pentru a face o fotografie a configurației tale. Aplicația suprapune markeri pentru senzorii A, B și sursă. Util pentru rapoarte.</p>
@@ -234,12 +236,14 @@
 <p>Plasează trei senzori pe structura ta formând un triunghi. Echilateral, dreptunghic sau scalen — aplicația gestionează toate geometriile.</p>
 <h3 id="introdu-datele">Introdu datele</h3>
 <p>În secțiunea <strong>Lungimile laturilor triunghiului</strong>, introdu distanța fizică pentru toate cele trei laturi (A–B, A–C, B–C).</p>
-<p>Pentru fiecare pereche (A–B și A–C), introdu:
-- <strong>tCal</strong>: timp de calibrare (auto-completat din material)
-- <strong>tEvent</strong>: diferența de timp măsurată pentru evenimentul de zgomot
-- <strong>Primul senzor</strong>: care a auzit primul</p>
+<p>Pentru fiecare pereche (A–B și A–C), introdu:</p>
+<ul>
+<li><strong>tCal</strong>: timp de calibrare (auto-completat din material)</li>
+<li><strong>tEvent</strong>: diferența de timp măsurată pentru evenimentul de zgomot</li>
+<li><strong>Primul senzor</strong>: care a auzit primul</li>
+</ul>
 <h3 id="citeste-rezultatul">Citește rezultatul</h3>
-<p>Aplicația afișează poziția sursei ca coordonate X, Y relative la senzorul A (senzorul A în origine, senzorul B pe axa X). Vizualizarea arată toți cei trei senzori și locația sursei.</p>
+<p>Aplicația arată cât de departe este sursa de fiecare senzor (A, B și C), iar harta arată unde se află. Dacă două poziții se potrivesc la fel de bine cu măsurătorile, aplicația le arată pe ambele. Măsurați cu <strong>4-Sen+</strong> pentru a afla care este cea corectă.</p>
 <p><img alt="Rezultat triunghi" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Moduri Pro+</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Aceeași configurare triunghiulară ca 3-Sensor, dar calibrează ȘI măsoară toate cele trei perechi (A–B, A–C, B–C). Rezolvatorul folosește toate cele 3 TDOA-uri într-o ajustare a celor mai mici pătrate — mai robust la zgomotul de măsurare și materialele anizotrope. Reziduurile pe pereche sunt raportate astfel încât să poți detecta măsurători inconsistente.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Plasează patru senzori în jurul zonei:
-- <strong>A–B</strong> = pereche orizontală (părți stânga/dreapta)
-- <strong>C–D</strong> = pereche verticală (părți sus/jos)</p>
+<p>Plasează patru senzori în jurul zonei:</p>
+<ul>
+<li><strong>A–B</strong> = pereche orizontală (părți stânga/dreapta)</li>
+<li><strong>C–D</strong> = pereche verticală (părți sus/jos)</li>
+</ul>
 <p>Rulează perechea A–B mai întâi (orizontal), apoi perechea C–D (vertical). Harta 2D arată intersecția. Fiecare pereche este calibrată separat — util când materialul variază prin structură.</p>
 <h3 id="4-sen-2d-avansat">4-Sen+ (2D Avansat)</h3>
 <p>Patru senzori în orice poziție (nu forțat rectangulară). Asociază A cu fiecare dintre B, C, D și calibrează separat. Rezolvatorul supradeterminat al celor mai mici pătrate face media zgomotului de măsurare pe pereche și raportează reziduurile pe pereche.</p>
@@ -303,7 +309,7 @@
 <li>Un toast confirmă: <em>„Aluminiu aplicat (6.284 m/s @ 60 °C) — N pereche(i) actualizată(e)"</em></li>
 <li>Indiciul „Cel mai apropiat material" compară cu vitezele ajustate la temperatură</li>
 <li>Intrările salvate ale istoricului înregistrează temperatura activă</li>
-<li>Rapoartele includ o linie de subsol: <em>„Temperatura de referință: 60 °C, compensare aplicată"</em></li>
+<li>Rapoartele arată temperatura de referință dacă nu este 20 °C</li>
 </ul>
 <h3 id="resetare-la-lansarea-aplicatiei">Resetare la lansarea aplicației</h3>
 <p>Temperatura de referință <strong>se resetează întotdeauna la 20 °C</strong> când lansezi aplicația. Aceasta împiedică setările învechite de la o sesiune anterioară de măsurare să afecteze tăcut munca de astăzi. O mică notă cu italic în Setări îți reamintește acest comportament.</p>
@@ -312,14 +318,14 @@
 <p>Majoritatea materialelor non-metalice nu au coeficienți de temperatură publicați fiabili. Aplicația afișează o insignă <strong>„ref only"</strong> pentru acestea — viteza lor listată este folosită indiferent de setarea temperaturii. Dacă ai nevoie de măsurători precise la temperaturi non-camerale pentru aceste materiale, efectuează o calibrare in-situ și salvează rezultatul ca material personalizat.</p>
 <hr />
 <h2 id="photo-annotation">Adnotarea fotografiei</h2>
-<p>După un calcul reușit, atinge butonul <strong>📷 Adnotează fotografie</strong> pentru a suprapune markeri de senzor și sursă pe o fotografie a configurației tale.</p>
+<p>După un calcul reușit, atinge butonul <strong>📷 Adnotează fotografie</strong> pentru a suprapune markeri de senzor și sursă pe o fotografie a configurației tale. Adnotarea fotografiilor este disponibilă în toate modurile, cu excepția 3D și 3D+.</p>
 <p><img alt="Adnotarea fotografiei" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="flux">Flux</h3>
 <ol>
 <li>Atinge <strong>Adnotează fotografie</strong> — camera sistemului se deschide</li>
 <li>Fă o fotografie a plasării senzorilor</li>
 <li>Aplicația încarcă fotografia în suprapunerea de adnotări</li>
-<li>Markerii senzorilor (A, B, C, D, E, F după caz — până la 6 senzori) și markerul sursei se plasează automat pe baza calculului tău</li>
+<li>Markerii senzorilor (A, B, C, D) și markerul sursei se plasează automat pe baza calculului tău</li>
 <li>Trage orice marker pentru a ajusta fin poziția. Pe măsură ce ajustezi, poziția sursei este recalculată din pozițiile corectate ale senzorilor</li>
 <li>Atinge <strong>Salvează</strong> pentru a păstra sau <strong>Reia</strong> pentru a încerca din nou</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Text de concluzie</li>
 <li>Vizualizare (grafic de geometrie)</li>
 <li>Fotografie adnotată (dacă ai făcut una)</li>
-<li>Linia subsolului pentru temperatură (dacă compensarea era activă)</li>
+<li>Temperatura de referință (dacă nu este 20 °C)</li>
 <li>Numărul paginii și linia de credit</li>
 </ul>
 <h3 id="format-de-iesire">Format de ieșire</h3>
@@ -354,7 +360,7 @@
 <p>Setări → <strong>Backup</strong> → atinge „Salvează fișier backup". Aplicația generează un fișier JSON și deschide fișa de partajare a telefonului tău. Salvează-l pe unitatea ta cloud (Google Drive, iCloud, OneDrive), trimite-l prin e-mail ție însuți sau transferă-l în orice mod dorești.</p>
 <h3 id="restaurare">Restaurare</h3>
 <p>Setări → <strong>Restaurare</strong> → alege fișierul de backup din stocarea telefonului tău. Aplicația importă materiale personalizate, favorite, istoric și setări.</p>
-<p>⚠️ <strong>Restaurarea înlocuiește datele tale actuale.</strong> Dacă ai măsurători importante pe dispozitivul actual, fă mai întâi backup pentru ele înainte de a restaura dintr-un backup diferit.</p>
+<p><strong>Restaurarea adaugă doar ce lipsește.</strong> Tot ce există deja pe acest dispozitiv rămâne neschimbat.</p>
 <hr />
 <h2 id="settings">Setări</h2>
 <p>Acces prin pictograma roată dințată ⚙ din colțul din dreapta sus. Setări este un modal, nu o filă.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Temă</strong></td>
-<td>Luminoasă, Întunecată sau Auto (urmează sistemul)</td>
+<td>Luminoasă sau întunecată: butonul din dreapta sus, lângă ⚙</td>
 </tr>
 <tr>
 <td><strong>Unitate de distanță</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Toate celelalte file au câmpuri specifice de intrare blocate. Paywall-ul apare când un utilizator gratuit atinge un câmp blocat</li>
 </ul>
 <h3 id="ce-este-blocat">Ce este blocat</h3>
-<p>Câmpurile necesare Pro sunt împrăștiate prin:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- Moduri 3D și 3D+
-- Backup și Restaurare
-- Rapoarte PDF
-- Materiale personalizate
-- Adnotarea fotografiei</p>
-<p>Un utilizator gratuit poate DESCHIDE orice filă și VEDEA interfața. Pur și simplu nu poate introduce valori în câmpurile de intrare blocate de Pro.</p>
+<p>Câmpurile necesare Pro sunt împrăștiate prin:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>Moduri 3D și 3D+</li>
+</ul>
+<p>Rapoartele, copia de rezervă, materialele proprii și adnotarea fotografiilor sunt gratuite. Un utilizator gratuit poate DESCHIDE orice filă și VEDEA interfața. Pur și simplu nu poate introduce valori în câmpurile de intrare blocate de Pro.</p>
 <p><img alt="Câmp blocat de Pro" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall-ul">Paywall-ul</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Când un utilizator gratuit atinge un câmp blocat, paywall-ul glisează arătând:
-- Pictograma aplicației cu insignă PRO
-- Listă de funcții
-- Buton de deblocare cu preț ($19,99 implicit; poate varia în funcție de regiune)
-- Răscumpărare cod promoțional (doar Android — iOS folosește fluxul separat Offer Code al Apple)
-- Link promoțional opțional către canalele comunității</p>
+<p>Când un utilizator gratuit atinge un câmp blocat, paywall-ul glisează arătând:</p>
+<ul>
+<li>Pictograma aplicației cu insignă PRO</li>
+<li>Listă de funcții</li>
+<li>Buton de deblocare cu preț ($19,99 implicit; poate varia în funcție de regiune)</li>
+<li>Răscumpărare cod promoțional (doar Android — iOS folosește fluxul separat Offer Code al Apple)</li>
+<li>Link promoțional opțional către canalele comunității</li>
+</ul>
 <h3 id="cumpararea-pro">Cumpărarea Pro</h3>
 <p>Atinge orice câmp blocat, sau atinge <strong>Upgrade la Pro</strong> în Setări. Folosește sistemul oficial de plată al platformei tale (Google Play pe Android, Apple App Store pe iOS).</p>
 <h3 id="restaurarea-pro-pe-un-dispozitiv-nou">Restaurarea Pro pe un dispozitiv nou</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Fila Help și tutoriale</h2>
 <p>Fila <strong>Help</strong> include tutoriale în aplicație, ghiduri de cele mai bune practici și informații de referință.</p>
 <p><img alt="Fila Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Subiecte acoperite:
-- Ce echipament ai nevoie
-- Cum să plasezi senzorii pentru cea mai bună precizie
-- Sfaturi de calibrare
-- Scenarii comune de măsurare
-- Sfaturi pentru triangulare și plasări 3D
-- Direcționarea cablurilor și calitatea semnalului</p>
+<p>Subiecte acoperite:</p>
+<ul>
+<li>Ce echipament ai nevoie</li>
+<li>Cum să plasezi senzorii pentru cea mai bună precizie</li>
+<li>Sfaturi de calibrare</li>
+<li>Scenarii comune de măsurare</li>
+<li>Sfaturi pentru triangulare și plasări 3D</li>
+<li>Direcționarea cablurilor și calitatea semnalului</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Depanare</h2>
 <h3 id="rezultatul-calculului-este-gresit-sau-nu-are-sens">Rezultatul calculului este greșit sau nu are sens</h3>
@@ -465,10 +473,12 @@
 <li>Verifică-ți măsurătorile de distanță. Erorile de câțiva mm se propagă.</li>
 </ol>
 <h3 id="toast-spune-rezultat-in-afara-intervalului">Toast spune „Rezultat în afara intervalului"</h3>
-<p>Matematica spune că sursa nu este între senzorii tăi. Cauze posibile:
-- Sursa este de fapt în afara liniei/planului senzorilor
-- Una dintre intrările tale este greșită
-- Viteza de calibrare este prea departe de realitate</p>
+<p>Matematica spune că sursa nu este între senzorii tăi. Cauze posibile:</p>
+<ul>
+<li>Sursa este de fapt în afara liniei/planului senzorilor</li>
+<li>Una dintre intrările tale este greșită</li>
+<li>Viteza de calibrare este prea departe de realitate</li>
+</ul>
 <h3 id="indiciul-vitezei-de-calcul-afiseaza-o-culoare-de-avertisment">Indiciul vitezei de calcul afișează o culoare de avertisment</h3>
 <p>Viteza sunetului implicită din intrările tale este departe de orice material comun (sub 50 m/s sau peste 20.000 m/s). Verifică-ți intrările — probabil o eroare de tipar în tCal sau distanță.</p>
 <h3 id="selectorul-materials-arata-viteze-diferite-decat-asteptat">Selectorul Materials arată viteze diferite decât așteptat</h3>
@@ -489,11 +499,13 @@
 <h3 id="intrarea-numerica-se-schimba-neasteptat-la-0">Intrarea numerică se schimbă neașteptat la 0</h3>
 <p>Prin design: când părăsești un câmp numeric (atingi în altă parte), dacă este gol, negativ sau conține text non-numeric, se schimbă la 0. Previne calcule tăcut stricate din intrări șterse accidental. Intrarea de temperatură este exceptată (în schimb se limitează la -40/+200). Coordonatele senzorilor (X, Y, Z) sunt o excepție: pot fi negative.</p>
 <h3 id="am-nevoie-de-mai-mult-ajutor">Am nevoie de mai mult ajutor</h3>
-<p>Contactează <code>support@evdiag.net</code> cu:
-- Modelul dispozitivului tău și versiunea OS
-- Versiunea aplicației (Setări → partea de jos a paginii)
-- Descrierea a ceea ce ai încercat
-- Capturi de ecran dacă este posibil</p>
+<p>Contactează <code>support@evdiag.net</code> cu:</p>
+<ul>
+<li>Modelul dispozitivului tău și versiunea OS</li>
+<li>Versiunea aplicației (Setări → partea de jos a paginii)</li>
+<li>Descrierea a ceea ce ai încercat</li>
+<li>Capturi de ecran dacă este posibil</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator este dezvoltat de EVDiag. Vizitează https://evdiag.net pentru actualizări și resurse.</em></p>
 

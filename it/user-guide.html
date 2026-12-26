@@ -218,11 +218,13 @@
 <li><strong>Primo sensore</strong>: quale sensore ha sentito l'evento per primo (A o B)</li>
 </ul>
 <h3 id="passaggio-4-leggere-il-risultato">Passaggio 4: Leggere il risultato</h3>
-<p>L'app mostra la posizione della sorgente come una distanza dal sensore A:
-- Risultato = 0: la sorgente è al sensore A
-- Risultato = distanza: la sorgente è al sensore B
-- Risultato intermedio: la sorgente è tra di essi
-- Risultato esterno: la sorgente è oltre uno dei sensori (il toast avviserà)</p>
+<p>L'app mostra la posizione della sorgente come una distanza dal sensore A:</p>
+<ul>
+<li>Risultato = 0: la sorgente è al sensore A</li>
+<li>Risultato = distanza: la sorgente è al sensore B</li>
+<li>Risultato intermedio: la sorgente è tra di essi</li>
+<li>Risultato esterno: la sorgente è oltre uno dei sensori (il toast avviserà)</li>
+</ul>
 <p>La scheda del risultato mostra entrambe le distanze (da A, da B) e indica quale sensore è più vicino.</p>
 <h3 id="passaggio-5-opzionale-annotare-una-foto">Passaggio 5 (opzionale): Annotare una foto</h3>
 <p>Tocca <strong>📷 Annota foto</strong> per scattare una foto della tua configurazione. L'app sovrappone marker per i sensori A, B e la sorgente. Utile per i report.</p>
@@ -234,12 +236,14 @@
 <p>Posiziona tre sensori sulla tua struttura formando un triangolo. Equilatero, rettangolo o scaleno: l'app gestisce tutte le geometrie.</p>
 <h3 id="inserire-i-dati">Inserire i dati</h3>
 <p>Nella sezione <strong>Lunghezze lati del triangolo</strong>, inserisci la distanza fisica per tutti e tre i lati (A–B, A–C, B–C).</p>
-<p>Per ogni coppia (A–B e A–C), inserisci:
-- <strong>tCal</strong>: tempo di calibrazione (compilato automaticamente dal materiale)
-- <strong>tEvent</strong>: differenza di tempo misurata per l'evento di rumore
-- <strong>Primo sensore</strong>: quale lo ha sentito per primo</p>
+<p>Per ogni coppia (A–B e A–C), inserisci:</p>
+<ul>
+<li><strong>tCal</strong>: tempo di calibrazione (compilato automaticamente dal materiale)</li>
+<li><strong>tEvent</strong>: differenza di tempo misurata per l'evento di rumore</li>
+<li><strong>Primo sensore</strong>: quale lo ha sentito per primo</li>
+</ul>
 <h3 id="leggere-il-risultato">Leggere il risultato</h3>
-<p>L'app mostra la posizione della sorgente come coordinate X, Y relative al sensore A (sensore A all'origine, sensore B sull'asse X). La visualizzazione mostra tutti e tre i sensori e la posizione della sorgente.</p>
+<p>L'app mostra quanto dista la sorgente da ogni sensore (A, B e C) e la mappa mostra dove si trova. Se due posizioni corrispondono ugualmente bene alle misure, l'app le mostra entrambe. Misura con <strong>4-Sen+</strong> per capire quale è quella giusta.</p>
 <p><img alt="Risultato triangolo" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Modalità Pro+</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Stessa configurazione triangolare di 3-Sensor, ma calibra E misura tutte e tre le coppie (A–B, A–C, B–C). Il risolutore utilizza tutti e 3 i TDOA in un adattamento ai minimi quadrati — più robusto al rumore di misurazione e ai materiali anisotropi. I residui per coppia sono riportati così puoi individuare misurazioni incoerenti.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Posiziona quattro sensori intorno all'area:
-- <strong>A–B</strong> = coppia orizzontale (lati sinistro/destro)
-- <strong>C–D</strong> = coppia verticale (lati superiore/inferiore)</p>
+<p>Posiziona quattro sensori intorno all'area:</p>
+<ul>
+<li><strong>A–B</strong> = coppia orizzontale (lati sinistro/destro)</li>
+<li><strong>C–D</strong> = coppia verticale (lati superiore/inferiore)</li>
+</ul>
 <p>Esegui prima la coppia A–B (orizzontale), poi la coppia C–D (verticale). La mappa 2D mostra l'intersezione. Ogni coppia è calibrata separatamente — utile quando il materiale varia attraverso la struttura.</p>
 <h3 id="4-sen-2d-avanzato">4-Sen+ (2D avanzato)</h3>
 <p>Quattro sensori in qualsiasi posizione (non forzati rettangolari). Accoppia A con ciascuno di B, C, D e calibra separatamente. Il risolutore minimi quadrati sovradeterminato fa la media del rumore di misurazione per coppia e riporta i residui per coppia.</p>
@@ -303,7 +309,7 @@
 <li>Un toast conferma: <em>"Alluminio applicato (6.284 m/s @ 60 °C) — N coppia/e aggiornata/e"</em></li>
 <li>Il suggerimento "Materiale più vicino" confronta con velocità regolate per temperatura</li>
 <li>Le voci della cronologia salvate registrano la temperatura attiva</li>
-<li>I report includono una riga a piè di pagina: <em>"Temperatura di riferimento: 60 °C, compensazione applicata"</em></li>
+<li>I report mostrano la temperatura di riferimento se non è di 20 °C</li>
 </ul>
 <h3 id="reset-allavvio-dellapp">Reset all'avvio dell'app</h3>
 <p>La Temperatura di riferimento <strong>viene sempre ripristinata a 20 °C</strong> quando avvii l'app. Questo impedisce che impostazioni obsolete da una sessione di misurazione passata influenzino silenziosamente il lavoro di oggi. Una piccola nota in corsivo in Impostazioni ti ricorda questo comportamento.</p>
@@ -312,14 +318,14 @@
 <p>La maggior parte dei materiali non metallici non ha coefficienti di temperatura pubblicati affidabili. L'app mostra un badge <strong>"ref only"</strong> per questi — la loro velocità elencata viene usata indipendentemente dall'impostazione della temperatura. Se hai bisogno di misurazioni accurate a temperature non ambientali per questi materiali, esegui una calibrazione in-situ e salva il risultato come materiale personalizzato.</p>
 <hr />
 <h2 id="photo-annotation">Annotazione foto</h2>
-<p>Dopo un calcolo riuscito, tocca il pulsante <strong>📷 Annota foto</strong> per sovrapporre marker di sensore e sorgente su una foto della tua configurazione.</p>
+<p>Dopo un calcolo riuscito, tocca il pulsante <strong>📷 Annota foto</strong> per sovrapporre marker di sensore e sorgente su una foto della tua configurazione. L'annotazione delle foto è disponibile in tutte le modalità tranne 3D e 3D+.</p>
 <p><img alt="Annotazione foto" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="flusso">Flusso</h3>
 <ol>
 <li>Tocca <strong>Annota foto</strong> — si apre la fotocamera di sistema</li>
 <li>Scatta una foto del posizionamento del tuo sensore</li>
 <li>L'app carica la foto nell'overlay di annotazione</li>
-<li>I marker dei sensori (A, B, C, D, E, F a seconda dei casi — fino a 6 sensori) e il marker della sorgente si posizionano automaticamente in base al tuo calcolo</li>
+<li>I marker dei sensori (A, B, C, D) e il marker della sorgente si posizionano automaticamente in base al tuo calcolo</li>
 <li>Trascina qualsiasi marker per regolare finemente la posizione. Mentre regoli, la posizione della sorgente viene ricalcolata dalle posizioni corrette dei sensori</li>
 <li>Tocca <strong>Salva</strong> per conservare, o <strong>Riprova</strong> per riprovare</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Testo della conclusione</li>
 <li>Visualizzazione (grafico della geometria)</li>
 <li>Foto annotata (se ne hai scattata una)</li>
-<li>Riga a piè di pagina della temperatura (se la compensazione era attiva)</li>
+<li>Temperatura di riferimento (se non è di 20 °C)</li>
 <li>Numero di pagina e riga di credito</li>
 </ul>
 <h3 id="formato-di-output">Formato di output</h3>
@@ -354,7 +360,7 @@
 <p>Impostazioni → <strong>Backup</strong> → tocca "Salva file di backup". L'app genera un file JSON e apre il foglio di condivisione del tuo telefono. Salvalo nel tuo cloud drive (Google Drive, iCloud, OneDrive), inviatelo via email a te stesso o trasferiscilo come preferisci.</p>
 <h3 id="ripristino">Ripristino</h3>
 <p>Impostazioni → <strong>Ripristino</strong> → seleziona il file di backup dall'archiviazione del tuo telefono. L'app importa materiali personalizzati, preferiti, cronologia e impostazioni.</p>
-<p>⚠️ <strong>Il ripristino sostituisce i tuoi dati attuali.</strong> Se hai misurazioni importanti sul dispositivo corrente, eseguine prima il backup prima di ripristinare da un backup diverso.</p>
+<p><strong>Il ripristino aggiunge solo ciò che manca.</strong> Tutto ciò che è già su questo dispositivo resta com'è.</p>
 <hr />
 <h2 id="settings">Impostazioni</h2>
 <p>Accesso tramite l'icona ⚙ dell'ingranaggio in alto a destra. Impostazioni è una finestra modale, non una scheda.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Tema</strong></td>
-<td>Chiaro, Scuro o Auto (seguire il sistema)</td>
+<td>Chiaro o scuro: pulsante in alto a destra, accanto a ⚙</td>
 </tr>
 <tr>
 <td><strong>Unità di distanza</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Tutte le altre schede hanno campi di input specifici bloccati. La paywall appare quando un utente gratuito tocca un campo bloccato</li>
 </ul>
 <h3 id="cosa-e-bloccato">Cosa è bloccato</h3>
-<p>I campi richiesti per Pro sono distribuiti su:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- Modalità 3D e 3D+
-- Backup e Ripristino
-- Report PDF
-- Materiali personalizzati
-- Annotazione foto</p>
-<p>Un utente gratuito può APRIRE qualsiasi scheda e VEDERE l'interfaccia. Semplicemente non può inserire valori nei campi di input bloccati da Pro.</p>
+<p>I campi richiesti per Pro sono distribuiti su:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>Modalità 3D e 3D+</li>
+</ul>
+<p>Report, backup, materiali personalizzati e annotazione delle foto sono gratuiti. Un utente gratuito può APRIRE qualsiasi scheda e VEDERE l'interfaccia. Semplicemente non può inserire valori nei campi di input bloccati da Pro.</p>
 <p><img alt="Campo bloccato da Pro" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="la-paywall">La paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Quando un utente gratuito tocca un campo bloccato, la paywall scorre mostrando:
-- Icona dell'app con badge PRO
-- Elenco di funzionalità
-- Pulsante di sblocco con prezzo ($19,99 predefinito; può variare in base alla regione)
-- Riscatto codice promozionale (solo Android — iOS usa il flusso Offer Code separato di Apple)
-- Link promozionale opzionale ai canali della community</p>
+<p>Quando un utente gratuito tocca un campo bloccato, la paywall scorre mostrando:</p>
+<ul>
+<li>Icona dell'app con badge PRO</li>
+<li>Elenco di funzionalità</li>
+<li>Pulsante di sblocco con prezzo ($19,99 predefinito; può variare in base alla regione)</li>
+<li>Riscatto codice promozionale (solo Android — iOS usa il flusso Offer Code separato di Apple)</li>
+<li>Link promozionale opzionale ai canali della community</li>
+</ul>
 <h3 id="acquistare-pro">Acquistare Pro</h3>
 <p>Tocca qualsiasi campo bloccato, o tocca <strong>Aggiorna a Pro</strong> in Impostazioni. Usa il sistema di pagamento ufficiale della tua piattaforma (Google Play su Android, Apple App Store su iOS).</p>
 <h3 id="ripristinare-pro-su-un-nuovo-dispositivo">Ripristinare Pro su un nuovo dispositivo</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Scheda Help e tutorial</h2>
 <p>La scheda <strong>Help</strong> include tutorial in-app, guide alle migliori pratiche e informazioni di riferimento.</p>
 <p><img alt="Scheda Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Argomenti trattati:
-- Quale attrezzatura hai bisogno
-- Come posizionare i sensori per la migliore precisione
-- Consigli di calibrazione
-- Scenari di misurazione comuni
-- Suggerimenti per triangolazione e posizionamenti 3D
-- Instradamento dei cavi e qualità del segnale</p>
+<p>Argomenti trattati:</p>
+<ul>
+<li>Quale attrezzatura hai bisogno</li>
+<li>Come posizionare i sensori per la migliore precisione</li>
+<li>Consigli di calibrazione</li>
+<li>Scenari di misurazione comuni</li>
+<li>Suggerimenti per triangolazione e posizionamenti 3D</li>
+<li>Instradamento dei cavi e qualità del segnale</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Risoluzione dei problemi</h2>
 <h3 id="il-risultato-del-calcolo-e-sbagliato-o-non-ha-senso">Il risultato del calcolo è sbagliato o non ha senso</h3>
@@ -465,10 +473,12 @@
 <li>Verifica le tue misurazioni di distanza. Errori di pochi mm si propagano.</li>
 </ol>
 <h3 id="il-toast-dice-risultato-fuori-range">Il toast dice "Risultato fuori range"</h3>
-<p>La matematica dice che la sorgente non è tra i tuoi sensori. Possibili cause:
-- La sorgente è effettivamente al di fuori della linea/piano del sensore
-- Uno dei tuoi input è sbagliato
-- La velocità di calibrazione è troppo lontana dalla realtà</p>
+<p>La matematica dice che la sorgente non è tra i tuoi sensori. Possibili cause:</p>
+<ul>
+<li>La sorgente è effettivamente al di fuori della linea/piano del sensore</li>
+<li>Uno dei tuoi input è sbagliato</li>
+<li>La velocità di calibrazione è troppo lontana dalla realtà</li>
+</ul>
 <h3 id="il-suggerimento-di-velocita-di-calc-mostra-un-colore-di-avviso">Il suggerimento di velocità di calc mostra un colore di avviso</h3>
 <p>La velocità del suono implicita dai tuoi input è lontana da qualsiasi materiale comune (meno di 50 m/s o più di 20.000 m/s). Controlla i tuoi input — probabilmente un errore di battitura in tCal o distanza.</p>
 <h3 id="il-selettore-materials-mostra-velocita-diverse-da-quelle-attese">Il selettore Materials mostra velocità diverse da quelle attese</h3>
@@ -489,11 +499,13 @@
 <h3 id="linput-numerico-si-imposta-a-0-inaspettatamente">L'input numerico si imposta a 0 inaspettatamente</h3>
 <p>Per progettazione: quando perdi il focus su un campo numerico (tocchi altrove), se è vuoto, negativo o contiene testo non numerico, si imposta a 0. Previene calcoli silenziosamente rotti da input accidentalmente cancellati. L'input della temperatura è esente (si limita invece a -40/+200). Le coordinate dei sensori (X, Y, Z) fanno eccezione: possono essere negative.</p>
 <h3 id="hai-bisogno-di-piu-aiuto">Hai bisogno di più aiuto</h3>
-<p>Contatta <code>support@evdiag.net</code> con:
-- Il modello del tuo dispositivo e la versione del SO
-- La versione dell'app (Impostazioni → in fondo alla pagina)
-- Descrizione di cosa hai provato
-- Screenshot se possibile</p>
+<p>Contatta <code>support@evdiag.net</code> con:</p>
+<ul>
+<li>Il modello del tuo dispositivo e la versione del SO</li>
+<li>La versione dell'app (Impostazioni → in fondo alla pagina)</li>
+<li>Descrizione di cosa hai provato</li>
+<li>Screenshot se possibile</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator è sviluppato da EVDiag. Visita https://evdiag.net per aggiornamenti e risorse.</em></p>
 

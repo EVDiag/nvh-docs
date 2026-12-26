@@ -145,7 +145,7 @@ Pentru fiecare pereche (A–B și A–C), introdu:
 
 ### Citește rezultatul
 
-Aplicația afișează poziția sursei ca coordonate X, Y relative la senzorul A (senzorul A în origine, senzorul B pe axa X). Vizualizarea arată toți cei trei senzori și locația sursei.
+Aplicația arată cât de departe este sursa de fiecare senzor (A, B și C), iar harta arată unde se află. Dacă două poziții se potrivesc la fel de bine cu măsurătorile, aplicația le arată pe ambele. Măsurați cu **4-Sen+** pentru a afla care este cea corectă.
 
 ![Rezultat triunghi](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Deschide Setări (pictogramă ⚙) → Temperatură de referință. Introdu temp
 - Un toast confirmă: *„Aluminiu aplicat (6.284 m/s @ 60 °C) — N pereche(i) actualizată(e)"*
 - Indiciul „Cel mai apropiat material" compară cu vitezele ajustate la temperatură
 - Intrările salvate ale istoricului înregistrează temperatura activă
-- Rapoartele includ o linie de subsol: *„Temperatura de referință: 60 °C, compensare aplicată"*
+- Rapoartele arată temperatura de referință dacă nu este 20 °C
 
 ### Resetare la lansarea aplicației
 
@@ -263,7 +263,7 @@ Majoritatea materialelor non-metalice nu au coeficienți de temperatură publica
 
 ## Adnotarea fotografiei {#photo-annotation}
 
-După un calcul reușit, atinge butonul **📷 Adnotează fotografie** pentru a suprapune markeri de senzor și sursă pe o fotografie a configurației tale.
+După un calcul reușit, atinge butonul **📷 Adnotează fotografie** pentru a suprapune markeri de senzor și sursă pe o fotografie a configurației tale. Adnotarea fotografiilor este disponibilă în toate modurile, cu excepția 3D și 3D+.
 
 ![Adnotarea fotografiei](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ După un calcul reușit, atinge butonul **📷 Adnotează fotografie** pentru a 
 1. Atinge **Adnotează fotografie** — camera sistemului se deschide
 2. Fă o fotografie a plasării senzorilor
 3. Aplicația încarcă fotografia în suprapunerea de adnotări
-4. Markerii senzorilor (A, B, C, D, E, F după caz — până la 6 senzori) și markerul sursei se plasează automat pe baza calculului tău
+4. Markerii senzorilor (A, B, C, D) și markerul sursei se plasează automat pe baza calculului tău
 5. Trage orice marker pentru a ajusta fin poziția. Pe măsură ce ajustezi, poziția sursei este recalculată din pozițiile corectate ale senzorilor
 6. Atinge **Salvează** pentru a păstra sau **Reia** pentru a încerca din nou
 
@@ -295,7 +295,7 @@ Atinge butonul **Tipărește rezultat** pe orice ecran de rezultat pentru a gene
 - Text de concluzie
 - Vizualizare (grafic de geometrie)
 - Fotografie adnotată (dacă ai făcut una)
-- Linia subsolului pentru temperatură (dacă compensarea era activă)
+- Temperatura de referință (dacă nu este 20 °C)
 - Numărul paginii și linia de credit
 
 ### Format de ieșire
@@ -321,7 +321,7 @@ Setări → **Backup** → atinge „Salvează fișier backup". Aplicația gener
 
 Setări → **Restaurare** → alege fișierul de backup din stocarea telefonului tău. Aplicația importă materiale personalizate, favorite, istoric și setări.
 
-⚠️ **Restaurarea înlocuiește datele tale actuale.** Dacă ai măsurători importante pe dispozitivul actual, fă mai întâi backup pentru ele înainte de a restaura dintr-un backup diferit.
+**Restaurarea adaugă doar ce lipsește.** Tot ce există deja pe acest dispozitiv rămâne neschimbat.
 
 ---
 
@@ -335,7 +335,7 @@ Acces prin pictograma roată dințată ⚙ din colțul din dreapta sus. Setări 
 |---|---|
 | **Upgrade la Pro** | Cumpără sau află despre funcțiile Pro ($19,99) |
 | **Limbă** | Limba de afișare a aplicației (30 suportate) |
-| **Temă** | Luminoasă, Întunecată sau Auto (urmează sistemul) |
+| **Temă** | Luminoasă sau întunecată: butonul din dreapta sus, lângă ⚙ |
 | **Unitate de distanță** | cm sau inci |
 | **Temperatură de referință** | Temperatură activă pentru compensare, -40 până la +200 °C |
 | **Antet raport** | Text personalizat în partea de sus a rapoartelor generate |
@@ -357,12 +357,8 @@ NVH Source Locator folosește un **model freemium cu blocare per funcție**:
 Câmpurile necesare Pro sunt împrăștiate prin:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Moduri 3D și 3D+
-- Backup și Restaurare
-- Rapoarte PDF
-- Materiale personalizate
-- Adnotarea fotografiei
 
-Un utilizator gratuit poate DESCHIDE orice filă și VEDEA interfața. Pur și simplu nu poate introduce valori în câmpurile de intrare blocate de Pro.
+Rapoartele, copia de rezervă, materialele proprii și adnotarea fotografiilor sunt gratuite. Un utilizator gratuit poate DESCHIDE orice filă și VEDEA interfața. Pur și simplu nu poate introduce valori în câmpurile de intrare blocate de Pro.
 
 ![Câmp blocat de Pro](../screenshots/11-pro-locked-field.png)
 

@@ -218,11 +218,13 @@
 <li><strong>Premier capteur</strong> : quel capteur a entendu l'événement en premier (A ou B)</li>
 </ul>
 <h3 id="etape-4-lire-le-resultat">Étape 4 : Lire le résultat</h3>
-<p>L'application affiche la position de la source comme une distance depuis le capteur A :
-- Résultat = 0 : la source est au capteur A
-- Résultat = distance : la source est au capteur B
-- Résultat intermédiaire : la source est entre eux
-- Résultat à l'extérieur : la source est au-delà d'un des capteurs (le toast avertira)</p>
+<p>L'application affiche la position de la source comme une distance depuis le capteur A :</p>
+<ul>
+<li>Résultat = 0 : la source est au capteur A</li>
+<li>Résultat = distance : la source est au capteur B</li>
+<li>Résultat intermédiaire : la source est entre eux</li>
+<li>Résultat à l'extérieur : la source est au-delà d'un des capteurs (le toast avertira)</li>
+</ul>
 <p>La carte de résultats affiche les deux distances (depuis A, depuis B) et indique quel capteur est plus proche.</p>
 <h3 id="etape-5-optionnelle-annoter-une-photo">Étape 5 (optionnelle) : Annoter une photo</h3>
 <p>Touchez <strong>📷 Annoter une photo</strong> pour prendre une photo de votre configuration. L'application superpose des marqueurs pour les capteurs A, B et la source. Utile pour les rapports.</p>
@@ -234,12 +236,14 @@
 <p>Placez trois capteurs sur votre structure formant un triangle. Équilatéral, rectangle ou scalène — l'application gère toutes les géométries.</p>
 <h3 id="saisir-les-donnees">Saisir les données</h3>
 <p>Dans la section <strong>Longueurs des côtés du triangle</strong>, saisissez la distance physique pour les trois côtés (A–B, A–C, B–C).</p>
-<p>Pour chaque paire (A–B et A–C), saisissez :
-- <strong>tCal</strong> : temps de calibration (rempli automatiquement depuis le matériau)
-- <strong>tEvent</strong> : différence de temps mesurée pour l'événement de bruit
-- <strong>Premier capteur</strong> : lequel l'a entendu en premier</p>
+<p>Pour chaque paire (A–B et A–C), saisissez :</p>
+<ul>
+<li><strong>tCal</strong> : temps de calibration (rempli automatiquement depuis le matériau)</li>
+<li><strong>tEvent</strong> : différence de temps mesurée pour l'événement de bruit</li>
+<li><strong>Premier capteur</strong> : lequel l'a entendu en premier</li>
+</ul>
 <h3 id="lire-le-resultat">Lire le résultat</h3>
-<p>L'application affiche la position de la source comme coordonnées X, Y relatives au capteur A (capteur A à l'origine, capteur B sur l'axe X). La visualisation montre les trois capteurs et l'emplacement de la source.</p>
+<p>L'application indique à quelle distance la source se trouve de chaque capteur (A, B et C), et la carte montre où elle est. Si deux positions correspondent aussi bien aux mesures, l'application affiche les deux. Mesurez avec <strong>4-Sen+</strong> pour savoir laquelle est la bonne.</p>
 <p><img alt="Résultat triangle" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Modes Pro+</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Même configuration triangulaire que 3-Sensor, mais calibrez ET mesurez les trois paires (A–B, A–C, B–C). Le solveur utilise les 3 TDOAs dans un ajustement par moindres carrés — plus robuste au bruit de mesure et aux matériaux anisotropes. Les résidus par paire sont rapportés pour que vous puissiez repérer les mesures incohérentes.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Placez quatre capteurs autour de la zone :
-- <strong>A–B</strong> = paire horizontale (côtés gauche/droite)
-- <strong>C–D</strong> = paire verticale (côtés haut/bas)</p>
+<p>Placez quatre capteurs autour de la zone :</p>
+<ul>
+<li><strong>A–B</strong> = paire horizontale (côtés gauche/droite)</li>
+<li><strong>C–D</strong> = paire verticale (côtés haut/bas)</li>
+</ul>
 <p>Exécutez d'abord la paire A–B (horizontale), puis la paire C–D (verticale). La carte 2D montre l'intersection. Chaque paire est calibrée séparément — utile lorsque le matériau varie à travers la structure.</p>
 <h3 id="4-sen-2d-avance">4-Sen+ (2D avancé)</h3>
 <p>Quatre capteurs à n'importe quelle position (pas forcés rectangulaires). Appariez A avec chacun de B, C, D et calibrez séparément. Le solveur des moindres carrés surdéterminé moyenne le bruit de mesure par paire et rapporte les résidus par paire.</p>
@@ -303,7 +309,7 @@
 <li>Un toast confirme : <em>« Aluminium appliqué (6 284 m/s @ 60 °C) — N paire(s) mise(s) à jour »</em></li>
 <li>L'indice « Matériau le plus proche » compare avec les vitesses ajustées à la température</li>
 <li>Les entrées d'historique enregistrées enregistrent la température active</li>
-<li>Les rapports incluent une ligne de pied de page : <em>« Température de référence : 60 °C, compensation appliquée »</em></li>
+<li>Les rapports indiquent la température de référence si elle n'est pas de 20 °C</li>
 </ul>
 <h3 id="reinitialisation-au-lancement-de-lapplication">Réinitialisation au lancement de l'application</h3>
 <p>La Température de référence <strong>se réinitialise toujours à 20 °C</strong> quand vous lancez l'application. Cela empêche les paramètres obsolètes d'une session de mesure passée d'affecter silencieusement le travail d'aujourd'hui. Une petite note en italique dans les Paramètres vous rappelle ce comportement.</p>
@@ -312,14 +318,14 @@
 <p>La plupart des matériaux non métalliques n'ont pas de coefficients de température publiés fiables. L'application affiche un badge <strong>« ref only »</strong> pour ceux-ci — leur vitesse listée est utilisée indépendamment du réglage de la température. Si vous avez besoin de mesures précises à des températures non ambiantes pour ces matériaux, effectuez une calibration in-situ et enregistrez le résultat en tant que matériau personnalisé.</p>
 <hr />
 <h2 id="photo-annotation">Annotation de photo</h2>
-<p>Après un calcul réussi, touchez le bouton <strong>📷 Annoter une photo</strong> pour superposer des marqueurs de capteur et de source sur une photo de votre configuration.</p>
+<p>Après un calcul réussi, touchez le bouton <strong>📷 Annoter une photo</strong> pour superposer des marqueurs de capteur et de source sur une photo de votre configuration. L'annotation de photos est disponible dans tous les modes sauf 3D et 3D+.</p>
 <p><img alt="Annotation de photo" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="flux">Flux</h3>
 <ol>
 <li>Touchez <strong>Annoter une photo</strong> — la caméra système s'ouvre</li>
 <li>Prenez une photo de votre placement de capteur</li>
 <li>L'application charge la photo dans la superposition d'annotation</li>
-<li>Les marqueurs de capteur (A, B, C, D, E, F selon le cas — jusqu'à 6 capteurs) et le marqueur de source se placent automatiquement en fonction de votre calcul</li>
+<li>Les marqueurs de capteur (A, B, C, D) et le marqueur de source se placent automatiquement en fonction de votre calcul</li>
 <li>Faites glisser tout marqueur pour affiner la position. Au fur et à mesure que vous ajustez, la position de la source est recalculée à partir des positions de capteur corrigées</li>
 <li>Touchez <strong>Enregistrer</strong> pour conserver, ou <strong>Reprendre</strong> pour réessayer</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Texte de conclusion</li>
 <li>Visualisation (graphique de géométrie)</li>
 <li>Photo annotée (si vous en avez pris une)</li>
-<li>Ligne de pied de page de température (si la compensation était active)</li>
+<li>Température de référence (si elle n'est pas de 20 °C)</li>
 <li>Numéro de page et ligne de crédit</li>
 </ul>
 <h3 id="format-de-sortie">Format de sortie</h3>
@@ -354,7 +360,7 @@
 <p>Paramètres → <strong>Sauvegarde</strong> → touchez « Enregistrer le fichier de sauvegarde ». L'application génère un fichier JSON et ouvre la feuille de partage de votre téléphone. Enregistrez-le dans votre lecteur cloud (Google Drive, iCloud, OneDrive), envoyez-le par e-mail à vous-même ou transférez-le de la manière que vous souhaitez.</p>
 <h3 id="restauration">Restauration</h3>
 <p>Paramètres → <strong>Restauration</strong> → choisissez le fichier de sauvegarde dans le stockage de votre téléphone. L'application importe les matériaux personnalisés, les favoris, l'historique et les paramètres.</p>
-<p>⚠️ <strong>La restauration remplace vos données actuelles.</strong> Si vous avez des mesures importantes sur l'appareil actuel, sauvegardez-les d'abord avant de restaurer depuis une autre sauvegarde.</p>
+<p><strong>La restauration ajoute seulement ce qui manque.</strong> Tout ce qui est déjà sur cet appareil reste inchangé.</p>
 <hr />
 <h2 id="settings">Paramètres</h2>
 <p>Accès via l'icône d'engrenage ⚙ dans le coin supérieur droit. Les paramètres sont une fenêtre modale, pas un onglet.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Thème</strong></td>
-<td>Clair, Sombre ou Auto (suivre le système)</td>
+<td>Clair ou sombre : bouton en haut à droite, à côté de ⚙</td>
 </tr>
 <tr>
 <td><strong>Unité de distance</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong> : Tous les autres onglets ont des champs de saisie spécifiques verrouillés. La paywall apparaît quand un utilisateur gratuit touche un champ verrouillé</li>
 </ul>
 <h3 id="ce-qui-est-verrouille">Ce qui est verrouillé</h3>
-<p>Les champs requérant Pro sont répartis sur :
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- Modes 3D et 3D+
-- Sauvegarde et Restauration
-- Rapports PDF
-- Matériaux personnalisés
-- Annotation de photo</p>
-<p>Un utilisateur gratuit peut OUVRIR n'importe quel onglet et VOIR l'interface. Il ne peut simplement pas saisir de valeurs dans les champs de saisie verrouillés par Pro.</p>
+<p>Les champs requérant Pro sont répartis sur :</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>Modes 3D et 3D+</li>
+</ul>
+<p>Les rapports, la sauvegarde, vos propres matériaux et l'annotation de photos sont gratuits. Un utilisateur gratuit peut OUVRIR n'importe quel onglet et VOIR l'interface. Il ne peut simplement pas saisir de valeurs dans les champs de saisie verrouillés par Pro.</p>
 <p><img alt="Champ verrouillé par Pro" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="la-paywall">La paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Quand un utilisateur gratuit touche un champ verrouillé, la paywall glisse en montrant :
-- Icône de l'application avec badge PRO
-- Liste de fonctionnalités
-- Bouton de déverrouillage avec prix (19,99 $ par défaut ; peut varier selon la région)
-- Échange de code promotionnel (Android uniquement — iOS utilise le flux d'Offer Code séparé d'Apple)
-- Lien promotionnel optionnel vers les canaux communautaires</p>
+<p>Quand un utilisateur gratuit touche un champ verrouillé, la paywall glisse en montrant :</p>
+<ul>
+<li>Icône de l'application avec badge PRO</li>
+<li>Liste de fonctionnalités</li>
+<li>Bouton de déverrouillage avec prix (19,99 $ par défaut ; peut varier selon la région)</li>
+<li>Échange de code promotionnel (Android uniquement — iOS utilise le flux d'Offer Code séparé d'Apple)</li>
+<li>Lien promotionnel optionnel vers les canaux communautaires</li>
+</ul>
 <h3 id="acheter-pro">Acheter Pro</h3>
 <p>Touchez n'importe quel champ verrouillé, ou touchez <strong>Passer à Pro</strong> dans les Paramètres. Utilise le système de paiement officiel de votre plateforme (Google Play sur Android, Apple App Store sur iOS).</p>
 <h3 id="restaurer-pro-sur-un-nouvel-appareil">Restaurer Pro sur un nouvel appareil</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Onglet Help et tutoriels</h2>
 <p>L'onglet <strong>Help</strong> inclut des tutoriels intégrés, des guides de meilleures pratiques et des informations de référence.</p>
 <p><img alt="Onglet Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Sujets couverts :
-- Quel équipement vous avez besoin
-- Comment placer les capteurs pour la meilleure précision
-- Conseils de calibration
-- Scénarios de mesure courants
-- Conseils pour la triangulation et les placements 3D
-- Cheminement des câbles et qualité du signal</p>
+<p>Sujets couverts :</p>
+<ul>
+<li>Quel équipement vous avez besoin</li>
+<li>Comment placer les capteurs pour la meilleure précision</li>
+<li>Conseils de calibration</li>
+<li>Scénarios de mesure courants</li>
+<li>Conseils pour la triangulation et les placements 3D</li>
+<li>Cheminement des câbles et qualité du signal</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Dépannage</h2>
 <h3 id="le-resultat-du-calcul-est-faux-ou-na-aucun-sens">Le résultat du calcul est faux ou n'a aucun sens</h3>
@@ -465,10 +473,12 @@
 <li>Vérifiez vos mesures de distance. Les erreurs de quelques mm se propagent.</li>
 </ol>
 <h3 id="le-toast-dit-resultat-hors-plage">Le toast dit « Résultat hors plage »</h3>
-<p>Les mathématiques disent que la source n'est pas entre vos capteurs. Causes possibles :
-- La source est en fait à l'extérieur de la ligne/du plan du capteur
-- L'une de vos entrées est fausse
-- La vitesse de calibration est trop éloignée de la réalité</p>
+<p>Les mathématiques disent que la source n'est pas entre vos capteurs. Causes possibles :</p>
+<ul>
+<li>La source est en fait à l'extérieur de la ligne/du plan du capteur</li>
+<li>L'une de vos entrées est fausse</li>
+<li>La vitesse de calibration est trop éloignée de la réalité</li>
+</ul>
 <h3 id="lindice-de-vitesse-de-calcul-affiche-une-couleur-davertissement">L'indice de vitesse de calcul affiche une couleur d'avertissement</h3>
 <p>La vitesse du son implicite de vos entrées est loin de tout matériau commun (moins de 50 m/s ou plus de 20 000 m/s). Vérifiez vos entrées — probablement une faute de frappe dans tCal ou distance.</p>
 <h3 id="le-selecteur-materials-affiche-des-vitesses-differentes-de-celles-attendues">Le sélecteur Materials affiche des vitesses différentes de celles attendues</h3>
@@ -489,11 +499,13 @@
 <h3 id="lentree-numerique-se-reinitialise-a-0-de-maniere-inattendue">L'entrée numérique se réinitialise à 0 de manière inattendue</h3>
 <p>Par conception : quand vous quittez un champ numérique (touchez ailleurs), s'il est vide, négatif ou contient du texte non numérique, il se réinitialise à 0. Empêche les calculs silencieusement cassés à partir d'entrées accidentellement effacées. L'entrée de température est exemptée (elle se limite à -40/+200 à la place). Les coordonnées des capteurs (X, Y, Z) font exception : elles peuvent être négatives.</p>
 <h3 id="besoin-de-plus-daide">Besoin de plus d'aide</h3>
-<p>Contactez <code>support@evdiag.net</code> avec :
-- Le modèle et la version OS de votre appareil
-- La version de l'application (Paramètres → bas de page)
-- Description de ce que vous avez essayé
-- Captures d'écran si possible</p>
+<p>Contactez <code>support@evdiag.net</code> avec :</p>
+<ul>
+<li>Le modèle et la version OS de votre appareil</li>
+<li>La version de l'application (Paramètres → bas de page)</li>
+<li>Description de ce que vous avez essayé</li>
+<li>Captures d'écran si possible</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator est développé par EVDiag. Visitez https://evdiag.net pour les mises à jour et les ressources.</em></p>
 

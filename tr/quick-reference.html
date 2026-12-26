@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>Yüzey üzerinde X, Y</td>
+<td>A, B ve C'ye uzaklıklar</td>
 <td>Evet</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>3 çift üzerinden LSQ ile X, Y</td>
+<td>A, B ve C'ye uzaklıklar (LSQ: A–B, A–C, B–C)</td>
 <td>Evet</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro-modeli">Pro modeli</h2>
-<p><strong>Özellik kilitli freemium</strong> ($19,99):
-- Ücretsiz: 2-Sensor sekmesi tamamen işlevsel, sınırsız
-- Pro: Diğer sekmeler erişilebilir ama dokunulduğunda paywall gösteren <strong>altın kilitli alanlara</strong> sahiptir</p>
-<p>Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar, özel malzemeler, yedekleme/geri yükleme, PDF raporları, fotoğraf açıklaması.</p>
+<p><strong>Özellik kilitli freemium</strong> ($19,99):</p>
+<ul>
+<li>Ücretsiz: 2-Sensor sekmesi tamamen işlevsel, sınırsız</li>
+<li>Pro: Diğer sekmeler erişilebilir ama dokunulduğunda paywall gösteren <strong>altın kilitli alanlara</strong> sahiptir</li>
+</ul>
+<p>Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar. Raporlar, yedekleme, kendi malzemeleriniz ve fotoğraf işaretleme ücretsizdir.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="raporlar-ve-yedekleme">Raporlar ve yedekleme</h2>
-<p>Herhangi bir sonuç ekranındaki <strong>Sonucu yazdır</strong> düğmesi → başlık, girişler, sonuç, görselleştirme, fotoğraf (çekildiyse) ve sıcaklık altbilgisi (dengeleme aktif olduğunda) ile PDF.</p>
+<p>Herhangi bir sonuç ekranındaki <strong>Sonucu yazdır</strong> düğmesi → başlık, girişler, sonuç, görselleştirme, fotoğraf (çekildiyse) ve referans sıcaklığı (20 °C değilse) ile PDF.</p>
 <p>Başlığı Ayarlar → Rapor başlığı altında özelleştirin.</p>
 <p><strong>Yedekleme</strong>: Ayarlar → Yedekleme → buluta/e-postaya paylaş.<br />
 <strong>Geri yükle</strong>: Ayarlar → Geri yükle → yedek dosyasını seç.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Sonuç aralık dışında mı?</strong> <code>tEvent</code> işaretini / İlk sensörü / sensör aralığını kontrol edin</li>
 <li><strong>En yakın malzeme yanlış mı?</strong> Referans sıcaklığı muhtemelen yanlışlıkla ayarlanmış — Ayarları kontrol edin</li>
-<li><strong>Satın alma geri yüklemesi başarısız mı?</strong> Aynı mağaza hesabını doğrulayın; devam ederse yeniden yükleyin</li>
+<li><strong>Satın alma geri yüklemesi başarısız mı?</strong> Aynı mağaza hesabını doğrulayın. İnternet bağlantınızı kontrol edin, ardından Geri Yükle'ye yeniden dokunun. Uygulamayı kaldırmayın: bu, geçmişinizi ve özel malzemelerinizi siler</li>
 <li><strong>Alan 0'a mı geçti?</strong> Boş/negatif girişler odak kaybında otomatik olarak ayarlanır — değeri tekrar girin</li>
 <li><strong>Adım düğmeleri kayıp mı?</strong> <code>data-step</code> olan alanların yanında görünürler — eksiklerse uygulamayı yeniden başlatın</li>
 <li><strong>Eski sıcaklık uyarısı mı?</strong> Her başlangıçta 20'ye sıfırlanır — bu oturum için tekrar ayarlayın</li>
