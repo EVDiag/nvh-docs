@@ -74,6 +74,21 @@ ok(sent.body.text.indexOf('x'.repeat(5001)) === -1, 'over-long message truncated
 r = await call({ ...GOOD, fromPage: 'https://nvh.evdiag.net/de/user-guide.html' });
 ok(sent.body.text.includes('/de/user-guide.html'), 'referring page recorded, so we know their language');
 
+console.log('\n— line breaks —');
+r = await call({ ...GOOD, message: 'A–B 100 cm\r\nA–C 90 cm\n\n\tevent 120 µs\u0007' });
+ok(sent.body.text.startsWith('A–B 100 cm\nA–C 90 cm\n\n\tevent 120 µs\n'),
+   'the message keeps its line breaks, other control characters go', JSON.stringify(sent.body.text.slice(0, 45)));
+r = await call({ ...GOOD, fromPage: 'https://x.y/\nFrom: someone else' });
+ok(!/^From: someone/m.test(sent.body.text), 'only the message may hold line breaks');
+
+console.log('\n— files that are not part of the site —');
+const { onRequest: gate } = await import('./functions/_middleware.js');
+const env404 = { ASSETS: { fetch: async u => new Response('PAGE ' + new URL(u).pathname, { headers: { 'Content-Type': 'text/html' } }) } };
+const through = p => gate({ request: { url: 'https://nvh.evdiag.net' + p }, env: env404, next: async () => 'NEXT' });
+let g4 = await through('/_build/build_docs.py');
+ok(g4.status === 404 && (await g4.text()) === 'PAGE /404', 'a build file answers 404 with the not-found page', g4.status);
+ok(await through('/api/contact') === 'NEXT', 'the form still gets through');
+
 console.log('\n— method —');
 const g = await onRequest({ request: { method: 'GET' } });
 ok(g.status === 405, 'GET is refused', g.status);

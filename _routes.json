@@ -1,5 +1,12 @@
 {
   "version": 1,
-  "include": ["/api/*"],
+  "include": [
+    "/api/*",
+    "/_build/*",
+    "/README.md",
+    "/HOSTING-SETUP.md",
+    "/CLOUDFLARE-MIGRATION.md",
+    "/test-contact.mjs"
+  ],
   "exclude": []
 }
