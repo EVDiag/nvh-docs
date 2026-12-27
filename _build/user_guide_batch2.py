@@ -152,7 +152,7 @@ Para cada par (A–B e A–C), insira:
 
 ### Ler o resultado
 
-O aplicativo mostra a posição da fonte como coordenadas X, Y relativas ao sensor A (sensor A na origem, sensor B no eixo X). A visualização mostra os três sensores e a localização da fonte.
+O aplicativo mostra a que distância a fonte está de cada sensor (A, B e C), e o mapa mostra onde ela está. Se duas posições combinarem igualmente bem com as medições, o aplicativo mostra ambas. Meça com **4-Sen+** para descobrir qual é a correta.
 
 ![Resultado do triângulo](../screenshots/04-triangle-result.png)
 
@@ -254,7 +254,7 @@ Abra Configurações (ícone ⚙) → Temperatura de referência. Insira a tempe
 - Um toast confirma: *"Alumínio aplicado (6.284 m/s @ 60 °C) — N par(es) atualizado(s)"*
 - A dica "Material mais próximo" compara com velocidades ajustadas por temperatura
 - Entradas do histórico salvas registram a temperatura ativa
-- Relatórios incluem uma linha de rodapé: *"Temperatura de referência: 60 °C, compensação aplicada"*
+- Os relatórios mostram a temperatura de referência se ela não for 20 °C
 
 ### Redefinir ao iniciar o aplicativo
 
@@ -270,7 +270,7 @@ A maioria dos materiais não metálicos não tem coeficientes de temperatura pub
 
 ## Anotação de fotos {#photo-annotation}
 
-Após um cálculo bem-sucedido, toque no botão **📷 Anotar foto** para sobrepor marcadores de sensor e fonte em uma foto da sua configuração.
+Após um cálculo bem-sucedido, toque no botão **📷 Anotar foto** para sobrepor marcadores de sensor e fonte em uma foto da sua configuração. A anotação de fotos está disponível em todos os modos, exceto 3D e 3D+.
 
 ![Anotação de foto](../screenshots/08-photo-annotation.png)
 
@@ -279,7 +279,7 @@ Após um cálculo bem-sucedido, toque no botão **📷 Anotar foto** para sobrep
 1. Toque em **Anotar foto** — a câmera do sistema é aberta
 2. Tire uma foto da colocação dos seus sensores
 3. O aplicativo carrega a foto na sobreposição de anotação
-4. Marcadores de sensor (A, B, C, D, E, F conforme aplicável — até 6 sensores) e o marcador de fonte são posicionados automaticamente com base em seu cálculo
+4. Marcadores de sensor (A, B, C, D) e o marcador de fonte são posicionados automaticamente com base em seu cálculo
 5. Arraste qualquer marcador para ajustar a posição. Conforme você ajusta, a posição da fonte é recalculada a partir das posições corrigidas dos sensores
 6. Toque em **Salvar** para manter, ou **Refazer** para tentar novamente
 
@@ -302,7 +302,7 @@ Toque no botão **Imprimir resultado** em qualquer tela de resultados para gerar
 - Texto de conclusão
 - Visualização (gráfico de geometria)
 - Foto anotada (se você tirou uma)
-- Linha de rodapé de temperatura (se a compensação estava ativa)
+- Temperatura de referência (se não for 20 °C)
 - Número de página e linha de crédito
 
 ### Formato de saída
@@ -328,7 +328,7 @@ Configurações → **Backup** → toque em "Salvar arquivo de backup". O aplica
 
 Configurações → **Restaurar** → escolha o arquivo de backup do armazenamento do seu telefone. O aplicativo importa materiais personalizados, favoritos, histórico e configurações.
 
-⚠️ **A restauração substitui seus dados atuais.** Se você tiver medições importantes no dispositivo atual, faça backup delas primeiro antes de restaurar de um backup diferente.
+**A restauração só adiciona o que falta.** Tudo o que já está neste dispositivo permanece como está.
 
 ---
 
@@ -342,7 +342,7 @@ Acesso através do ícone de engrenagem ⚙ no canto superior direito. Configura
 |---|---|
 | **Atualizar para Pro** | Comprar ou aprender sobre os recursos Pro ($19,99) |
 | **Idioma** | Idioma de exibição do aplicativo (30 suportados) |
-| **Tema** | Claro, Escuro ou Auto (seguir o sistema) |
+| **Tema** | Claro ou escuro: botão no canto superior direito, ao lado de ⚙ |
 | **Unidade de distância** | cm ou polegadas |
 | **Temperatura de referência** | Temperatura ativa para compensação, -40 a +200 °C |
 | **Cabeçalho do relatório** | Texto personalizado no topo dos relatórios gerados |
@@ -364,12 +364,8 @@ NVH Source Locator usa um **modelo freemium com bloqueio por recurso**:
 Campos exigidos por Pro estão espalhados por:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Modos 3D e 3D+
-- Backup e Restaurar
-- Relatórios PDF
-- Materiais personalizados
-- Anotação de fotos
 
-Um usuário gratuito pode ABRIR qualquer aba e VER a interface. Ele simplesmente não pode inserir valores nos campos de entrada bloqueados por Pro.
+Relatórios, backup, materiais próprios e anotação de fotos são gratuitos. Um usuário gratuito pode ABRIR qualquer aba e VER a interface. Ele simplesmente não pode inserir valores nos campos de entrada bloqueados por Pro.
 
 ![Campo bloqueado por Pro](../screenshots/11-pro-locked-field.png)
 
@@ -464,12 +460,12 @@ Certifique-se de que está usando um arquivo de backup gerado pela mesma versão
 
 1. Verifique se você está conectado à mesma conta da loja que usou para comprar
 2. Verifique se a compra não foi reembolsada ou expirou
-3. Tente desinstalar e reinstalar o aplicativo (a compra está vinculada à sua conta da loja, não à instalação do aplicativo)
+3. Verifique sua conexão com a internet e toque em Restaurar novamente. Não desinstale o aplicativo: isso apaga seu histórico e seus materiais personalizados
 4. Contate support@evdiag.net se persistir
 
 ### Entrada numérica salta para 0 inesperadamente
 
-Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200).
+Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200). As coordenadas dos sensores (X, Y, Z) são exceção: podem ser negativas.
 
 ### Precisa de mais ajuda
 
@@ -631,7 +627,7 @@ Dla każdej pary (A–B i A–C) wprowadź:
 
 ### Odczytaj wynik
 
-Aplikacja pokazuje położenie źródła jako współrzędne X, Y względem czujnika A (czujnik A w początku, czujnik B na osi X). Wizualizacja pokazuje wszystkie trzy czujniki i położenie źródła.
+Aplikacja pokazuje, jak daleko źródło znajduje się od każdego czujnika (A, B i C), a mapa pokazuje, gdzie ono jest. Jeśli do pomiarów równie dobrze pasują dwa położenia, aplikacja pokazuje oba. Wykonaj pomiar w trybie **4-Sen+**, aby sprawdzić, które jest właściwe.
 
 ![Wynik trójkąta](../screenshots/04-triangle-result.png)
 
@@ -733,7 +729,7 @@ Otwórz Ustawienia (ikona ⚙) → Temperatura odniesienia. Wprowadź temperatur
 - Toast potwierdza: *„Aluminium zastosowane (6 284 m/s @ 60 °C) — zaktualizowano N par"*
 - Wskazówka „Najbliższy materiał" porównuje z prędkościami dostosowanymi do temperatury
 - Zapisane wpisy historii rejestrują aktywną temperaturę
-- Raporty zawierają linię stopki: *„Temperatura odniesienia: 60 °C, zastosowano kompensację"*
+- Raporty podają temperaturę odniesienia, jeśli nie wynosi 20 °C
 
 ### Reset przy uruchomieniu aplikacji
 
@@ -749,7 +745,7 @@ Większość materiałów niemetalicznych nie ma wiarygodnych opublikowanych wsp
 
 ## Adnotacja zdjęć {#photo-annotation}
 
-Po udanym obliczeniu dotknij przycisku **📷 Adnotuj zdjęcie**, aby nałożyć znaczniki czujników i źródła na zdjęcie swojej konfiguracji.
+Po udanym obliczeniu dotknij przycisku **📷 Adnotuj zdjęcie**, aby nałożyć znaczniki czujników i źródła na zdjęcie swojej konfiguracji. Opisywanie zdjęć jest dostępne we wszystkich trybach oprócz 3D i 3D+.
 
 ![Adnotacja zdjęcia](../screenshots/08-photo-annotation.png)
 
@@ -758,7 +754,7 @@ Po udanym obliczeniu dotknij przycisku **📷 Adnotuj zdjęcie**, aby nałożyć
 1. Dotknij **Adnotuj zdjęcie** — otwiera się systemowa kamera
 2. Zrób zdjęcie umiejscowienia czujników
 3. Aplikacja ładuje zdjęcie do nakładki adnotacji
-4. Znaczniki czujników (A, B, C, D, E, F w zależności od potrzeb — do 6 czujników) i znacznik źródła są automatycznie umieszczane na podstawie twojego obliczenia
+4. Znaczniki czujników (A, B, C, D) i znacznik źródła są automatycznie umieszczane na podstawie twojego obliczenia
 5. Przeciągnij dowolny znacznik, aby dostroić położenie. Podczas dostrajania pozycja źródła jest ponownie obliczana z poprawionych pozycji czujników
 6. Dotknij **Zapisz**, aby zachować, lub **Powtórz**, aby spróbować ponownie
 
@@ -781,7 +777,7 @@ Dotknij przycisku **Drukuj wynik** na dowolnym ekranie wyników, aby wygenerowa�
 - Tekst wniosku
 - Wizualizacja (wykres geometrii)
 - Adnotowane zdjęcie (jeśli zrobiłeś jedno)
-- Linia stopki temperatury (jeśli kompensacja była aktywna)
+- Temperatura odniesienia (jeśli nie wynosi 20 °C)
 - Numer strony i linia kredytowa
 
 ### Format wyjściowy
@@ -807,7 +803,7 @@ Ustawienia → **Kopia zapasowa** → dotknij „Zapisz plik kopii zapasowej". A
 
 Ustawienia → **Przywróć** → wybierz plik kopii zapasowej z pamięci telefonu. Aplikacja importuje materiały niestandardowe, ulubione, historię i ustawienia.
 
-⚠️ **Przywracanie zastępuje twoje obecne dane.** Jeśli masz ważne pomiary na obecnym urządzeniu, najpierw zrób ich kopię zapasową przed przywracaniem z innej kopii zapasowej.
+**Przywracanie tylko dodaje to, czego brakuje.** Wszystko, co już jest na tym urządzeniu, pozostaje bez zmian.
 
 ---
 
@@ -821,7 +817,7 @@ Dostęp przez ikonę koła zębatego ⚙ w prawym górnym rogu. Ustawienia są m
 |---|---|
 | **Aktualizuj do Pro** | Kup lub dowiedz się o funkcjach Pro ($19,99) |
 | **Język** | Język wyświetlania aplikacji (30 obsługiwanych) |
-| **Motyw** | Jasny, Ciemny lub Auto (zgodnie z systemem) |
+| **Motyw** | Jasny lub ciemny: przycisk w prawym górnym rogu, obok ⚙ |
 | **Jednostka odległości** | cm lub cale |
 | **Temperatura odniesienia** | Aktywna temperatura dla kompensacji, -40 do +200 °C |
 | **Nagłówek raportu** | Niestandardowy tekst na górze generowanych raportów |
@@ -843,12 +839,8 @@ NVH Source Locator używa **modelu freemium z blokadą funkcji**:
 Pola wymagające Pro są rozproszone w:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Trybach 3D i 3D+
-- Kopii zapasowej i Przywracaniu
-- Raportach PDF
-- Materiałach niestandardowych
-- Adnotacji zdjęć
 
-Darmowy użytkownik może OTWORZYĆ dowolną kartę i ZOBACZYĆ interfejs. Po prostu nie może wprowadzać wartości w pola wejściowe zablokowane dla Pro.
+Raporty, kopia zapasowa, własne materiały i opisywanie zdjęć są bezpłatne. Darmowy użytkownik może OTWORZYĆ dowolną kartę i ZOBACZYĆ interfejs. Po prostu nie może wprowadzać wartości w pola wejściowe zablokowane dla Pro.
 
 ![Pole zablokowane dla Pro](../screenshots/11-pro-locked-field.png)
 
@@ -943,12 +935,12 @@ Upewnij się, że używasz pliku kopii zapasowej wygenerowanego przez tę samą 
 
 1. Zweryfikuj, że jesteś zalogowany na to samo konto sklepu, z którego dokonano zakupu
 2. Zweryfikuj, że zakup nie został zwrócony lub nie wygasł
-3. Spróbuj odinstalować i ponownie zainstalować aplikację (zakup jest powiązany z kontem sklepu, a nie z instalacją aplikacji)
+3. Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały
 4. Skontaktuj się z support@evdiag.net, jeśli problem nie ustąpi
 
 ### Wejście numeryczne nieoczekiwanie przeskakuje do 0
 
-Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200).
+Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200). Współrzędne czujników (X, Y, Z) są wyjątkiem: mogą być ujemne.
 
 ### Potrzebuję więcej pomocy
 
@@ -1110,7 +1102,7 @@ NVH Source Locator принимает:
 
 ### Считывание результата
 
-Приложение показывает положение источника как координаты X, Y относительно датчика A (датчик A в начале, датчик B на оси X). Визуализация показывает все три датчика и местоположение источника.
+Приложение показывает, на каком расстоянии источник находится от каждого датчика (A, B и C), а карта показывает его положение. Если измерениям одинаково хорошо соответствуют два положения, приложение показывает оба. Чтобы узнать, какое из них верное, выполните измерение в режиме **4-Sen+**.
 
 ![Результат треугольника](../screenshots/04-triangle-result.png)
 
@@ -1212,7 +1204,7 @@ NVH Source Locator принимает:
 - Toast подтверждает: *«Алюминий применён (6 284 м/с @ 60 °C) — N пара(ы) обновлено»*
 - Подсказка «Ближайший материал» сравнивает со скоростями, скорректированными по температуре
 - Сохранённые записи истории фиксируют активную температуру
-- Отчёты включают строку нижнего колонтитула: *«Опорная температура: 60 °C, применена компенсация»*
+- В отчётах указана опорная температура, если она не равна 20 °C
 
 ### Сброс при запуске приложения
 
@@ -1228,7 +1220,7 @@ NVH Source Locator принимает:
 
 ## Аннотирование фото {#photo-annotation}
 
-После успешного вычисления коснитесь кнопки **📷 Аннотировать фото**, чтобы наложить маркеры датчиков и источника на фото вашей установки.
+После успешного вычисления коснитесь кнопки **📷 Аннотировать фото**, чтобы наложить маркеры датчиков и источника на фото вашей установки. Аннотирование фотографий доступно во всех режимах, кроме 3D и 3D+.
 
 ![Аннотация фото](../screenshots/08-photo-annotation.png)
 
@@ -1237,7 +1229,7 @@ NVH Source Locator принимает:
 1. Коснитесь **Аннотировать фото** — открывается системная камера
 2. Сделайте фото размещения ваших датчиков
 3. Приложение загружает фото в наложение аннотаций
-4. Маркеры датчиков (A, B, C, D, E, F по необходимости — до 6 датчиков) и маркер источника автоматически размещаются на основе ваших вычислений
+4. Маркеры датчиков (A, B, C, D) и маркер источника автоматически размещаются на основе ваших вычислений
 5. Перетащите любой маркер для тонкой настройки положения. При настройке положение источника пересчитывается из исправленных положений датчиков
 6. Коснитесь **Сохранить** для сохранения или **Переснять** для повторной попытки
 
@@ -1260,7 +1252,7 @@ NVH Source Locator принимает:
 - Текст заключения
 - Визуализация (геометрический график)
 - Аннотированное фото (если сделали)
-- Строка нижнего колонтитула температуры (если компенсация была активна)
+- Опорная температура (если она не равна 20 °C)
 - Номер страницы и строка кредитов
 
 ### Формат вывода
@@ -1286,7 +1278,7 @@ NVH Source Locator принимает:
 
 Настройки → **Восстановление** → выберите файл резервной копии из хранилища вашего телефона. Приложение импортирует пользовательские материалы, избранное, историю и настройки.
 
-⚠️ **Восстановление заменяет ваши текущие данные.** Если у вас есть важные измерения на текущем устройстве, сначала сделайте их резервную копию перед восстановлением из другой резервной копии.
+**Восстановление только добавляет недостающее.** Всё, что уже есть на этом устройстве, остаётся без изменений.
 
 ---
 
@@ -1300,7 +1292,7 @@ NVH Source Locator принимает:
 |---|---|
 | **Обновить до Pro** | Купить или узнать о функциях Pro ($19,99) |
 | **Язык** | Язык отображения приложения (30 поддерживается) |
-| **Тема** | Светлая, Тёмная или Авто (следовать системе) |
+| **Тема** | Светлая или тёмная: кнопка справа вверху, рядом с ⚙ |
 | **Единица расстояния** | см или дюймы |
 | **Опорная температура** | Активная температура для компенсации, от -40 до +200 °C |
 | **Заголовок отчёта** | Пользовательский текст вверху сгенерированных отчётов |
@@ -1322,12 +1314,8 @@ NVH Source Locator использует **freemium-модель с блокир�
 Поля, требующие Pro, разбросаны по:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Режимам 3D и 3D+
-- Резервному копированию и Восстановлению
-- PDF-отчётам
-- Пользовательским материалам
-- Аннотированию фото
 
-Бесплатный пользователь может ОТКРЫТЬ любую вкладку и УВИДЕТЬ интерфейс. Он просто не может вводить значения в заблокированные Pro поля ввода.
+Отчёты, резервная копия, свои материалы и аннотирование фотографий бесплатны. Бесплатный пользователь может ОТКРЫТЬ любую вкладку и УВИДЕТЬ интерфейс. Он просто не может вводить значения в заблокированные Pro поля ввода.
 
 ![Заблокированное Pro-поле](../screenshots/11-pro-locked-field.png)
 
@@ -1422,12 +1410,12 @@ NVH Source Locator использует **freemium-модель с блокир�
 
 1. Проверьте, что вы вошли в тот же магазин-аккаунт, который использовали для покупки
 2. Проверьте, что покупка не была возвращена или не истекла
-3. Попробуйте удалить и переустановить приложение (покупка привязана к вашему магазин-аккаунту, а не к установке приложения)
+3. Проверьте подключение к интернету и снова нажмите «Восстановить». Не удаляйте приложение: при этом пропадут история и ваши материалы
 4. Свяжитесь с support@evdiag.net, если проблема не устраняется
 
 ### Числовой ввод неожиданно сбрасывается на 0
 
-По дизайну: когда вы покидаете числовое поле (касаетесь в другом месте), если оно пустое, отрицательное или содержит нечисловой текст, оно сбрасывается на 0. Предотвращает тихо сломанные вычисления из случайно очищенных входов. Ввод температуры исключён (вместо этого он ограничивается -40/+200).
+По дизайну: когда вы покидаете числовое поле (касаетесь в другом месте), если оно пустое, отрицательное или содержит нечисловой текст, оно сбрасывается на 0. Предотвращает тихо сломанные вычисления из случайно очищенных входов. Ввод температуры исключён (вместо этого он ограничивается -40/+200). Координаты датчиков (X, Y, Z) — исключение: они могут быть отрицательными.
 
 ### Нужна дополнительная помощь
 
@@ -1589,7 +1577,7 @@ NVH Source Locator 采集：
 
 ### 读取结果
 
-应用程序将源位置显示为相对于传感器 A 的 X, Y 坐标（传感器 A 在原点，传感器 B 在 X 轴上）。可视化显示所有三个传感器和源位置。
+应用程序显示声源到每个传感器（A、B 和 C）的距离，地图显示声源的位置。如果有两个位置同样符合测量值，应用程序会同时显示两者。请使用 **4-Sen+** 测量，以确定哪一个正确。
 
 ![三角形结果](../screenshots/04-triangle-result.png)
 
@@ -1691,7 +1679,7 @@ NVH Source Locator 采集：
 - toast 确认：*"铝已应用 (6,284 m/s @ 60 °C) — 已更新 N 对"*
 - "最接近材料"提示与温度调整后的速度进行比较
 - 保存的历史条目记录活动温度
-- 报告包括页脚行：*"参考温度：60 °C，已应用补偿"*
+- 如果参考温度不是 20 °C，报告会显示该温度
 
 ### 应用启动时重置
 
@@ -1707,7 +1695,7 @@ NVH Source Locator 采集：
 
 ## 照片注释 {#photo-annotation}
 
-成功计算后，点击 **📷 注释照片** 按钮以在您设置的照片上叠加传感器和源标记。
+成功计算后，点击 **📷 注释照片** 按钮以在您设置的照片上叠加传感器和源标记。除 3D 和 3D+ 外，所有模式都可以使用照片注释。
 
 ![照片注释](../screenshots/08-photo-annotation.png)
 
@@ -1716,7 +1704,7 @@ NVH Source Locator 采集：
 1. 点击 **注释照片** — 系统相机打开
 2. 拍摄传感器位置的照片
 3. 应用程序将照片加载到注释叠加层中
-4. 传感器标记（A、B、C、D、E、F 视情况而定 — 最多 6 个传感器）和源标记根据您的计算自动放置
+4. 传感器标记（A、B、C、D）和源标记根据您的计算自动放置
 5. 拖动任何标记以微调位置。当您调整时，源位置会从校正的传感器位置重新计算
 6. 点击 **保存** 以保留，或 **重拍** 以重试
 
@@ -1739,7 +1727,7 @@ NVH Source Locator 采集：
 - 结论文本
 - 可视化（几何图）
 - 注释照片（如果您拍摄了一张）
-- 温度页脚行（如果补偿处于活动状态）
+- 参考温度（如果不是 20 °C）
 - 页码和版权行
 
 ### 输出格式
@@ -1765,7 +1753,7 @@ NVH Source Locator 采集：
 
 设置 → **恢复** → 从您手机的存储中选择备份文件。应用程序导入自定义材料、收藏夹、历史和设置。
 
-⚠️ **恢复替换您当前的数据。** 如果您在当前设备上有重要测量，请在从不同备份恢复之前先备份它们。
+**恢复只会添加缺少的内容。** 此设备上已有的内容保持不变。
 
 ---
 
@@ -1779,7 +1767,7 @@ NVH Source Locator 采集：
 |---|---|
 | **升级到 Pro** | 购买或了解 Pro 功能 ($19.99) |
 | **语言** | 应用显示语言（支持 30 种） |
-| **主题** | 浅色、深色或自动（跟随系统） |
+| **主题** | 浅色或深色：右上角 ⚙ 旁边的按钮 |
 | **距离单位** | 厘米或英寸 |
 | **参考温度** | 补偿的活动温度，-40 至 +200 °C |
 | **报告标题** | 生成报告顶部的自定义文本 |
@@ -1801,12 +1789,8 @@ NVH Source Locator 使用**按功能锁定的免费增值模式**：
 需要 Pro 的字段分散在：
 - 3-Sensor、3-Sen+、4-Sensor、4-Sen+
 - 3D 和 3D+ 模式
-- 备份和恢复
-- PDF 报告
-- 自定义材料
-- 照片注释
 
-免费用户可以打开任何选项卡并查看界面。他们只是不能在 Pro 锁定的输入字段中输入值。
+报告、备份、自定义材料和照片注释均免费。免费用户可以打开任何选项卡并查看界面。他们只是不能在 Pro 锁定的输入字段中输入值。
 
 ![Pro 锁定字段](../screenshots/11-pro-locked-field.png)
 
@@ -1901,12 +1885,12 @@ NVH Source Locator 使用**按功能锁定的免费增值模式**：
 
 1. 验证您已登录到用于购买的相同商店帐户
 2. 验证购买未被退款或过期
-3. 尝试卸载并重新安装应用程序（购买与您的商店帐户绑定，而不是与应用程序安装绑定）
+3. 检查网络连接，然后再次点击恢复购买。请勿卸载应用程序：卸载会删除您的历史记录和自定义材料
 4. 如果问题仍然存在，请联系 support@evdiag.net
 
 ### 数字输入意外跳到 0
 
-按设计：当您退出数字字段（在其他地方点击）时，如果它为空、负数或包含非数字文本，它会跳到 0。防止从意外清除的输入产生静默损坏的计算。温度输入是例外（它改为限制在 -40/+200）。
+按设计：当您退出数字字段（在其他地方点击）时，如果它为空、负数或包含非数字文本，它会跳到 0。防止从意外清除的输入产生静默损坏的计算。温度输入是例外（它改为限制在 -40/+200）。传感器坐标（X、Y、Z）除外：它们可以为负值。
 
 ### 需要更多帮助
 

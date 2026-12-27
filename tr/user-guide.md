@@ -145,7 +145,7 @@ Her çift (A–B ve A–C) için girin:
 
 ### Sonucu okuyun
 
-Uygulama kaynak konumunu A sensörüne göre X, Y koordinatları olarak gösterir (A sensörü orijinde, B sensörü X ekseninde). Görselleştirme üç sensörü ve kaynak konumunu gösterir.
+Uygulama kaynağın her sensöre (A, B ve C) ne kadar uzak olduğunu, harita ise nerede olduğunu gösterir. Ölçümlere iki konum eşit derecede uyuyorsa uygulama ikisini de gösterir. Hangisinin doğru olduğunu bulmak için **4-Sen+** ile ölçün.
 
 ![Üçgen sonucu](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Ayarlar (⚙ simge) → Referans sıcaklığı açın. Test ortamınızın sıca
 - Bir toast onaylar: *"Alüminyum uygulandı (6.284 m/s @ 60 °C) — N çift güncellendi"*
 - "En yakın malzeme" ipucu sıcaklığa göre ayarlanmış hızlarla karşılaştırır
 - Kaydedilen geçmiş girişleri etkin sıcaklığı kaydeder
-- Raporlar bir altbilgi satırı içerir: *"Referans sıcaklığı: 60 °C, kompanzasyon uygulandı"*
+- Raporlar, 20 °C değilse referans sıcaklığını gösterir
 
 ### Uygulama başlatılırken sıfırlama
 
@@ -263,7 +263,7 @@ Geçmişteki bir ölçümü orijinal sıcaklığında yeniden oynatmak istiyorsa
 
 ## Fotoğraf açıklaması {#photo-annotation}
 
-Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve kaynak işaretlerini bindirmek için **📷 Fotoğrafı açıkla** düğmesine dokunun.
+Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve kaynak işaretlerini bindirmek için **📷 Fotoğrafı açıkla** düğmesine dokunun. Fotoğraf işaretleme 3D ve 3D+ dışındaki tüm modlarda kullanılabilir.
 
 ![Fotoğraf açıklaması](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve k
 1. **Fotoğrafı açıkla**'ya dokunun — sistem kamerası açılır
 2. Sensör yerleşiminin bir fotoğrafını çekin
 3. Uygulama fotoğrafı açıklama bindirisine yükler
-4. Sensör işaretleri (uygun olarak A, B, C, D, E, F — 6 sensöre kadar) ve kaynak işareti hesaplamanıza göre otomatik olarak yerleştirilir
+4. Sensör işaretleri (A, B, C, D) ve kaynak işareti hesaplamanıza göre otomatik olarak yerleştirilir
 5. Konumu ince ayarlamak için herhangi bir işareti sürükleyin. Ayarladıkça, kaynak konumu düzeltilmiş sensör konumlarından yeniden hesaplanır
 6. Saklamak için **Kaydet**'e veya tekrar denemek için **Yeniden çek**'e dokunun
 
@@ -295,7 +295,7 @@ Biçimlendirilmiş bir rapor oluşturmak için herhangi bir sonuç ekranındaki 
 - Sonuç metni
 - Görselleştirme (geometri grafiği)
 - Açıklanan fotoğraf (bir tane çektiyseniz)
-- Sıcaklık altbilgi satırı (kompanzasyon aktifse)
+- Referans sıcaklığı (20 °C değilse)
 - Sayfa numarası ve teşekkür satırı
 
 ### Çıktı biçimi
@@ -321,7 +321,7 @@ Ayarlar → **Yedekleme** → "Yedek dosyasını kaydet"e dokunun. Uygulama bir 
 
 Ayarlar → **Geri yükleme** → telefonunuzun depolamasından yedek dosyasını seçin. Uygulama özel malzemeleri, favorileri, geçmişi ve ayarları içe aktarır.
 
-⚠️ **Geri yükleme mevcut verilerinizi değiştirir.** Mevcut cihazda önemli ölçümleriniz varsa, farklı bir yedekten geri yüklemeden önce bunları yedekleyin.
+**Geri yükleme yalnızca eksik olanları ekler.** Bu cihazda zaten bulunan her şey olduğu gibi kalır.
 
 ---
 
@@ -335,7 +335,7 @@ Sağ üst köşedeki ⚙ dişli simgesi aracılığıyla erişin. Ayarlar bir ka
 |---|---|
 | **Pro'ya Yükselt** | Pro özelliklerini satın alın veya hakkında bilgi edinin ($19,99) |
 | **Dil** | Uygulamanın görüntüleme dili (30 desteklenir) |
-| **Tema** | Açık, Koyu veya Otomatik (sistemi takip et) |
+| **Tema** | Açık veya koyu: sağ üstte, ⚙ yanındaki düğme |
 | **Mesafe birimi** | cm veya inç |
 | **Referans sıcaklığı** | Kompanzasyon için etkin sıcaklık, -40 ila +200 °C |
 | **Rapor başlığı** | Oluşturulan raporların üstünde özel metin |
@@ -357,12 +357,8 @@ NVH Source Locator bir **özellik kilitli freemium modeli** kullanır:
 Pro gerekli alanlar şunlara dağılmıştır:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D ve 3D+ modları
-- Yedekleme ve Geri yükleme
-- PDF raporları
-- Özel malzemeler
-- Fotoğraf açıklaması
 
-Bir ücretsiz kullanıcı herhangi bir sekmeyi AÇABİLİR ve arayüzü GÖREBİLİR. Sadece Pro kilitli giriş alanlarına değerler giremez.
+Raporlar, yedekleme, kendi malzemeleriniz ve fotoğraf işaretleme ücretsizdir. Bir ücretsiz kullanıcı herhangi bir sekmeyi AÇABİLİR ve arayüzü GÖREBİLİR. Sadece Pro kilitli giriş alanlarına değerler giremez.
 
 ![Pro kilitli alan](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Uygulamanın aynı veya daha yeni bir sürümü tarafından oluşturulan bir yed
 
 1. Satın almak için kullandığınız mağaza hesabıyla aynı hesaba giriş yaptığınızı doğrulayın
 2. Satın almanın iade edilmediğini veya süresinin dolmadığını doğrulayın
-3. Uygulamayı kaldırıp yeniden yüklemeyi deneyin (satın alma, uygulama kurulumuna değil mağaza hesabınıza bağlıdır)
+3. İnternet bağlantınızı kontrol edin, ardından Geri Yükle'ye yeniden dokunun. Uygulamayı kaldırmayın: bu, geçmişinizi ve özel malzemelerinizi siler
 4. Sorun devam ederse support@evdiag.net ile iletişime geçin
 
 ### Sayısal giriş beklenmedik şekilde 0'a geçiyor
 
-Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır).
+Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır). Sensör koordinatları (X, Y, Z) bunun dışındadır: negatif olabilirler.
 
 ### Daha fazla yardıma ihtiyacım var
 

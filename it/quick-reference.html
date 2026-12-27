@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y su una superficie</td>
+<td>Distanze da A, B e C</td>
 <td>Sì</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y con LSQ su 3 coppie</td>
+<td>Distanze da A, B e C (LSQ: A–B, A–C, B–C)</td>
 <td>Sì</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="modello-pro">Modello Pro</h2>
-<p><strong>Freemium con blocco per funzionalità</strong> ($19,99):
-- Gratuito: scheda 2-Sensor completamente funzionante, senza limiti
-- Pro: Altre schede accessibili ma con <strong>campi con lucchetto dorato</strong> che mostrano il paywall al tocco</p>
-<p>Pro sblocca: da 3-Sensor a 3D+, materiali personalizzati, backup/ripristino, report PDF, annotazione foto.</p>
+<p><strong>Freemium con blocco per funzionalità</strong> ($19,99):</p>
+<ul>
+<li>Gratuito: scheda 2-Sensor completamente funzionante, senza limiti</li>
+<li>Pro: Altre schede accessibili ma con <strong>campi con lucchetto dorato</strong> che mostrano il paywall al tocco</li>
+</ul>
+<p>Pro sblocca: da 3-Sensor a 3D+. Report, backup, materiali personalizzati e annotazione delle foto sono gratuiti.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="report-e-backup">Report e backup</h2>
-<p>Pulsante <strong>Stampa risultato</strong> su qualsiasi schermata dei risultati → PDF con intestazione, input, risultato, visualizzazione, foto (se scattata) e piè di pagina con temperatura (quando la compensazione è attiva).</p>
+<p>Pulsante <strong>Stampa risultato</strong> su qualsiasi schermata dei risultati → PDF con intestazione, input, risultato, visualizzazione, foto (se scattata) e temperatura di riferimento (se non è di 20 °C).</p>
 <p>Personalizza l'intestazione in Impostazioni → Intestazione report.</p>
 <p><strong>Backup</strong>: Impostazioni → Backup → condividi su cloud/email.<br />
 <strong>Ripristino</strong>: Impostazioni → Ripristino → seleziona il file di backup.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Risultato fuori dall'intervallo?</strong> Controlla il segno di <code>tEvent</code> / Primo sensore / distanza tra i sensori</li>
 <li><strong>Materiale più vicino errato?</strong> La temperatura di riferimento è probabilmente impostata accidentalmente — controlla le impostazioni</li>
-<li><strong>Il ripristino dell'acquisto non riesce?</strong> Verifica lo stesso account dello store; reinstalla se persiste</li>
+<li><strong>Il ripristino dell'acquisto non riesce?</strong> Verifica lo stesso account dello store. Controlla la connessione a Internet, poi tocca di nuovo Ripristina. Non disinstallare l'app: così si cancellano la cronologia e i materiali personalizzati</li>
 <li><strong>Campo impostato a 0?</strong> Gli input vuoti/negativi si impostano automaticamente alla perdita di focus — reinserisci il valore</li>
 <li><strong>Pulsanti dello stepper scomparsi?</strong> Appaiono accanto ai campi con <code>data-step</code> — riavvia l'app se mancano</li>
 <li><strong>Avviso di temperatura obsoleta?</strong> Si reimposta a 20 ad ogni avvio — impostala di nuovo per questa sessione</li>

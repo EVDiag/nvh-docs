@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y na ploše</td>
+<td>Vzdálenosti od A, B a C</td>
 <td>Ano</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y s LSQ ze 3 párů</td>
+<td>Vzdálenosti od A, B a C (LSQ: A–B, A–C, B–C)</td>
 <td>Ano</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="model-pro">Model Pro</h2>
-<p><strong>Freemium s blokací funkcí</strong> ($19,99):
-- Zdarma: záložka 2-Sensor plně funkční, bez omezení
-- Pro: Ostatní záložky jsou přístupné, ale obsahují <strong>pole se zlatým zámkem</strong>, která po klepnutí zobrazí paywall</p>
-<p>Pro odemyká: 3-Sensor až 3D+, vlastní materiály, zálohu/obnovu, PDF zprávy, popisky fotografií.</p>
+<p><strong>Freemium s blokací funkcí</strong> ($19,99):</p>
+<ul>
+<li>Zdarma: záložka 2-Sensor plně funkční, bez omezení</li>
+<li>Pro: Ostatní záložky jsou přístupné, ale obsahují <strong>pole se zlatým zámkem</strong>, která po klepnutí zobrazí paywall</li>
+</ul>
+<p>Pro odemyká: 3-Sensor až 3D+. Zprávy, záloha, vlastní materiály a popis fotografií jsou zdarma.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="zpravy-a-zaloha">Zprávy a záloha</h2>
-<p>Tlačítko <strong>Tisk výsledku</strong> na libovolné obrazovce s výsledky → PDF s hlavičkou, vstupy, výsledkem, vizualizací, fotografií (pokud byla pořízena) a zápatím s teplotou (když je kompenzace aktivní).</p>
+<p>Tlačítko <strong>Tisk výsledku</strong> na libovolné obrazovce s výsledky → PDF s hlavičkou, vstupy, výsledkem, vizualizací, fotografií (pokud byla pořízena) a referenční teplotou (pokud není 20 °C).</p>
 <p>Hlavičku přizpůsobte v Nastavení → Hlavička zprávy.</p>
 <p><strong>Záloha</strong>: Nastavení → Záloha → sdílet do cloudu/e-mailu.<br />
 <strong>Obnova</strong>: Nastavení → Obnova → vybrat záložní soubor.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Výsledek mimo rozsah?</strong> Zkontrolujte znaménko <code>tEvent</code> / První senzor / vzdálenost senzorů</li>
 <li><strong>Špatný nejbližší materiál?</strong> Referenční teplota je pravděpodobně nastavená omylem — zkontrolujte Nastavení</li>
-<li><strong>Obnovení nákupu selhává?</strong> Ověřte stejný účet obchodu; pokud problém přetrvává, přeinstalujte</li>
+<li><strong>Obnovení nákupu selhává?</strong> Ověřte stejný účet obchodu. Zkontrolujte připojení k internetu a znovu klepněte na obnovení. Aplikaci neodinstalujte: tím se smaže historie i vlastní materiály</li>
 <li><strong>Pole nastaveno na 0?</strong> Prázdné/záporné vstupy se automaticky nastaví při ztrátě fokusu — zadejte hodnotu znovu</li>
 <li><strong>Tlačítka stepperu zmizela?</strong> Zobrazují se vedle polí s <code>data-step</code> — restartujte aplikaci, pokud chybí</li>
 <li><strong>Varování o zastaralé teplotě?</strong> Při každém spuštění se resetuje na 20 — pro tuto relaci znovu nastavte</li>

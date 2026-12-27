@@ -22,8 +22,8 @@ En sammanfattning på en sida. För fullständiga detaljer, se **Användarhandbo
 | Flik | Utdata | Pro-fält? |
 |---|---|---|
 | 2-Sensor | Avstånd längs linje | Nej (helt gratis) |
-| 3-Sensor | X, Y på en yta | Ja |
-| 3-Sen+ | X, Y med LSQ över 3 par | Ja |
+| 3-Sensor | Avstånd från A, B och C | Ja |
+| 3-Sen+ | Avstånd från A, B och C (LSQ: A–B, A–C, B–C) | Ja |
 | 4-Sensor | X, Y från två par (A–B + C–D) | Ja |
 | 4-Sen+ | X, Y från 4 sensorer, valfri position | Ja |
 | 3D | X, Y, Z från 4 sensorer | Ja |
@@ -62,7 +62,7 @@ Inställningar → Referenstemperatur, intervall **-40 till +200 °C**.
 - Gratis: 2-Sensor flik fullt funktionell, utan begränsningar
 - Pro: Andra flikar är tillgängliga men har **fält med guldlås** som visar paywall vid tryck
 
-Pro låser upp: 3-Sensor till 3D+, anpassade material, säkerhetskopiering/återställning, PDF-rapporter, fotoannotering.
+Pro låser upp: 3-Sensor till 3D+. Rapporter, säkerhetskopiering, egna material och fotoannotering är gratis.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro låser upp: 3-Sensor till 3D+, anpassade material, säkerhetskopiering/åter
 
 ## Rapporter och säkerhetskopiering
 
-**Skriv ut resultat**-knappen på vilken resultatskärm som helst → PDF med rubrik, indata, resultat, visualisering, foto (om taget) och temperaturfot (när kompensation är aktiv).
+**Skriv ut resultat**-knappen på vilken resultatskärm som helst → PDF med rubrik, indata, resultat, visualisering, foto (om taget) och referenstemperatur (om den inte är 20 °C).
 
 Anpassa rubriken i Inställningar → Rapportrubrik.
 
@@ -91,7 +91,7 @@ Automatisk återställning sker tyst när du återvänder till appen efter att h
 
 - **Resultat utanför intervallet?** Kontrollera tecknet på `tEvent` / Första sensor / sensoravstånd
 - **Närmaste material fel?** Referenstemperaturen är förmodligen oavsiktligt inställd — kontrollera Inställningar
-- **Återställ köp misslyckas?** Verifiera samma butikskonto; installera om om det kvarstår
+- **Återställ köp misslyckas?** Verifiera samma butikskonto. Kontrollera internetanslutningen och tryck på Återställ igen. Avinstallera inte appen: då raderas din historik och dina egna material
 - **Fältet snappat till 0?** Tomma/negativa indata snappar automatiskt vid fokusförlust — ange värdet igen
 - **Stegknappar borta?** De visas bredvid fält med `data-step` — starta om appen om de saknas
 - **Föråldrad temperaturvarning?** Återställs till 20 vid varje start — ställ in igen för denna session

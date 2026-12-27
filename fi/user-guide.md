@@ -145,7 +145,7 @@ Kullekin parille (A–B ja A–C) syötä:
 
 ### Lue tulos
 
-Sovellus näyttää lähteen sijainnin X-, Y-koordinaatteina suhteessa anturiin A (anturi A origossa, anturi B X-akselilla). Visualisointi näyttää kaikki kolme anturia ja lähteen sijainnin.
+Sovellus näyttää, kuinka kaukana lähde on kustakin anturista (A, B ja C), ja kartta näyttää, missä se on. Jos kaksi sijaintia sopii mittauksiin yhtä hyvin, sovellus näyttää molemmat. Selvitä oikea mittaamalla **4-Sen+**-tilassa.
 
 ![Kolmion tulos](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Avaa Asetukset (⚙-kuvake) → Viitelämpötila. Syötä testiympäristösi lä
 - Toast vahvistaa: *"Alumiini sovellettu (6 284 m/s @ 60 °C) — N paria päivitetty"*
 - "Lähin materiaali" -vihje vertailee lämpötilan mukaan säädettyihin nopeuksiin
 - Tallennetut historiamerkinnät kirjaavat aktiivisen lämpötilan
-- Raportit sisältävät alatunnisteen: *"Viitelämpötila: 60 °C, kompensointi sovellettu"*
+- Raporteissa näkyy viitelämpötila, jos se ei ole 20 °C
 
 ### Nollaus sovelluksen käynnistyksessä
 
@@ -263,7 +263,7 @@ Useimmilla ei-metallisilla materiaaleilla ei ole luotettavia julkaistuja lämpö
 
 ## Valokuvan merkintä {#photo-annotation}
 
-Onnistuneen laskennan jälkeen, napauta **📷 Merkitse valokuva** -painiketta asettaaksesi anturi- ja lähdemerkit asennuksesi valokuvan päälle.
+Onnistuneen laskennan jälkeen, napauta **📷 Merkitse valokuva** -painiketta asettaaksesi anturi- ja lähdemerkit asennuksesi valokuvan päälle. Valokuvan merkintä on käytettävissä kaikissa tiloissa paitsi 3D ja 3D+.
 
 ![Valokuvan merkintä](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Onnistuneen laskennan jälkeen, napauta **📷 Merkitse valokuva** -painiketta a
 1. Napauta **Merkitse valokuva** — järjestelmäkamera avautuu
 2. Ota valokuva anturien sijoittelusta
 3. Sovellus lataa valokuvan merkintätason
-4. Anturimerkit (A, B, C, D, E, F tarpeen mukaan — enintään 6 anturia) ja lähdemerkki sijoitetaan automaattisesti laskelmasi perusteella
+4. Anturimerkit (A, B, C, D) ja lähdemerkki sijoitetaan automaattisesti laskelmasi perusteella
 5. Vedä mitä tahansa merkkiä asennon hienosäätämiseksi. Säätäessäsi lähteen sijainti lasketaan uudelleen korjattujen anturien sijaintien perusteella
 6. Napauta **Tallenna** säilyttääksesi tai **Ota uudelleen** yrittääksesi uudelleen
 
@@ -295,7 +295,7 @@ Napauta **Tulosta tulos** -painiketta millä tahansa tulosnäytöllä luodaksesi
 - Päätelmäteksti
 - Visualisointi (geometriakuvaaja)
 - Merkitty valokuva (jos otit sellaisen)
-- Lämpötilan alatunniste (jos kompensointi oli aktiivinen)
+- Viitelämpötila (jos se ei ole 20 °C)
 - Sivunumero ja nimirivi
 
 ### Tulostusmuoto
@@ -321,7 +321,7 @@ Asetukset → **Varmuuskopiointi** → napauta "Tallenna varmuuskopiotiedosto". 
 
 Asetukset → **Palautus** → valitse varmuuskopiotiedosto puhelimesi tallennustilasta. Sovellus tuo mukautetut materiaalit, suosikit, historian ja asetukset.
 
-⚠️ **Palautus korvaa nykyiset tietosi.** Jos sinulla on tärkeitä mittauksia nykyisellä laitteella, varmuuskopioi ne ensin ennen palauttamista eri varmuuskopiosta.
+**Palautus vain lisää sen, mitä puuttuu.** Kaikki tässä laitteessa jo oleva säilyy ennallaan.
 
 ---
 
@@ -335,7 +335,7 @@ Pääsy ⚙ rataspyörän kuvakkeen kautta oikeassa yläkulmassa. Asetukset on m
 |---|---|
 | **Päivitä Pro:hon** | Osta tai opi Pro-ominaisuuksista ($19,99) |
 | **Kieli** | Sovelluksen näyttökieli (30 tuettu) |
-| **Teema** | Vaalea, Tumma tai Automaattinen (seuraa järjestelmää) |
+| **Teema** | Vaalea tai tumma: painike oikeassa yläkulmassa ⚙-kuvakkeen vieressä |
 | **Etäisyysyksikkö** | cm tai tuumat |
 | **Viitelämpötila** | Aktiivinen lämpötila kompensointia varten, -40 - +200 °C |
 | **Raportin otsikko** | Mukautettu teksti luotujen raporttien yläosassa |
@@ -357,12 +357,8 @@ NVH Source Locator käyttää **ominaisuuslukittua freemium-mallia**:
 Pro-vaativat kentät ovat hajallaan:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D- ja 3D+-tilat
-- Varmuuskopiointi ja Palautus
-- PDF-raportit
-- Mukautetut materiaalit
-- Valokuvan merkintä
 
-Ilmainen käyttäjä voi AVATA minkä tahansa välilehden ja NÄHDÄ käyttöliittymän. He eivät vain voi syöttää arvoja Pro-lukittuihin syöttökenttiin.
+Raportit, varmuuskopio, omat materiaalit ja valokuvan merkintä ovat maksuttomia. Ilmainen käyttäjä voi AVATA minkä tahansa välilehden ja NÄHDÄ käyttöliittymän. He eivät vain voi syöttää arvoja Pro-lukittuihin syöttökenttiin.
 
 ![Pro-lukittu kenttä](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Varmista, että käytät varmuuskopiotiedostoa, joka on luotu samalla tai uudemm
 
 1. Vahvista, että olet kirjautunut samalle kauppatilille, jota käytit ostoon
 2. Vahvista, että ostoa ei ole hyvitetty tai vanhentunut
-3. Yritä asentaa ja asentaa sovellus uudelleen (osto on sidottu kauppatililiin, ei sovelluksen asennukseen)
+3. Tarkista internetyhteys ja napauta palautusta uudelleen. Älä poista sovellusta: se poistaa historiasi ja omat materiaalisi
 4. Ota yhteyttä support@evdiag.net, jos ongelma jatkuu
 
 ### Numeerinen syöte hyppää odottamatta 0:aan
 
-Suunnittelulla: kun lopetat fokuksen numeerisesta kentästä (napautat muualta), jos se on tyhjä, negatiivinen tai sisältää ei-numeerista tekstiä, se hyppää 0:aan. Estää hiljaa rikkoutuneet laskelmat vahingossa tyhjennetyistä syötteistä. Lämpötilasyöte on poikkeus (sen sijaan se rajoittuu -40/+200:aan).
+Suunnittelulla: kun lopetat fokuksen numeerisesta kentästä (napautat muualta), jos se on tyhjä, negatiivinen tai sisältää ei-numeerista tekstiä, se hyppää 0:aan. Estää hiljaa rikkoutuneet laskelmat vahingossa tyhjennetyistä syötteistä. Lämpötilasyöte on poikkeus (sen sijaan se rajoittuu -40/+200:aan). Anturien koordinaatit (X, Y, Z) ovat poikkeus: ne voivat olla negatiivisia.
 
 ### Tarvitsen lisää apua
 

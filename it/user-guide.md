@@ -145,7 +145,7 @@ Per ogni coppia (A–B e A–C), inserisci:
 
 ### Leggere il risultato
 
-L'app mostra la posizione della sorgente come coordinate X, Y relative al sensore A (sensore A all'origine, sensore B sull'asse X). La visualizzazione mostra tutti e tre i sensori e la posizione della sorgente.
+L'app mostra quanto dista la sorgente da ogni sensore (A, B e C) e la mappa mostra dove si trova. Se due posizioni corrispondono ugualmente bene alle misure, l'app le mostra entrambe. Misura con **4-Sen+** per capire quale è quella giusta.
 
 ![Risultato triangolo](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Apri Impostazioni (icona ⚙) → Temperatura di riferimento. Inserisci la tempe
 - Un toast conferma: *"Alluminio applicato (6.284 m/s @ 60 °C) — N coppia/e aggiornata/e"*
 - Il suggerimento "Materiale più vicino" confronta con velocità regolate per temperatura
 - Le voci della cronologia salvate registrano la temperatura attiva
-- I report includono una riga a piè di pagina: *"Temperatura di riferimento: 60 °C, compensazione applicata"*
+- I report mostrano la temperatura di riferimento se non è di 20 °C
 
 ### Reset all'avvio dell'app
 
@@ -263,7 +263,7 @@ La maggior parte dei materiali non metallici non ha coefficienti di temperatura 
 
 ## Annotazione foto {#photo-annotation}
 
-Dopo un calcolo riuscito, tocca il pulsante **📷 Annota foto** per sovrapporre marker di sensore e sorgente su una foto della tua configurazione.
+Dopo un calcolo riuscito, tocca il pulsante **📷 Annota foto** per sovrapporre marker di sensore e sorgente su una foto della tua configurazione. L'annotazione delle foto è disponibile in tutte le modalità tranne 3D e 3D+.
 
 ![Annotazione foto](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Dopo un calcolo riuscito, tocca il pulsante **📷 Annota foto** per sovrapporre
 1. Tocca **Annota foto** — si apre la fotocamera di sistema
 2. Scatta una foto del posizionamento del tuo sensore
 3. L'app carica la foto nell'overlay di annotazione
-4. I marker dei sensori (A, B, C, D, E, F a seconda dei casi — fino a 6 sensori) e il marker della sorgente si posizionano automaticamente in base al tuo calcolo
+4. I marker dei sensori (A, B, C, D) e il marker della sorgente si posizionano automaticamente in base al tuo calcolo
 5. Trascina qualsiasi marker per regolare finemente la posizione. Mentre regoli, la posizione della sorgente viene ricalcolata dalle posizioni corrette dei sensori
 6. Tocca **Salva** per conservare, o **Riprova** per riprovare
 
@@ -295,7 +295,7 @@ Tocca il pulsante **Stampa risultato** su qualsiasi schermata dei risultati per 
 - Testo della conclusione
 - Visualizzazione (grafico della geometria)
 - Foto annotata (se ne hai scattata una)
-- Riga a piè di pagina della temperatura (se la compensazione era attiva)
+- Temperatura di riferimento (se non è di 20 °C)
 - Numero di pagina e riga di credito
 
 ### Formato di output
@@ -321,7 +321,7 @@ Impostazioni → **Backup** → tocca "Salva file di backup". L'app genera un fi
 
 Impostazioni → **Ripristino** → seleziona il file di backup dall'archiviazione del tuo telefono. L'app importa materiali personalizzati, preferiti, cronologia e impostazioni.
 
-⚠️ **Il ripristino sostituisce i tuoi dati attuali.** Se hai misurazioni importanti sul dispositivo corrente, eseguine prima il backup prima di ripristinare da un backup diverso.
+**Il ripristino aggiunge solo ciò che manca.** Tutto ciò che è già su questo dispositivo resta com'è.
 
 ---
 
@@ -335,7 +335,7 @@ Accesso tramite l'icona ⚙ dell'ingranaggio in alto a destra. Impostazioni è u
 |---|---|
 | **Aggiorna a Pro** | Acquista o scopri le funzionalità Pro ($19,99) |
 | **Lingua** | Lingua di visualizzazione dell'app (30 supportate) |
-| **Tema** | Chiaro, Scuro o Auto (seguire il sistema) |
+| **Tema** | Chiaro o scuro: pulsante in alto a destra, accanto a ⚙ |
 | **Unità di distanza** | cm o pollici |
 | **Temperatura di riferimento** | Temperatura attiva per la compensazione, da -40 a +200 °C |
 | **Intestazione report** | Testo personalizzato in cima ai report generati |
@@ -357,12 +357,8 @@ NVH Source Locator usa un **modello freemium con blocco per funzionalità**:
 I campi richiesti per Pro sono distribuiti su:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Modalità 3D e 3D+
-- Backup e Ripristino
-- Report PDF
-- Materiali personalizzati
-- Annotazione foto
 
-Un utente gratuito può APRIRE qualsiasi scheda e VEDERE l'interfaccia. Semplicemente non può inserire valori nei campi di input bloccati da Pro.
+Report, backup, materiali personalizzati e annotazione delle foto sono gratuiti. Un utente gratuito può APRIRE qualsiasi scheda e VEDERE l'interfaccia. Semplicemente non può inserire valori nei campi di input bloccati da Pro.
 
 ![Campo bloccato da Pro](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Assicurati di utilizzare un file di backup generato dalla stessa versione o da u
 
 1. Verifica di essere connesso allo stesso account dello store che hai usato per acquistare
 2. Verifica che l'acquisto non sia stato rimborsato o scaduto
-3. Prova a disinstallare e reinstallare l'app (l'acquisto è legato al tuo account dello store, non all'installazione dell'app)
+3. Controlla la connessione a Internet, poi tocca di nuovo Ripristina. Non disinstallare l'app: così si cancellano la cronologia e i materiali personalizzati
 4. Contatta support@evdiag.net se persiste
 
 ### L'input numerico si imposta a 0 inaspettatamente
 
-Per progettazione: quando perdi il focus su un campo numerico (tocchi altrove), se è vuoto, negativo o contiene testo non numerico, si imposta a 0. Previene calcoli silenziosamente rotti da input accidentalmente cancellati. L'input della temperatura è esente (si limita invece a -40/+200).
+Per progettazione: quando perdi il focus su un campo numerico (tocchi altrove), se è vuoto, negativo o contiene testo non numerico, si imposta a 0. Previene calcoli silenziosamente rotti da input accidentalmente cancellati. L'input della temperatura è esente (si limita invece a -40/+200). Le coordinate dei sensori (X, Y, Z) fanno eccezione: possono essere negative.
 
 ### Hai bisogno di più aiuto
 

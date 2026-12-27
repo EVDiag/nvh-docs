@@ -218,11 +218,13 @@
 <li><strong>İlk sensör</strong>: olayı ilk hangi sensör duydu (A veya B)</li>
 </ul>
 <h3 id="adm-4-sonucu-okuyun">Adım 4: Sonucu okuyun</h3>
-<p>Uygulama kaynak konumunu A sensöründen mesafe olarak gösterir:
-- Sonuç = 0: kaynak A sensöründe
-- Sonuç = mesafe: kaynak B sensöründe
-- Sonuç arada: kaynak ikisi arasında
-- Sonuç dışarıda: kaynak sensörlerden birinin ötesinde (toast uyaracaktır)</p>
+<p>Uygulama kaynak konumunu A sensöründen mesafe olarak gösterir:</p>
+<ul>
+<li>Sonuç = 0: kaynak A sensöründe</li>
+<li>Sonuç = mesafe: kaynak B sensöründe</li>
+<li>Sonuç arada: kaynak ikisi arasında</li>
+<li>Sonuç dışarıda: kaynak sensörlerden birinin ötesinde (toast uyaracaktır)</li>
+</ul>
 <p>Sonuç kartı her iki mesafeyi de (A'dan, B'den) gösterir ve hangi sensörün daha yakın olduğunu belirtir.</p>
 <h3 id="adm-5-istege-bagl-bir-fotograf-acklayn">Adım 5 (isteğe bağlı): Bir fotoğrafı açıklayın</h3>
 <p>Kurulumunuzun bir fotoğrafını çekmek için <strong>📷 Fotoğrafı açıkla</strong> seçeneğine dokunun. Uygulama A, B sensörleri ve kaynak için işaretler bindirir. Raporlar için yararlı.</p>
@@ -234,12 +236,14 @@
 <p>Bir üçgen oluşturarak yapınıza üç sensör yerleştirin. Eşkenar, dik açılı veya farklı kenarlı — uygulama tüm geometrileri işler.</p>
 <h3 id="verileri-girin">Verileri girin</h3>
 <p><strong>Üçgen kenar uzunlukları</strong> bölümünde, üç kenarın tümü için fiziksel mesafeyi girin (A–B, A–C, B–C).</p>
-<p>Her çift (A–B ve A–C) için girin:
-- <strong>tCal</strong>: kalibrasyon süresi (malzemeden otomatik doldurulur)
-- <strong>tEvent</strong>: gürültü olayı için ölçülen zaman farkı
-- <strong>İlk sensör</strong>: hangisi önce duydu</p>
+<p>Her çift (A–B ve A–C) için girin:</p>
+<ul>
+<li><strong>tCal</strong>: kalibrasyon süresi (malzemeden otomatik doldurulur)</li>
+<li><strong>tEvent</strong>: gürültü olayı için ölçülen zaman farkı</li>
+<li><strong>İlk sensör</strong>: hangisi önce duydu</li>
+</ul>
 <h3 id="sonucu-okuyun">Sonucu okuyun</h3>
-<p>Uygulama kaynak konumunu A sensörüne göre X, Y koordinatları olarak gösterir (A sensörü orijinde, B sensörü X ekseninde). Görselleştirme üç sensörü ve kaynak konumunu gösterir.</p>
+<p>Uygulama kaynağın her sensöre (A, B ve C) ne kadar uzak olduğunu, harita ise nerede olduğunu gösterir. Ölçümlere iki konum eşit derecede uyuyorsa uygulama ikisini de gösterir. Hangisinin doğru olduğunu bulmak için <strong>4-Sen+</strong> ile ölçün.</p>
 <p><img alt="Üçgen sonucu" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Pro+ modları</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>3-Sensor ile aynı üçgen kurulumu, ancak üç çiftin tümünü (A–B, A–C, B–C) kalibre EDİN ve ölçün. Çözücü, üç TDOA'nın tümünü bir en küçük kareler uyumunda kullanır — ölçüm gürültüsüne ve anizotropik malzemelere karşı daha sağlam. Tutarsız ölçümleri tespit edebilmeniz için çift başına artıklar raporlanır.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Alan etrafına dört sensör yerleştirin:
-- <strong>A–B</strong> = yatay çift (sol/sağ taraflar)
-- <strong>C–D</strong> = dikey çift (üst/alt taraflar)</p>
+<p>Alan etrafına dört sensör yerleştirin:</p>
+<ul>
+<li><strong>A–B</strong> = yatay çift (sol/sağ taraflar)</li>
+<li><strong>C–D</strong> = dikey çift (üst/alt taraflar)</li>
+</ul>
 <p>Önce A–B çiftini (yatay), sonra C–D çiftini (dikey) çalıştırın. 2D harita kesişimi gösterir. Her çift ayrı ayrı kalibre edilir — yapı boyunca malzeme değiştiğinde kullanışlıdır.</p>
 <h3 id="4-sen-gelismis-2d">4-Sen+ (Gelişmiş 2D)</h3>
 <p>Herhangi bir konumda dört sensör (dikdörtgen olarak zorlanmamış). A'yı B, C, D'nin her biriyle eşleştirin ve ayrı ayrı kalibre edin. Aşırı belirlenmiş en küçük kareler çözücü, çift başına ölçüm gürültüsünün ortalamasını alır ve çift başına artıkları raporlar.</p>
@@ -303,7 +309,7 @@
 <li>Bir toast onaylar: <em>"Alüminyum uygulandı (6.284 m/s @ 60 °C) — N çift güncellendi"</em></li>
 <li>"En yakın malzeme" ipucu sıcaklığa göre ayarlanmış hızlarla karşılaştırır</li>
 <li>Kaydedilen geçmiş girişleri etkin sıcaklığı kaydeder</li>
-<li>Raporlar bir altbilgi satırı içerir: <em>"Referans sıcaklığı: 60 °C, kompanzasyon uygulandı"</em></li>
+<li>Raporlar, 20 °C değilse referans sıcaklığını gösterir</li>
 </ul>
 <h3 id="uygulama-baslatlrken-sfrlama">Uygulama başlatılırken sıfırlama</h3>
 <p>Uygulamayı başlattığınızda Referans sıcaklığı <strong>her zaman 20 °C'ye sıfırlanır</strong>. Bu, geçmiş bir ölçüm oturumundan kalan eski ayarların bugünkü çalışmayı sessizce etkilemesini önler. Ayarlardaki küçük bir italik not bu davranışı size hatırlatır.</p>
@@ -312,14 +318,14 @@
 <p>Çoğu metalik olmayan malzemenin güvenilir yayınlanmış sıcaklık katsayıları yoktur. Uygulama bunlar için <strong>"ref only"</strong> rozeti gösterir — listelenen hızları sıcaklık ayarına bakılmaksızın kullanılır. Bu malzemeler için oda dışı sıcaklıklarda doğru ölçümlere ihtiyacınız varsa, bir in-situ kalibrasyonu gerçekleştirin ve sonucu özel bir malzeme olarak kaydedin.</p>
 <hr />
 <h2 id="photo-annotation">Fotoğraf açıklaması</h2>
-<p>Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve kaynak işaretlerini bindirmek için <strong>📷 Fotoğrafı açıkla</strong> düğmesine dokunun.</p>
+<p>Başarılı bir hesaplamadan sonra, kurulumunuzun bir fotoğrafına sensör ve kaynak işaretlerini bindirmek için <strong>📷 Fotoğrafı açıkla</strong> düğmesine dokunun. Fotoğraf işaretleme 3D ve 3D+ dışındaki tüm modlarda kullanılabilir.</p>
 <p><img alt="Fotoğraf açıklaması" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="aks">Akış</h3>
 <ol>
 <li><strong>Fotoğrafı açıkla</strong>'ya dokunun — sistem kamerası açılır</li>
 <li>Sensör yerleşiminin bir fotoğrafını çekin</li>
 <li>Uygulama fotoğrafı açıklama bindirisine yükler</li>
-<li>Sensör işaretleri (uygun olarak A, B, C, D, E, F — 6 sensöre kadar) ve kaynak işareti hesaplamanıza göre otomatik olarak yerleştirilir</li>
+<li>Sensör işaretleri (A, B, C, D) ve kaynak işareti hesaplamanıza göre otomatik olarak yerleştirilir</li>
 <li>Konumu ince ayarlamak için herhangi bir işareti sürükleyin. Ayarladıkça, kaynak konumu düzeltilmiş sensör konumlarından yeniden hesaplanır</li>
 <li>Saklamak için <strong>Kaydet</strong>'e veya tekrar denemek için <strong>Yeniden çek</strong>'e dokunun</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Sonuç metni</li>
 <li>Görselleştirme (geometri grafiği)</li>
 <li>Açıklanan fotoğraf (bir tane çektiyseniz)</li>
-<li>Sıcaklık altbilgi satırı (kompanzasyon aktifse)</li>
+<li>Referans sıcaklığı (20 °C değilse)</li>
 <li>Sayfa numarası ve teşekkür satırı</li>
 </ul>
 <h3 id="ckt-bicimi">Çıktı biçimi</h3>
@@ -354,7 +360,7 @@
 <p>Ayarlar → <strong>Yedekleme</strong> → "Yedek dosyasını kaydet"e dokunun. Uygulama bir JSON dosyası oluşturur ve telefonunuzun paylaş sayfasını açar. Bulut sürücünüze (Google Drive, iCloud, OneDrive) kaydedin, kendinize e-postayla gönderin veya istediğiniz şekilde aktarın.</p>
 <h3 id="geri-yukleme">Geri yükleme</h3>
 <p>Ayarlar → <strong>Geri yükleme</strong> → telefonunuzun depolamasından yedek dosyasını seçin. Uygulama özel malzemeleri, favorileri, geçmişi ve ayarları içe aktarır.</p>
-<p>⚠️ <strong>Geri yükleme mevcut verilerinizi değiştirir.</strong> Mevcut cihazda önemli ölçümleriniz varsa, farklı bir yedekten geri yüklemeden önce bunları yedekleyin.</p>
+<p><strong>Geri yükleme yalnızca eksik olanları ekler.</strong> Bu cihazda zaten bulunan her şey olduğu gibi kalır.</p>
 <hr />
 <h2 id="settings">Ayarlar</h2>
 <p>Sağ üst köşedeki ⚙ dişli simgesi aracılığıyla erişin. Ayarlar bir kalıcıdır, sekme değildir.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Tema</strong></td>
-<td>Açık, Koyu veya Otomatik (sistemi takip et)</td>
+<td>Açık veya koyu: sağ üstte, ⚙ yanındaki düğme</td>
 </tr>
 <tr>
 <td><strong>Mesafe birimi</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Diğer tüm sekmelerin belirli giriş alanları kilitli. Bir ücretsiz kullanıcı kilitli bir alana dokunduğunda paywall görünür</li>
 </ul>
 <h3 id="neler-kilitli">Neler kilitli</h3>
-<p>Pro gerekli alanlar şunlara dağılmıştır:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- 3D ve 3D+ modları
-- Yedekleme ve Geri yükleme
-- PDF raporları
-- Özel malzemeler
-- Fotoğraf açıklaması</p>
-<p>Bir ücretsiz kullanıcı herhangi bir sekmeyi AÇABİLİR ve arayüzü GÖREBİLİR. Sadece Pro kilitli giriş alanlarına değerler giremez.</p>
+<p>Pro gerekli alanlar şunlara dağılmıştır:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>3D ve 3D+ modları</li>
+</ul>
+<p>Raporlar, yedekleme, kendi malzemeleriniz ve fotoğraf işaretleme ücretsizdir. Bir ücretsiz kullanıcı herhangi bir sekmeyi AÇABİLİR ve arayüzü GÖREBİLİR. Sadece Pro kilitli giriş alanlarına değerler giremez.</p>
 <p><img alt="Pro kilitli alan" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall">Paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Bir ücretsiz kullanıcı kilitli bir alana dokunduğunda, paywall şunları gösterir:
-- PRO rozeti olan uygulama simgesi
-- Özellik listesi
-- Fiyatlı kilit açma düğmesi ($19,99 varsayılan; bölgeye göre değişebilir)
-- Promosyon kodu kullanma (yalnızca Android — iOS Apple'ın ayrı Offer Code akışını kullanır)
-- Topluluk kanallarına isteğe bağlı promosyon bağlantısı</p>
+<p>Bir ücretsiz kullanıcı kilitli bir alana dokunduğunda, paywall şunları gösterir:</p>
+<ul>
+<li>PRO rozeti olan uygulama simgesi</li>
+<li>Özellik listesi</li>
+<li>Fiyatlı kilit açma düğmesi ($19,99 varsayılan; bölgeye göre değişebilir)</li>
+<li>Promosyon kodu kullanma (yalnızca Android — iOS Apple'ın ayrı Offer Code akışını kullanır)</li>
+<li>Topluluk kanallarına isteğe bağlı promosyon bağlantısı</li>
+</ul>
 <h3 id="pro-satn-alma">Pro satın alma</h3>
 <p>Herhangi bir kilitli alana dokunun veya Ayarlar'da <strong>Pro'ya Yükselt</strong>'e dokunun. Platformunuzun resmi ödeme sistemini kullanır (Android'de Google Play, iOS'ta Apple App Store).</p>
 <h3 id="yeni-bir-cihazda-proyu-geri-yukleme">Yeni bir cihazda Pro'yu geri yükleme</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Help sekmesi ve öğreticiler</h2>
 <p><strong>Help</strong> sekmesi, uygulama içi öğreticiler, en iyi uygulama kılavuzları ve referans bilgileri içerir.</p>
 <p><img alt="Help sekmesi" src="../screenshots/10-help-tab.png" /></p>
-<p>Kapsanan konular:
-- İhtiyacınız olan ekipman
-- En iyi doğruluk için sensörler nasıl yerleştirilir
-- Kalibrasyon ipuçları
-- Yaygın ölçüm senaryoları
-- Triangülasyon ve 3D yerleştirmeler için ipuçları
-- Kablo yönlendirme ve sinyal kalitesi</p>
+<p>Kapsanan konular:</p>
+<ul>
+<li>İhtiyacınız olan ekipman</li>
+<li>En iyi doğruluk için sensörler nasıl yerleştirilir</li>
+<li>Kalibrasyon ipuçları</li>
+<li>Yaygın ölçüm senaryoları</li>
+<li>Triangülasyon ve 3D yerleştirmeler için ipuçları</li>
+<li>Kablo yönlendirme ve sinyal kalitesi</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Sorun giderme</h2>
 <h3 id="hesaplama-sonucu-yanls-veya-anlamsz">Hesaplama sonucu yanlış veya anlamsız</h3>
@@ -465,10 +473,12 @@
 <li>Mesafe ölçümlerinizi doğrulayın. Birkaç mm'lik hatalar yayılır.</li>
 </ol>
 <h3 id="toast-sonuc-aralk-dsnda-diyor">Toast "Sonuç aralık dışında" diyor</h3>
-<p>Matematik kaynağın sensörleriniz arasında olmadığını söylüyor. Olası nedenler:
-- Kaynak gerçekten sensör hattının/düzleminin dışında
-- Girdilerinizden biri yanlış
-- Kalibrasyon hızı gerçeklikten çok uzakta</p>
+<p>Matematik kaynağın sensörleriniz arasında olmadığını söylüyor. Olası nedenler:</p>
+<ul>
+<li>Kaynak gerçekten sensör hattının/düzleminin dışında</li>
+<li>Girdilerinizden biri yanlış</li>
+<li>Kalibrasyon hızı gerçeklikten çok uzakta</li>
+</ul>
 <h3 id="hesaplama-hz-ipucu-bir-uyar-rengi-gosteriyor">Hesaplama hızı ipucu bir uyarı rengi gösteriyor</h3>
 <p>Girdilerinizden ima edilen ses hızı, herhangi bir yaygın malzemeden uzak (50 m/s'den az veya 20.000 m/s'den fazla). Girdilerinizi kontrol edin — muhtemelen tCal veya mesafede bir yazım hatası.</p>
 <h3 id="materials-secicisi-beklenenden-farkl-hzlar-gosteriyor">Materials seçicisi beklenenden farklı hızlar gösteriyor</h3>
@@ -483,17 +493,19 @@
 <ol>
 <li>Satın almak için kullandığınız mağaza hesabıyla aynı hesaba giriş yaptığınızı doğrulayın</li>
 <li>Satın almanın iade edilmediğini veya süresinin dolmadığını doğrulayın</li>
-<li>Uygulamayı kaldırıp yeniden yüklemeyi deneyin (satın alma, uygulama kurulumuna değil mağaza hesabınıza bağlıdır)</li>
+<li>İnternet bağlantınızı kontrol edin, ardından Geri Yükle'ye yeniden dokunun. Uygulamayı kaldırmayın: bu, geçmişinizi ve özel malzemelerinizi siler</li>
 <li>Sorun devam ederse support@evdiag.net ile iletişime geçin</li>
 </ol>
 <h3 id="saysal-giris-beklenmedik-sekilde-0a-geciyor">Sayısal giriş beklenmedik şekilde 0'a geçiyor</h3>
-<p>Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır).</p>
+<p>Tasarım gereği: bir sayı alanından bulanıklık yaptığınızda (başka bir yere dokunduğunuzda), eğer boş, negatif veya sayısal olmayan metin içeriyorsa, 0'a geçer. Yanlışlıkla temizlenen girdilerden sessizce bozuk hesaplamaları önler. Sıcaklık girişi muaftır (bunun yerine -40/+200'e kıstırılır). Sensör koordinatları (X, Y, Z) bunun dışındadır: negatif olabilirler.</p>
 <h3 id="daha-fazla-yardma-ihtiyacm-var">Daha fazla yardıma ihtiyacım var</h3>
-<p><code>support@evdiag.net</code> ile şunlarla iletişime geçin:
-- Cihaz modeliniz ve OS sürümü
-- Uygulama sürümü (Ayarlar → sayfanın alt kısmı)
-- Ne denediğinizin açıklaması
-- Mümkünse ekran görüntüleri</p>
+<p><code>support@evdiag.net</code> ile şunlarla iletişime geçin:</p>
+<ul>
+<li>Cihaz modeliniz ve OS sürümü</li>
+<li>Uygulama sürümü (Ayarlar → sayfanın alt kısmı)</li>
+<li>Ne denediğinizin açıklaması</li>
+<li>Mümkünse ekran görüntüleri</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator, EVDiag tarafından geliştirilmiştir. Güncellemeler ve kaynaklar için https://evdiag.net adresini ziyaret edin.</em></p>
 

@@ -145,7 +145,7 @@ Pro každý pár (A–B a A–C) zadejte:
 
 ### Přečíst výsledek
 
-Aplikace zobrazí polohu zdroje jako souřadnice X, Y vzhledem k senzoru A (senzor A v počátku, senzor B na ose X). Vizualizace ukazuje všechny tři senzory a polohu zdroje.
+Aplikace ukazuje, jak daleko je zdroj od každého senzoru (A, B a C), a mapa ukazuje, kde leží. Pokud měřením odpovídají stejně dobře dvě polohy, aplikace zobrazí obě. Která je správná, zjistíte měřením v režimu **4-Sen+**.
 
 ![Výsledek trojúhelníku](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Otevřete Nastavení (ikona ⚙) → Referenční teplota. Zadejte teplotu vaše
 - Toast potvrzuje: *„Hliník aplikován (6 284 m/s @ 60 °C) — aktualizováno N párů"*
 - Náznak „Nejbližší materiál" porovnává s teplotně upravenými rychlostmi
 - Uložené záznamy historie zaznamenávají aktivní teplotu
-- Reporty obsahují řádek zápatí: *„Referenční teplota: 60 °C, aplikována kompenzace"*
+- Zprávy uvádějí referenční teplotu, pokud není 20 °C
 
 ### Reset při startu aplikace
 
@@ -263,7 +263,7 @@ Většina nekovových materiálů nemá spolehlivé publikované teplotní koefi
 
 ## Anotace fotografie {#photo-annotation}
 
-Po úspěšném výpočtu klepněte na tlačítko **📷 Anotovat fotografii**, abyste překryli značky senzorů a zdroje na fotografii vaší sestavy.
+Po úspěšném výpočtu klepněte na tlačítko **📷 Anotovat fotografii**, abyste překryli značky senzorů a zdroje na fotografii vaší sestavy. Popis fotografií je k dispozici ve všech režimech kromě 3D a 3D+.
 
 ![Anotace fotografie](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Po úspěšném výpočtu klepněte na tlačítko **📷 Anotovat fotografii**, 
 1. Klepněte na **Anotovat fotografii** — otevře se systémová kamera
 2. Pořiďte fotografii umístění senzorů
 3. Aplikace načte fotografii do překryvné anotace
-4. Značky senzorů (A, B, C, D, E, F podle potřeby — až 6 senzorů) a značka zdroje se automaticky umístí na základě vašeho výpočtu
+4. Značky senzorů (A, B, C, D) a značka zdroje se automaticky umístí na základě vašeho výpočtu
 5. Přetáhněte libovolnou značku pro jemné nastavení polohy. Při úpravě se poloha zdroje přepočítává z opravených pozic senzorů
 6. Klepněte na **Uložit** pro zachování nebo **Pořídit znovu** pro nový pokus
 
@@ -295,7 +295,7 @@ Klepněte na tlačítko **Tisk výsledku** na libovolné obrazovce výsledku pro
 - Text závěru
 - Vizualizace (geometrický graf)
 - Anotovaná fotografie (pokud jste ji pořídili)
-- Řádek zápatí s teplotou (pokud byla kompenzace aktivní)
+- Referenční teplota (pokud není 20 °C)
 - Číslo stránky a řádek se zaslouženými údaji
 
 ### Formát výstupu
@@ -321,7 +321,7 @@ Nastavení → **Záloha** → klepněte na „Uložit záložní soubor". Aplik
 
 Nastavení → **Obnova** → vyberte záložní soubor z úložiště vašeho telefonu. Aplikace importuje vlastní materiály, oblíbené, historii a nastavení.
 
-⚠️ **Obnova nahradí vaše aktuální data.** Pokud máte na aktuálním zařízení důležitá měření, nejprve je zálohujte před obnovením z jiné zálohy.
+**Obnovení pouze doplní, co chybí.** Vše, co už v tomto zařízení je, zůstane beze změny.
 
 ---
 
@@ -335,7 +335,7 @@ Přístup přes ikonu ozubeného kola ⚙ v pravém horním rohu. Nastavení je 
 |---|---|
 | **Upgrade na Pro** | Koupit nebo se dozvědět o funkcích Pro ($19,99) |
 | **Jazyk** | Zobrazovací jazyk aplikace (podporováno 30) |
-| **Téma** | Světlé, Tmavé nebo Auto (následovat systém) |
+| **Téma** | Světlý nebo tmavý: tlačítko vpravo nahoře vedle ⚙ |
 | **Jednotka vzdálenosti** | cm nebo palce |
 | **Referenční teplota** | Aktivní teplota pro kompenzaci, -40 až +200 °C |
 | **Záhlaví reportu** | Vlastní text v horní části generovaných reportů |
@@ -357,12 +357,8 @@ NVH Source Locator používá **freemium model se zámkem funkcí**:
 Pole vyžadující Pro jsou rozptýlena v:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Režimy 3D a 3D+
-- Záloha a Obnova
-- PDF reporty
-- Vlastní materiály
-- Anotace fotografie
 
-Uživatel s bezplatnou verzí může OTEVŘÍT libovolnou záložku a VIDĚT rozhraní. Prostě nemůže zadávat hodnoty do Pro-zamčených vstupních polí.
+Zprávy, záloha, vlastní materiály a popis fotografií jsou zdarma. Uživatel s bezplatnou verzí může OTEVŘÍT libovolnou záložku a VIDĚT rozhraní. Prostě nemůže zadávat hodnoty do Pro-zamčených vstupních polí.
 
 ![Pro-zamčené pole](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Ujistěte se, že používáte záložní soubor generovaný stejnou nebo nověj
 
 1. Ověřte, že jste přihlášeni ke stejnému účtu obchodu, který jste použili k nákupu
 2. Ověřte, že nákup nebyl refundován nebo nevypršel
-3. Zkuste aplikaci odinstalovat a přeinstalovat (nákup je vázán na váš účet obchodu, ne na instalaci aplikace)
+3. Zkontrolujte připojení k internetu a znovu klepněte na obnovení. Aplikaci neodinstalujte: tím se smaže historie i vlastní materiály
 4. Pokud problém přetrvává, kontaktujte support@evdiag.net
 
 ### Číselný vstup se neočekávaně mění na 0
 
-Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200).
+Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200). Souřadnice senzorů (X, Y, Z) jsou výjimkou: mohou být záporné.
 
 ### Potřebuji další pomoc
 

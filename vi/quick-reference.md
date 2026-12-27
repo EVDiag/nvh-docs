@@ -22,8 +22,8 @@ Bản tóm tắt một trang. Để biết chi tiết đầy đủ, xem **Hướ
 | Tab | Đầu ra | Trường Pro? |
 |---|---|---|
 | 2-Sensor | Khoảng cách dọc theo đường | Không (hoàn toàn miễn phí) |
-| 3-Sensor | X, Y trên bề mặt | Có |
-| 3-Sen+ | X, Y với LSQ qua 3 cặp | Có |
+| 3-Sensor | Khoảng cách từ A, B và C | Có |
+| 3-Sen+ | Khoảng cách từ A, B và C (LSQ: A–B, A–C, B–C) | Có |
 | 4-Sensor | X, Y từ hai cặp (A–B + C–D) | Có |
 | 4-Sen+ | X, Y từ 4 cảm biến, vị trí bất kỳ | Có |
 | 3D | X, Y, Z từ 4 cảm biến | Có |
@@ -62,7 +62,7 @@ Cài đặt → Nhiệt độ tham chiếu, phạm vi **-40 đến +200 °C**.
 - Miễn phí: tab 2-Sensor hoạt động đầy đủ, không giới hạn
 - Pro: Các tab khác có thể truy cập nhưng có **các trường có ổ khóa vàng** hiển thị paywall khi chạm
 
-Pro mở khóa: từ 3-Sensor đến 3D+, vật liệu tùy chỉnh, sao lưu/khôi phục, báo cáo PDF, chú thích ảnh.
+Pro mở khóa: từ 3-Sensor đến 3D+. Báo cáo, sao lưu, vật liệu tùy chỉnh và chú thích ảnh đều miễn phí.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro mở khóa: từ 3-Sensor đến 3D+, vật liệu tùy chỉnh, sao lưu/kh
 
 ## Báo cáo và sao lưu
 
-Nút **In kết quả** trên bất kỳ màn hình kết quả nào → PDF với tiêu đề, đầu vào, kết quả, hình ảnh, ảnh (nếu đã chụp) và chân trang nhiệt độ (khi bù được kích hoạt).
+Nút **In kết quả** trên bất kỳ màn hình kết quả nào → PDF với tiêu đề, đầu vào, kết quả, hình ảnh, ảnh (nếu đã chụp) và nhiệt độ tham chiếu (nếu không phải 20 °C).
 
 Tùy chỉnh tiêu đề trong Cài đặt → Tiêu đề báo cáo.
 
@@ -91,7 +91,7 @@ Khôi phục tự động diễn ra âm thầm khi bạn quay lại ứng dụng
 
 - **Kết quả ngoài phạm vi?** Kiểm tra dấu `tEvent` / Cảm biến đầu tiên / khoảng cách cảm biến
 - **Vật liệu gần nhất sai?** Có thể nhiệt độ tham chiếu đã được đặt vô tình — kiểm tra Cài đặt
-- **Khôi phục mua hàng thất bại?** Xác minh cùng tài khoản cửa hàng; cài đặt lại nếu vẫn tiếp tục
+- **Khôi phục mua hàng thất bại?** Xác minh cùng tài khoản cửa hàng. Kiểm tra kết nối Internet, rồi nhấn Khôi phục lần nữa. Đừng gỡ cài đặt ứng dụng: việc đó xóa lịch sử và vật liệu tùy chỉnh của bạn
 - **Trường được đặt thành 0?** Đầu vào trống/âm tự động được đặt khi mất tiêu điểm — nhập lại giá trị
 - **Nút stepper biến mất?** Chúng xuất hiện bên cạnh các trường có `data-step` — khởi động lại ứng dụng nếu thiếu
 - **Cảnh báo nhiệt độ lỗi thời?** Đặt lại về 20 mỗi khi khởi động — đặt lại cho phiên này

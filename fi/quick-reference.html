@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y pinnalla</td>
+<td>Etäisyydet antureista A, B ja C</td>
 <td>Kyllä</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y LSQ:lla 3 parista</td>
+<td>Etäisyydet antureista A, B ja C (LSQ: A–B, A–C, B–C)</td>
 <td>Kyllä</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro-malli">Pro-malli</h2>
-<p><strong>Ominaisuuslukittu freemium</strong> ($19,99):
-- Ilmainen: 2-Sensor välilehti täysin toimiva, ei rajoituksia
-- Pro: Muut välilehdet käytettävissä, mutta sisältävät <strong>kultaisia lukko-kenttiä</strong>, jotka näyttävät paywallin napautettaessa</p>
-<p>Pro avaa: 3-Sensor - 3D+, mukautetut materiaalit, varmuuskopiointi/palautus, PDF-raportit, valokuvan annotointi.</p>
+<p><strong>Ominaisuuslukittu freemium</strong> ($19,99):</p>
+<ul>
+<li>Ilmainen: 2-Sensor välilehti täysin toimiva, ei rajoituksia</li>
+<li>Pro: Muut välilehdet käytettävissä, mutta sisältävät <strong>kultaisia lukko-kenttiä</strong>, jotka näyttävät paywallin napautettaessa</li>
+</ul>
+<p>Pro avaa: 3-Sensor - 3D+. Raportit, varmuuskopio, omat materiaalit ja valokuvan merkintä ovat maksuttomia.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="raportit-ja-varmuuskopiointi">Raportit ja varmuuskopiointi</h2>
-<p><strong>Tulosta tulos</strong> -painike millä tahansa tulosnäytöllä → PDF, jossa on otsikko, syötteet, tulos, visualisointi, valokuva (jos otettu) ja lämpötila-alatunniste (kun kompensointi on aktiivinen).</p>
+<p><strong>Tulosta tulos</strong> -painike millä tahansa tulosnäytöllä → PDF, jossa on otsikko, syötteet, tulos, visualisointi, valokuva (jos otettu) ja viitelämpötila (jos se ei ole 20 °C).</p>
 <p>Mukauta otsikkoa kohdassa Asetukset → Raportin otsikko.</p>
 <p><strong>Varmuuskopiointi</strong>: Asetukset → Varmuuskopiointi → jaa pilveen/sähköpostiin.<br />
 <strong>Palautus</strong>: Asetukset → Palautus → valitse varmuuskopiotiedosto.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Tulos alueen ulkopuolella?</strong> Tarkista <code>tEvent</code>-merkki / Ensimmäinen anturi / antureiden välimatka</li>
 <li><strong>Väärä lähin materiaali?</strong> Vertailulämpötila on todennäköisesti vahingossa asetettu — tarkista Asetukset</li>
-<li><strong>Ostoksen palauttaminen epäonnistuu?</strong> Vahvista sama kaupan tili; asenna uudelleen, jos ongelma jatkuu</li>
+<li><strong>Ostoksen palauttaminen epäonnistuu?</strong> Vahvista sama kaupan tili. Tarkista internetyhteys ja napauta palautusta uudelleen. Älä poista sovellusta: se poistaa historiasi ja omat materiaalisi</li>
 <li><strong>Kenttä asetettu nollaan?</strong> Tyhjät/negatiiviset syötteet asettuvat automaattisesti kohdistuksen menetyksessä — syötä arvo uudelleen</li>
 <li><strong>Lisäyspainikkeet poissa?</strong> Ne näkyvät <code>data-step</code>-kenttien vieressä — käynnistä sovellus uudelleen, jos puuttuvat</li>
 <li><strong>Vanhentunut lämpötilavaroitus?</strong> Palautuu 20:een jokaisella käynnistyksellä — aseta uudelleen tälle istunnolle</li>

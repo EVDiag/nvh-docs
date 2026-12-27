@@ -33,8 +33,8 @@ Eine einseitige Zusammenfassung. Vollständige Details siehe **Benutzerhandbuch*
 | Registerkarte | Ergebnis | Pro-Felder? |
 |---|---|---|
 | 2-Sensor | Abstand entlang einer Linie | Nein (vollständig kostenlos) |
-| 3-Sensor | X, Y auf einer Fläche | Ja |
-| 3-Sen+ | X, Y mit LSQ über 3 Paare | Ja |
+| 3-Sensor | Abstände von A, B und C | Ja |
+| 3-Sen+ | Abstände von A, B und C (LSQ: A–B, A–C, B–C) | Ja |
 | 4-Sensor | X, Y aus zwei Paaren (A–B + C–D) | Ja |
 | 4-Sen+ | X, Y aus 4 Sensoren, beliebige Position | Ja |
 | 3D | X, Y, Z aus 4 Sensoren | Ja |
@@ -73,7 +73,7 @@ Einstellungen → Referenztemperatur, Bereich **-40 bis +200 °C**.
 - Kostenlos: 2-Sensor-Registerkarte voll funktionsfähig, ohne Einschränkungen
 - Pro: Andere Registerkarten zugänglich, aber mit **Feldern mit goldenem Schloss**, die beim Tippen die Paywall anzeigen
 
-Pro schaltet frei: 3-Sensor bis 3D+, benutzerdefinierte Materialien, Backup/Wiederherstellung, PDF-Berichte, Fotoannotation.
+Pro schaltet frei: 3-Sensor bis 3D+. Berichte, Backup, eigene Materialien und Fotoannotation sind kostenlos.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -81,7 +81,7 @@ Pro schaltet frei: 3-Sensor bis 3D+, benutzerdefinierte Materialien, Backup/Wied
 
 ## Berichte & Backup
 
-Die **Ergebnis drucken**-Schaltfläche auf einem beliebigen Ergebnisbildschirm → PDF mit Kopfzeile, Eingaben, Ergebnis, Visualisierung, Foto (falls aufgenommen) und Temperatur-Fußzeile (wenn Kompensation aktiv).
+Die **Ergebnis drucken**-Schaltfläche auf einem beliebigen Ergebnisbildschirm → PDF mit Kopfzeile, Eingaben, Ergebnis, Visualisierung, Foto (falls aufgenommen) und Referenztemperatur (wenn sie nicht 20 °C beträgt).
 
 Kopfzeile anpassen unter Einstellungen → Berichtskopfzeile.
 
@@ -102,7 +102,7 @@ Auto-Wiederherstellung erfolgt im Hintergrund, wenn Sie nach dem externen Einlö
 
 - **Ergebnis außerhalb des Bereichs?** Vorzeichen von `tEvent` / Ersten Sensor / Sensorabstand überprüfen
 - **Falsches nächstgelegenes Material?** Referenztemperatur wahrscheinlich versehentlich gesetzt — Einstellungen überprüfen
-- **Kauf wiederherstellen schlägt fehl?** Selbes Store-Konto bestätigen; bei anhaltenden Problemen neu installieren
+- **Kauf wiederherstellen schlägt fehl?** Selbes Store-Konto bestätigen. Prüfen Sie Ihre Internetverbindung und tippen Sie erneut auf Wiederherstellen. Deinstallieren Sie die App nicht: Dabei gehen Ihr Verlauf und Ihre eigenen Materialien verloren
 - **Feld auf 0 zurückgesetzt?** Leere/negative Eingaben werden beim Verlassen automatisch auf 0 gesetzt — Wert erneut eingeben
 - **Stepper-Schaltflächen weg?** Sie erscheinen neben Feldern mit `data-step` — bei Fehlen App neu starten
 - **Veraltete Temperaturwarnung?** Wird bei jedem Start auf 20 zurückgesetzt — für diese Sitzung erneut einstellen
@@ -136,8 +136,8 @@ Un resumen de una página. Para más detalles, consulte **Guía del Usuario**.
 | Pestaña | Salida | ¿Campos Pro? |
 |---|---|---|
 | 2-Sensor | Distancia a lo largo de la línea | No (completamente gratis) |
-| 3-Sensor | X, Y en una superficie | Sí |
-| 3-Sen+ | X, Y con LSQ sobre 3 pares | Sí |
+| 3-Sensor | Distancias desde A, B y C | Sí |
+| 3-Sen+ | Distancias desde A, B y C (LSQ: A–B, A–C, B–C) | Sí |
 | 4-Sensor | X, Y desde dos pares (A–B + C–D) | Sí |
 | 4-Sen+ | X, Y desde 4 sensores, cualquier posición | Sí |
 | 3D | X, Y, Z desde 4 sensores | Sí |
@@ -176,7 +176,7 @@ Ajustes → Temperatura de referencia, rango **-40 a +200 °C**.
 - Gratis: pestaña 2-Sensor totalmente funcional, sin límites
 - Pro: Otras pestañas accesibles pero con **campos con candado dorado** que muestran la paywall al tocar
 
-Pro desbloquea: 3-Sensor hasta 3D+, materiales personalizados, backup/restauración, informes PDF, anotación de fotos.
+Pro desbloquea: 3-Sensor hasta 3D+. Los informes, la copia de seguridad, los materiales propios y la anotación de fotos son gratuitos.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -184,7 +184,7 @@ Pro desbloquea: 3-Sensor hasta 3D+, materiales personalizados, backup/restauraci
 
 ## Informes y backup
 
-Botón **Imprimir resultado** en cualquier pantalla de resultados → PDF con encabezado, entradas, resultado, visualización, foto (si se tomó) y pie de página de temperatura (cuando la compensación está activa).
+Botón **Imprimir resultado** en cualquier pantalla de resultados → PDF con encabezado, entradas, resultado, visualización, foto (si se tomó) y temperatura de referencia (si no es 20 °C).
 
 Personalice el encabezado en Ajustes → Encabezado del informe.
 
@@ -205,7 +205,7 @@ La restauración automática ocurre silenciosamente cuando regresa a la aplicaci
 
 - **¿Resultado fuera de rango?** Verifique el signo de `tEvent` / Primer sensor / espaciado del sensor
 - **¿Material más cercano incorrecto?** Probablemente la temperatura de referencia se ha establecido accidentalmente — verifique los ajustes
-- **¿Falla la restauración de compra?** Verifique la misma cuenta de la tienda; reinstale si persiste
+- **¿Falla la restauración de compra?** Verifique la misma cuenta de la tienda. Compruebe su conexión a Internet y vuelva a tocar Restaurar. No desinstale la aplicación: eso borra su historial y sus materiales personalizados
 - **¿Campo ajustado a 0?** Las entradas vacías/negativas se ajustan automáticamente al perder el foco — vuelva a introducir el valor
 - **¿No aparecen botones del stepper?** Aparecen junto a campos con `data-step` — reinicie la aplicación si faltan
 - **¿Advertencia de temperatura obsoleta?** Se restablece a 20 en cada inicio — establezca de nuevo para esta sesión
@@ -239,8 +239,8 @@ Un rappel sur une page. Pour les détails complets, voir **Guide de l'utilisateu
 | Onglet | Sortie | Champs Pro ? |
 |---|---|---|
 | 2-Sensor | Distance le long d'une ligne | Non (entièrement gratuit) |
-| 3-Sensor | X, Y sur une surface | Oui |
-| 3-Sen+ | X, Y avec LSQ sur 3 paires | Oui |
+| 3-Sensor | Distances depuis A, B et C | Oui |
+| 3-Sen+ | Distances depuis A, B et C (LSQ: A–B, A–C, B–C) | Oui |
 | 4-Sensor | X, Y à partir de deux paires (A–B + C–D) | Oui |
 | 4-Sen+ | X, Y à partir de 4 capteurs, position libre | Oui |
 | 3D | X, Y, Z à partir de 4 capteurs | Oui |
@@ -279,7 +279,7 @@ Paramètres → Température de référence, plage **-40 à +200 °C**.
 - Gratuit : onglet 2-Sensor entièrement fonctionnel, sans limites
 - Pro : Autres onglets accessibles mais avec des **champs verrouillés (cadenas doré)** qui affichent la paywall au toucher
 
-Pro débloque : 3-Sensor jusqu'à 3D+, matériaux personnalisés, sauvegarde/restauration, rapports PDF, annotation de photos.
+Pro débloque : 3-Sensor jusqu'à 3D+. Les rapports, la sauvegarde, vos propres matériaux et l'annotation de photos sont gratuits.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -287,7 +287,7 @@ Pro débloque : 3-Sensor jusqu'à 3D+, matériaux personnalisés, sauvegarde/res
 
 ## Rapports et sauvegarde
 
-Bouton **Imprimer le résultat** sur n'importe quel écran de résultats → PDF avec en-tête, entrées, résultat, visualisation, photo (si prise) et pied de page de température (lorsque la compensation est active).
+Bouton **Imprimer le résultat** sur n'importe quel écran de résultats → PDF avec en-tête, entrées, résultat, visualisation, photo (si prise) et température de référence (si elle n'est pas de 20 °C).
 
 Personnalisez l'en-tête dans Paramètres → En-tête de rapport.
 
@@ -308,7 +308,7 @@ La restauration automatique se produit silencieusement lorsque vous revenez à l
 
 - **Résultat hors plage ?** Vérifiez le signe de `tEvent` / Premier capteur / espacement des capteurs
 - **Matériau le plus proche incorrect ?** La température de référence a probablement été définie accidentellement — vérifiez les paramètres
-- **Échec de la restauration de l'achat ?** Vérifiez le même compte de magasin ; réinstallez si cela persiste
+- **Échec de la restauration de l'achat ?** Vérifiez le même compte de magasin . Vérifiez votre connexion Internet, puis touchez à nouveau Restaurer. Ne désinstallez pas l'application : cela supprime votre historique et vos matériaux personnalisés
 - **Champ mis à 0 ?** Les entrées vides/négatives se mettent automatiquement à 0 à la perte de focus — saisissez à nouveau la valeur
 - **Boutons d'incrémentation manquants ?** Ils apparaissent à côté des champs avec `data-step` — redémarrez l'application s'ils manquent
 - **Avertissement de température obsolète ?** Se réinitialise à 20 à chaque lancement — définissez à nouveau pour cette session
@@ -342,8 +342,8 @@ Un riepilogo di una pagina. Per i dettagli completi, vedere **Guida Utente**.
 | Scheda | Output | Campi Pro? |
 |---|---|---|
 | 2-Sensor | Distanza lungo una linea | No (completamente gratuito) |
-| 3-Sensor | X, Y su una superficie | Sì |
-| 3-Sen+ | X, Y con LSQ su 3 coppie | Sì |
+| 3-Sensor | Distanze da A, B e C | Sì |
+| 3-Sen+ | Distanze da A, B e C (LSQ: A–B, A–C, B–C) | Sì |
 | 4-Sensor | X, Y da due coppie (A–B + C–D) | Sì |
 | 4-Sen+ | X, Y da 4 sensori, posizione libera | Sì |
 | 3D | X, Y, Z da 4 sensori | Sì |
@@ -382,7 +382,7 @@ Impostazioni → Temperatura di riferimento, intervallo **da -40 a +200 °C**.
 - Gratuito: scheda 2-Sensor completamente funzionante, senza limiti
 - Pro: Altre schede accessibili ma con **campi con lucchetto dorato** che mostrano il paywall al tocco
 
-Pro sblocca: da 3-Sensor a 3D+, materiali personalizzati, backup/ripristino, report PDF, annotazione foto.
+Pro sblocca: da 3-Sensor a 3D+. Report, backup, materiali personalizzati e annotazione delle foto sono gratuiti.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -390,7 +390,7 @@ Pro sblocca: da 3-Sensor a 3D+, materiali personalizzati, backup/ripristino, rep
 
 ## Report e backup
 
-Pulsante **Stampa risultato** su qualsiasi schermata dei risultati → PDF con intestazione, input, risultato, visualizzazione, foto (se scattata) e piè di pagina con temperatura (quando la compensazione è attiva).
+Pulsante **Stampa risultato** su qualsiasi schermata dei risultati → PDF con intestazione, input, risultato, visualizzazione, foto (se scattata) e temperatura di riferimento (se non è di 20 °C).
 
 Personalizza l'intestazione in Impostazioni → Intestazione report.
 
@@ -411,7 +411,7 @@ Il ripristino automatico avviene silenziosamente quando torni all'app dopo aver 
 
 - **Risultato fuori dall'intervallo?** Controlla il segno di `tEvent` / Primo sensore / distanza tra i sensori
 - **Materiale più vicino errato?** La temperatura di riferimento è probabilmente impostata accidentalmente — controlla le impostazioni
-- **Il ripristino dell'acquisto non riesce?** Verifica lo stesso account dello store; reinstalla se persiste
+- **Il ripristino dell'acquisto non riesce?** Verifica lo stesso account dello store. Controlla la connessione a Internet, poi tocca di nuovo Ripristina. Non disinstallare l'app: così si cancellano la cronologia e i materiali personalizzati
 - **Campo impostato a 0?** Gli input vuoti/negativi si impostano automaticamente alla perdita di focus — reinserisci il valore
 - **Pulsanti dello stepper scomparsi?** Appaiono accanto ai campi con `data-step` — riavvia l'app se mancano
 - **Avviso di temperatura obsoleta?** Si reimposta a 20 ad ogni avvio — impostala di nuovo per questa sessione
@@ -445,8 +445,8 @@ Um resumo de uma página. Para detalhes completos, veja **Guia do Usuário**.
 | Aba | Saída | Campos Pro? |
 |---|---|---|
 | 2-Sensor | Distância ao longo da linha | Não (totalmente gratuito) |
-| 3-Sensor | X, Y em uma superfície | Sim |
-| 3-Sen+ | X, Y com LSQ sobre 3 pares | Sim |
+| 3-Sensor | Distâncias de A, B e C | Sim |
+| 3-Sen+ | Distâncias de A, B e C (LSQ: A–B, A–C, B–C) | Sim |
 | 4-Sensor | X, Y a partir de dois pares (A–B + C–D) | Sim |
 | 4-Sen+ | X, Y a partir de 4 sensores, posição livre | Sim |
 | 3D | X, Y, Z a partir de 4 sensores | Sim |
@@ -485,7 +485,7 @@ Configurações → Temperatura de referência, intervalo **-40 a +200 °C**.
 - Gratuito: aba 2-Sensor totalmente funcional, sem limites
 - Pro: Outras abas acessíveis, mas com **campos com cadeado dourado** que mostram a paywall ao toque
 
-Pro desbloqueia: 3-Sensor até 3D+, materiais personalizados, backup/restauração, relatórios PDF, anotação de fotos.
+Pro desbloqueia: 3-Sensor até 3D+. Relatórios, backup, materiais próprios e anotação de fotos são gratuitos.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -493,7 +493,7 @@ Pro desbloqueia: 3-Sensor até 3D+, materiais personalizados, backup/restauraç�
 
 ## Relatórios e backup
 
-Botão **Imprimir resultado** em qualquer tela de resultado → PDF com cabeçalho, entradas, resultado, visualização, foto (se tirada) e rodapé de temperatura (quando a compensação está ativa).
+Botão **Imprimir resultado** em qualquer tela de resultado → PDF com cabeçalho, entradas, resultado, visualização, foto (se tirada) e temperatura de referência (se não for 20 °C).
 
 Personalize o cabeçalho em Configurações → Cabeçalho do relatório.
 
@@ -514,7 +514,7 @@ A restauração automática ocorre silenciosamente quando você retorna ao aplic
 
 - **Resultado fora do intervalo?** Verifique o sinal de `tEvent` / Primeiro sensor / espaçamento entre sensores
 - **Material mais próximo errado?** A temperatura de referência provavelmente foi definida acidentalmente — verifique as configurações
-- **Falha ao restaurar compra?** Verifique a mesma conta da loja; reinstale se persistir
+- **Falha ao restaurar compra?** Verifique a mesma conta da loja. Verifique sua conexão com a internet e toque em Restaurar novamente. Não desinstale o aplicativo: isso apaga seu histórico e seus materiais personalizados
 - **Campo redefinido para 0?** Entradas vazias/negativas se ajustam automaticamente ao perder o foco — reinsira o valor
 - **Botões do stepper sumiram?** Aparecem ao lado de campos com `data-step` — reinicie o aplicativo se estiverem faltando
 - **Aviso de temperatura desatualizada?** Redefine para 20 a cada inicialização — defina novamente para esta sessão
@@ -548,8 +548,8 @@ Jednostronicowe podsumowanie. Pełne szczegóły znajdziesz w **Podręcznik uży
 | Karta | Wynik | Pola Pro? |
 |---|---|---|
 | 2-Sensor | Odległość wzdłuż linii | Nie (w pełni darmowe) |
-| 3-Sensor | X, Y na powierzchni | Tak |
-| 3-Sen+ | X, Y z LSQ na 3 parach | Tak |
+| 3-Sensor | Odległości od A, B i C | Tak |
+| 3-Sen+ | Odległości od A, B i C (LSQ: A–B, A–C, B–C) | Tak |
 | 4-Sensor | X, Y z dwóch par (A–B + C–D) | Tak |
 | 4-Sen+ | X, Y z 4 czujników, dowolna pozycja | Tak |
 | 3D | X, Y, Z z 4 czujników | Tak |
@@ -588,7 +588,7 @@ Ustawienia → Temperatura odniesienia, zakres **od -40 do +200 °C**.
 - Darmowy: karta 2-Sensor w pełni funkcjonalna, bez limitów
 - Pro: Pozostałe karty dostępne, ale z **polami ze złotą kłódką**, które wyświetlają paywall po dotknięciu
 
-Pro odblokowuje: od 3-Sensor do 3D+, własne materiały, kopię zapasową/przywracanie, raporty PDF, adnotacje zdjęć.
+Pro odblokowuje: od 3-Sensor do 3D+. Raporty, kopia zapasowa, własne materiały i opisywanie zdjęć są bezpłatne.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -596,7 +596,7 @@ Pro odblokowuje: od 3-Sensor do 3D+, własne materiały, kopię zapasową/przywr
 
 ## Raporty i kopia zapasowa
 
-Przycisk **Drukuj wynik** na dowolnym ekranie wyników → PDF z nagłówkiem, danymi wejściowymi, wynikiem, wizualizacją, zdjęciem (jeśli wykonano) i stopką temperatury (gdy kompensacja jest aktywna).
+Przycisk **Drukuj wynik** na dowolnym ekranie wyników → PDF z nagłówkiem, danymi wejściowymi, wynikiem, wizualizacją, zdjęciem (jeśli wykonano) i temperaturą odniesienia (jeśli nie wynosi 20 °C).
 
 Dostosuj nagłówek w Ustawienia → Nagłówek raportu.
 
@@ -617,7 +617,7 @@ Automatyczne przywracanie odbywa się dyskretnie po powrocie do aplikacji po zew
 
 - **Wynik poza zakresem?** Sprawdź znak `tEvent` / Pierwszy czujnik / odstęp między czujnikami
 - **Nieprawidłowy najbliższy materiał?** Temperatura odniesienia prawdopodobnie została przypadkowo ustawiona — sprawdź ustawienia
-- **Niepowodzenie przywracania zakupu?** Sprawdź to samo konto sklepu; zainstaluj ponownie, jeśli problem nie ustąpi
+- **Niepowodzenie przywracania zakupu?** Sprawdź to samo konto sklepu. Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały
 - **Pole zresetowane do 0?** Puste/ujemne dane są automatycznie ustawiane przy utracie focusu — wprowadź wartość ponownie
 - **Brak przycisków steppera?** Pojawiają się obok pól z `data-step` — uruchom ponownie aplikację, jeśli ich brakuje
 - **Ostrzeżenie o nieaktualnej temperaturze?** Resetuje się do 20 przy każdym uruchomieniu — ustaw ponownie dla tej sesji
@@ -651,8 +651,8 @@ Kontakt `support@evdiag.net` — podaj model urządzenia, wersję aplikacji (Ust
 | Вкладка | Результат | Поля Pro? |
 |---|---|---|
 | 2-Sensor | Расстояние по линии | Нет (полностью бесплатно) |
-| 3-Sensor | X, Y на поверхности | Да |
-| 3-Sen+ | X, Y с МНК по 3 парам | Да |
+| 3-Sensor | Расстояния от A, B и C | Да |
+| 3-Sen+ | Расстояния от A, B и C (LSQ: A–B, A–C, B–C) | Да |
 | 4-Sensor | X, Y из двух пар (A–B + C–D) | Да |
 | 4-Sen+ | X, Y из 4 датчиков, произвольная позиция | Да |
 | 3D | X, Y, Z из 4 датчиков | Да |
@@ -691,7 +691,7 @@ Kontakt `support@evdiag.net` — podaj model urządzenia, wersję aplikacji (Ust
 - Бесплатно: вкладка 2-Sensor полностью функциональна, без ограничений
 - Pro: Другие вкладки доступны, но с **полями с золотым замком**, которые показывают paywall при касании
 
-Pro разблокирует: от 3-Sensor до 3D+, пользовательские материалы, резервное копирование/восстановление, PDF-отчёты, аннотирование фотографий.
+Pro разблокирует: от 3-Sensor до 3D+. Отчёты, резервная копия, свои материалы и аннотирование фотографий бесплатны.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -699,7 +699,7 @@ Pro разблокирует: от 3-Sensor до 3D+, пользовательс
 
 ## Отчёты и резервное копирование
 
-Кнопка **Распечатать результат** на любом экране результатов → PDF с заголовком, входными данными, результатом, визуализацией, фотографией (если сделана) и нижним колонтитулом температуры (когда компенсация активна).
+Кнопка **Распечатать результат** на любом экране результатов → PDF с заголовком, входными данными, результатом, визуализацией, фотографией (если сделана) и опорной температурой (если она не равна 20 °C).
 
 Настройте заголовок в Настройки → Заголовок отчёта.
 
@@ -720,7 +720,7 @@ Pro разблокирует: от 3-Sensor до 3D+, пользовательс
 
 - **Результат вне диапазона?** Проверьте знак `tEvent` / Первый датчик / расстояние между датчиками
 - **Неверный ближайший материал?** Опорная температура, вероятно, случайно установлена — проверьте настройки
-- **Не удаётся восстановить покупку?** Проверьте тот же аккаунт магазина; переустановите, если проблема не устраняется
+- **Не удаётся восстановить покупку?** Проверьте тот же аккаунт магазина. Проверьте подключение к интернету и снова нажмите «Восстановить». Не удаляйте приложение: при этом пропадут история и ваши материалы
 - **Поле сброшено на 0?** Пустые/отрицательные значения автоматически устанавливаются при потере фокуса — введите значение заново
 - **Кнопки степпера пропали?** Они появляются рядом с полями с `data-step` — перезапустите приложение, если их нет
 - **Предупреждение об устаревшей температуре?** Сбрасывается на 20 при каждом запуске — установите заново для этой сессии
@@ -754,8 +754,8 @@ Pro разблокирует: от 3-Sensor до 3D+, пользовательс
 | 标签页 | 输出 | 是否含 Pro 字段？ |
 |---|---|---|
 | 2-Sensor | 沿直线的距离 | 否（完全免费） |
-| 3-Sensor | 表面上的 X、Y | 是 |
-| 3-Sen+ | 通过 3 对最小二乘法计算的 X、Y | 是 |
+| 3-Sensor | 到 A、B 和 C 的距离 | 是 |
+| 3-Sen+ | 到 A、B 和 C 的距离 (LSQ: A–B, A–C, B–C) | 是 |
 | 4-Sensor | 来自两对的 X、Y (A–B + C–D) | 是 |
 | 4-Sen+ | 来自任意位置的 4 个传感器的 X、Y | 是 |
 | 3D | 来自 4 个传感器的 X、Y、Z | 是 |
@@ -794,7 +794,7 @@ Pro разблокирует: от 3-Sensor до 3D+, пользовательс
 - 免费：2-Sensor 标签页完全可用，无限制
 - Pro：其他标签页可访问，但带有**金色锁定字段**，点击时显示付费墙
 
-Pro 解锁：3-Sensor 至 3D+、自定义材料、备份/恢复、PDF 报告、照片注释。
+Pro 解锁：3-Sensor 至 3D+。报告、备份、自定义材料和照片注释均免费。
 
 ![付费墙](../screenshots/07-paywall.png)
 
@@ -802,7 +802,7 @@ Pro 解锁：3-Sensor 至 3D+、自定义材料、备份/恢复、PDF 报告、�
 
 ## 报告和备份
 
-任何结果屏幕上的 **打印结果** 按钮 → 带有页眉、输入、结果、可视化、照片（如果拍摄）和温度页脚（当补偿激活时）的 PDF。
+任何结果屏幕上的 **打印结果** 按钮 → 带有页眉、输入、结果、可视化、照片（如果拍摄）和参考温度（如果不是 20 °C）的 PDF。
 
 在设置 → 报告页眉中自定义页眉。
 
@@ -823,7 +823,7 @@ Pro 解锁：3-Sensor 至 3D+、自定义材料、备份/恢复、PDF 报告、�
 
 - **结果超出范围？** 检查 `tEvent` 符号 / 首先检测的传感器 / 传感器间距
 - **最接近的材料不对？** 参考温度可能被意外设置 — 检查设置
-- **恢复购买失败？** 验证相同的商店帐户；如果问题持续存在，请重新安装
+- **恢复购买失败？** 验证相同的商店帐户。检查网络连接，然后再次点击恢复购买。请勿卸载应用程序：卸载会删除您的历史记录和自定义材料
 - **字段被设为 0？** 空/负值在失去焦点时自动调整 — 重新输入值
 - **步进器按钮消失？** 它们出现在带有 `data-step` 的字段旁 — 如果缺失，请重启应用程序
 - **温度过时警告？** 每次启动时重置为 20 — 为此会话重新设置

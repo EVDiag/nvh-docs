@@ -29,8 +29,8 @@ Un rezumat pe o pagină. Pentru detalii complete, consultați **Ghidul utilizato
 | Filă | Ieșire | Câmpuri Pro? |
 |---|---|---|
 | 2-Sensor | Distanța de-a lungul liniei | Nu (complet gratuit) |
-| 3-Sensor | X, Y pe o suprafață | Da |
-| 3-Sen+ | X, Y cu LSQ peste 3 perechi | Da |
+| 3-Sensor | Distanțe față de A, B și C | Da |
+| 3-Sen+ | Distanțe față de A, B și C (LSQ: A–B, A–C, B–C) | Da |
 | 4-Sensor | X, Y din două perechi (A–B + C–D) | Da |
 | 4-Sen+ | X, Y din 4 senzori, orice poziție | Da |
 | 3D | X, Y, Z din 4 senzori | Da |
@@ -69,7 +69,7 @@ Setări → Temperatura de referință, interval **-40 până la +200 °C**.
 - Gratuit: fila 2-Sensor complet funcțională, fără limite
 - Pro: Alte file sunt accesibile, dar au **câmpuri cu lacăt auriu** care afișează paywall la atingere
 
-Pro deblochează: de la 3-Sensor la 3D+, materiale personalizate, backup/restaurare, rapoarte PDF, adnotare foto.
+Pro deblochează: de la 3-Sensor la 3D+. Rapoartele, copia de rezervă, materialele proprii și adnotarea fotografiilor sunt gratuite.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -77,7 +77,7 @@ Pro deblochează: de la 3-Sensor la 3D+, materiale personalizate, backup/restaur
 
 ## Rapoarte și backup
 
-Butonul **Imprimare rezultat** pe orice ecran de rezultate → PDF cu antet, intrări, rezultat, vizualizare, fotografie (dacă a fost făcută) și subsol cu temperatura (când compensarea este activă).
+Butonul **Imprimare rezultat** pe orice ecran de rezultate → PDF cu antet, intrări, rezultat, vizualizare, fotografie (dacă a fost făcută) și temperatura de referință (dacă nu este 20 °C).
 
 Personalizați antetul în Setări → Antet raport.
 
@@ -98,7 +98,7 @@ Restaurarea automată se face în mod silențios când vă întoarceți la aplic
 
 - **Rezultat în afara intervalului?** Verificați semnul `tEvent` / Primul senzor / distanța senzorilor
 - **Cel mai apropiat material greșit?** Temperatura de referință este probabil setată accidental — verificați Setările
-- **Restaurarea achiziției eșuează?** Verificați același cont al magazinului; reinstalați dacă persistă
+- **Restaurarea achiziției eșuează?** Verificați același cont al magazinului. Verifică conexiunea la internet, apoi atinge din nou Restaurare. Nu dezinstala aplicația: astfel se șterg istoricul și materialele personalizate
 - **Câmp resetat la 0?** Intrările goale/negative se setează automat la pierderea focusului — reintroduceți valoarea
 - **Butoanele stepper au dispărut?** Apar lângă câmpurile cu `data-step` — reporniți aplicația dacă lipsesc
 - **Avertisment temperatură depășită?** Se resetează la 20 la fiecare pornire — setați din nou pentru această sesiune
@@ -132,8 +132,8 @@ Tek sayfalık özet. Tam ayrıntılar için bkz **Kullanım Kılavuzu**.
 | Sekme | Çıktı | Pro alanlar? |
 |---|---|---|
 | 2-Sensor | Çizgi boyunca mesafe | Hayır (tamamen ücretsiz) |
-| 3-Sensor | Yüzey üzerinde X, Y | Evet |
-| 3-Sen+ | 3 çift üzerinden LSQ ile X, Y | Evet |
+| 3-Sensor | A, B ve C'ye uzaklıklar | Evet |
+| 3-Sen+ | A, B ve C'ye uzaklıklar (LSQ: A–B, A–C, B–C) | Evet |
 | 4-Sensor | İki çiftten X, Y (A–B + C–D) | Evet |
 | 4-Sen+ | 4 sensörden X, Y, herhangi bir konum | Evet |
 | 3D | 4 sensörden X, Y, Z | Evet |
@@ -172,7 +172,7 @@ Ayarlar → Referans sıcaklığı, aralık **-40 ile +200 °C**.
 - Ücretsiz: 2-Sensor sekmesi tamamen işlevsel, sınırsız
 - Pro: Diğer sekmeler erişilebilir ama dokunulduğunda paywall gösteren **altın kilitli alanlara** sahiptir
 
-Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar, özel malzemeler, yedekleme/geri yükleme, PDF raporları, fotoğraf açıklaması.
+Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar. Raporlar, yedekleme, kendi malzemeleriniz ve fotoğraf işaretleme ücretsizdir.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -180,7 +180,7 @@ Pro şunların kilidini açar: 3-Sensor'dan 3D+'a kadar, özel malzemeler, yedek
 
 ## Raporlar ve yedekleme
 
-Herhangi bir sonuç ekranındaki **Sonucu yazdır** düğmesi → başlık, girişler, sonuç, görselleştirme, fotoğraf (çekildiyse) ve sıcaklık altbilgisi (dengeleme aktif olduğunda) ile PDF.
+Herhangi bir sonuç ekranındaki **Sonucu yazdır** düğmesi → başlık, girişler, sonuç, görselleştirme, fotoğraf (çekildiyse) ve referans sıcaklığı (20 °C değilse) ile PDF.
 
 Başlığı Ayarlar → Rapor başlığı altında özelleştirin.
 
@@ -201,7 +201,7 @@ Bir promosyon kodunu harici olarak kullandıktan sonra uygulamaya geri döndüğ
 
 - **Sonuç aralık dışında mı?** `tEvent` işaretini / İlk sensörü / sensör aralığını kontrol edin
 - **En yakın malzeme yanlış mı?** Referans sıcaklığı muhtemelen yanlışlıkla ayarlanmış — Ayarları kontrol edin
-- **Satın alma geri yüklemesi başarısız mı?** Aynı mağaza hesabını doğrulayın; devam ederse yeniden yükleyin
+- **Satın alma geri yüklemesi başarısız mı?** Aynı mağaza hesabını doğrulayın. İnternet bağlantınızı kontrol edin, ardından Geri Yükle'ye yeniden dokunun. Uygulamayı kaldırmayın: bu, geçmişinizi ve özel malzemelerinizi siler
 - **Alan 0'a mı geçti?** Boş/negatif girişler odak kaybında otomatik olarak ayarlanır — değeri tekrar girin
 - **Adım düğmeleri kayıp mı?** `data-step` olan alanların yanında görünürler — eksiklerse uygulamayı yeniden başlatın
 - **Eski sıcaklık uyarısı mı?** Her başlangıçta 20'ye sıfırlanır — bu oturum için tekrar ayarlayın
@@ -235,8 +235,8 @@ Bir promosyon kodunu harici olarak kullandıktan sonra uygulamaya geri döndüğ
 | علامة التبويب | الإخراج | حقول Pro؟ |
 |---|---|---|
 | 2-Sensor | المسافة على طول الخط | لا (مجاني بالكامل) |
-| 3-Sensor | X، Y على سطح | نعم |
-| 3-Sen+ | X، Y باستخدام LSQ على 3 أزواج | نعم |
+| 3-Sensor | المسافات من A و B و C | نعم |
+| 3-Sen+ | المسافات من A و B و C (LSQ: A–B, A–C, B–C) | نعم |
 | 4-Sensor | X، Y من زوجين (A–B + C–D) | نعم |
 | 4-Sen+ | X، Y من 4 مستشعرات، أي موضع | نعم |
 | 3D | X، Y، Z من 4 مستشعرات | نعم |
@@ -275,7 +275,7 @@ Bir promosyon kodunu harici olarak kullandıktan sonra uygulamaya geri döndüğ
 - مجاني: علامة تبويب 2-Sensor تعمل بالكامل، بدون حدود
 - Pro: علامات التبويب الأخرى متاحة ولكن تحتوي على **حقول بقفل ذهبي** تعرض paywall عند الضغط
 
-Pro يفتح: من 3-Sensor إلى 3D+، مواد مخصصة، نسخ احتياطي/استعادة، تقارير PDF، شرح الصور.
+Pro يفتح: من 3-Sensor إلى 3D+. التقارير والنسخ الاحتياطي والمواد الخاصة وإضافة العلامات على الصور مجانية.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -283,7 +283,7 @@ Pro يفتح: من 3-Sensor إلى 3D+، مواد مخصصة، نسخ احتيا
 
 ## التقارير والنسخ الاحتياطي
 
-زر **طباعة النتيجة** في أي شاشة نتائج → PDF مع رأس، مدخلات، نتيجة، تصور، صورة (إذا تم التقاطها) وتذييل درجة الحرارة (عندما يكون التعويض نشطًا).
+زر **طباعة النتيجة** في أي شاشة نتائج → PDF مع رأس، مدخلات، نتيجة، تصور، صورة (إذا تم التقاطها) ودرجة الحرارة المرجعية (إذا لم تكن 20 °م).
 
 قم بتخصيص الرأس في الإعدادات → رأس التقرير.
 
@@ -304,7 +304,7 @@ Pro يفتح: من 3-Sensor إلى 3D+، مواد مخصصة، نسخ احتيا
 
 - **النتيجة خارج النطاق؟** تحقق من إشارة `tEvent` / المستشعر الأول / تباعد المستشعرات
 - **أقرب مادة خاطئة؟** ربما تم تعيين درجة الحرارة المرجعية عن طريق الخطأ — تحقق من الإعدادات
-- **فشل استعادة الشراء؟** تحقق من نفس حساب المتجر؛ أعد التثبيت إذا استمر
+- **فشل استعادة الشراء؟** تحقق من نفس حساب المتجر. تحقق من اتصالك بالإنترنت، ثم اضغط على الاستعادة مرة أخرى. لا تُلغِ تثبيت التطبيق: فذلك يحذف السجل والمواد المخصصة
 - **تم تعيين الحقل على 0؟** المدخلات الفارغة/السالبة تُعيَّن تلقائيًا عند فقدان التركيز — أدخل القيمة مرة أخرى
 - **اختفت أزرار الخطوة؟** تظهر بجانب الحقول التي تحتوي على `data-step` — أعد تشغيل التطبيق إذا كانت مفقودة
 - **تحذير درجة حرارة قديمة؟** يُعاد إلى 20 عند كل بدء تشغيل — قم بتعيينه مرة أخرى لهذه الجلسة
@@ -338,8 +338,8 @@ Pro يفتح: من 3-Sensor إلى 3D+، مواد مخصصة، نسخ احتيا
 | タブ | 出力 | Pro フィールド? |
 |---|---|---|
 | 2-Sensor | 直線に沿った距離 | いいえ (完全無料) |
-| 3-Sensor | 表面上の X、Y | はい |
-| 3-Sen+ | 3 ペアでの LSQ を使用した X、Y | はい |
+| 3-Sensor | A、B、C からの距離 | はい |
+| 3-Sen+ | A、B、C からの距離 (LSQ: A–B, A–C, B–C) | はい |
 | 4-Sensor | 2 ペアからの X、Y (A–B + C–D) | はい |
 | 4-Sen+ | 4 センサーからの X、Y、任意の位置 | はい |
 | 3D | 4 センサーからの X、Y、Z | はい |
@@ -378,7 +378,7 @@ Pro يفتح: من 3-Sensor إلى 3D+، مواد مخصصة، نسخ احتيا
 - 無料: 2-Sensor タブが完全に機能、制限なし
 - Pro: 他のタブはアクセス可能ですが、タップすると paywall を表示する **金色のロック付きフィールド** があります
 
-Pro でロック解除: 3-Sensor から 3D+ まで、カスタム材料、バックアップ/復元、PDF レポート、写真の注釈。
+Pro でロック解除: 3-Sensor から 3D+ まで。レポート、バックアップ、カスタム材料、写真の注釈は無料です。
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -386,7 +386,7 @@ Pro でロック解除: 3-Sensor から 3D+ まで、カスタム材料、バッ
 
 ## レポートとバックアップ
 
-任意の結果画面の **結果を印刷** ボタン → ヘッダー、入力、結果、視覚化、写真 (撮影した場合)、温度フッター (補正がアクティブな場合) を含む PDF。
+任意の結果画面の **結果を印刷** ボタン → ヘッダー、入力、結果、視覚化、写真 (撮影した場合)、基準温度 (20 °C でない場合) を含む PDF。
 
 ヘッダーを 設定 → レポートヘッダー でカスタマイズします。
 
@@ -407,7 +407,7 @@ Pro でロック解除: 3-Sensor から 3D+ まで、カスタム材料、バッ
 
 - **結果が範囲外?** `tEvent` の符号 / 最初のセンサー / センサー間隔を確認
 - **最も近い材料が間違っている?** 基準温度が誤って設定されている可能性があります — 設定を確認
-- **購入の復元に失敗?** 同じストアアカウントを確認し、問題が続く場合は再インストール
+- **購入の復元に失敗?** 同じストアアカウントを確認してください。インターネット接続を確認し、もう一度「復元」をタップします。アプリはアンインストールしないでください。履歴とカスタム材料が削除されます
 - **フィールドが 0 にスナップ?** 空/負の入力はフォーカスを失うと自動的にスナップします — 値を再入力
 - **ステッパーボタンがない?** `data-step` を持つフィールドの横に表示されます — 不足している場合はアプリを再起動
 - **古い温度の警告?** 起動ごとに 20 にリセットされます — このセッション用に再設定
@@ -441,8 +441,8 @@ Pro でロック解除: 3-Sensor から 3D+ まで、カスタム材料、バッ
 | 탭 | 출력 | Pro 필드? |
 |---|---|---|
 | 2-Sensor | 선을 따른 거리 | 아니요 (완전 무료) |
-| 3-Sensor | 표면 위의 X, Y | 예 |
-| 3-Sen+ | 3쌍에 대한 LSQ가 있는 X, Y | 예 |
+| 3-Sensor | A, B, C로부터의 거리 | 예 |
+| 3-Sen+ | A, B, C로부터의 거리 (LSQ: A–B, A–C, B–C) | 예 |
 | 4-Sensor | 두 쌍에서의 X, Y (A–B + C–D) | 예 |
 | 4-Sen+ | 4개 센서에서의 X, Y, 임의 위치 | 예 |
 | 3D | 4개 센서에서의 X, Y, Z | 예 |
@@ -481,7 +481,7 @@ Pro でロック解除: 3-Sensor から 3D+ まで、カスタム材料、バッ
 - 무료: 2-Sensor 탭은 제한 없이 완전히 작동
 - Pro: 다른 탭은 액세스 가능하지만 탭하면 paywall을 표시하는 **금색 자물쇠 필드**가 있습니다
 
-Pro 잠금 해제: 3-Sensor부터 3D+까지, 사용자 정의 재료, 백업/복원, PDF 보고서, 사진 주석.
+Pro 잠금 해제: 3-Sensor부터 3D+까지. 보고서, 백업, 사용자 정의 재료, 사진 주석은 무료입니다.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -489,7 +489,7 @@ Pro 잠금 해제: 3-Sensor부터 3D+까지, 사용자 정의 재료, 백업/복
 
 ## 보고서 및 백업
 
-모든 결과 화면의 **결과 인쇄** 버튼 → 헤더, 입력, 결과, 시각화, 사진 (촬영한 경우), 온도 바닥글 (보정이 활성화된 경우)이 포함된 PDF.
+모든 결과 화면의 **결과 인쇄** 버튼 → 헤더, 입력, 결과, 시각화, 사진 (촬영한 경우), 기준 온도 (20 °C가 아닌 경우)이 포함된 PDF.
 
 설정 → 보고서 헤더에서 헤더를 사용자 정의합니다.
 
@@ -510,7 +510,7 @@ Pro 잠금 해제: 3-Sensor부터 3D+까지, 사용자 정의 재료, 백업/복
 
 - **결과가 범위를 벗어남?** `tEvent` 부호 / 첫 번째 센서 / 센서 간격을 확인하세요
 - **가장 가까운 재료가 잘못됨?** 기준 온도가 실수로 설정되었을 수 있습니다 — 설정을 확인하세요
-- **구매 복원 실패?** 동일한 스토어 계정 확인; 계속되면 재설치
+- **구매 복원 실패?** 동일한 스토어 계정 확인. 인터넷 연결을 확인한 다음 복원을 다시 탭하세요. 앱을 제거하지 마세요. 기록과 사용자 지정 재료가 삭제됩니다
 - **필드가 0으로 스냅됨?** 빈/음수 입력은 포커스를 잃을 때 자동으로 스냅됩니다 — 값을 다시 입력
 - **스테퍼 버튼이 사라짐?** `data-step`이 있는 필드 옆에 나타납니다 — 누락된 경우 앱 재시작
 - **오래된 온도 경고?** 시작할 때마다 20으로 재설정됩니다 — 이 세션을 위해 다시 설정
@@ -544,8 +544,8 @@ Pro 잠금 해제: 3-Sensor부터 3D+까지, 사용자 정의 재료, 백업/복
 | แท็บ | ผลลัพธ์ | ฟิลด์ Pro? |
 |---|---|---|
 | 2-Sensor | ระยะทางตามเส้น | ไม่ (ฟรีทั้งหมด) |
-| 3-Sensor | X, Y บนพื้นผิว | ใช่ |
-| 3-Sen+ | X, Y พร้อม LSQ จาก 3 คู่ | ใช่ |
+| 3-Sensor | ระยะห่างจาก A, B และ C | ใช่ |
+| 3-Sen+ | ระยะห่างจาก A, B และ C (LSQ: A–B, A–C, B–C) | ใช่ |
 | 4-Sensor | X, Y จากสองคู่ (A–B + C–D) | ใช่ |
 | 4-Sen+ | X, Y จาก 4 เซ็นเซอร์ ตำแหน่งใดก็ได้ | ใช่ |
 | 3D | X, Y, Z จาก 4 เซ็นเซอร์ | ใช่ |
@@ -584,7 +584,7 @@ Pro 잠금 해제: 3-Sensor부터 3D+까지, 사용자 정의 재료, 백업/복
 - ฟรี: แท็บ 2-Sensor ทำงานเต็มรูปแบบ ไม่มีข้อจำกัด
 - Pro: แท็บอื่นๆ เข้าถึงได้แต่มี **ฟิลด์ที่ล็อกด้วยกุญแจสีทอง** ซึ่งจะแสดง paywall เมื่อแตะ
 
-Pro ปลดล็อก: ตั้งแต่ 3-Sensor ถึง 3D+, วัสดุที่กำหนดเอง, สำรองข้อมูล/กู้คืน, รายงาน PDF, การใส่คำอธิบายภาพ
+Pro ปลดล็อก: ตั้งแต่ 3-Sensor ถึง 3D+ รายงาน การสำรองข้อมูล วัสดุที่กำหนดเอง และการใส่คำอธิบายภาพใช้ได้ฟรี
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -592,7 +592,7 @@ Pro ปลดล็อก: ตั้งแต่ 3-Sensor ถึง 3D+, วั�
 
 ## รายงานและสำรองข้อมูล
 
-ปุ่ม **พิมพ์ผลลัพธ์** บนหน้าจอผลลัพธ์ใดๆ → PDF พร้อมส่วนหัว ข้อมูลที่ป้อน ผลลัพธ์ การแสดงภาพ รูปภาพ (หากถ่าย) และส่วนท้ายอุณหภูมิ (เมื่อการชดเชยทำงานอยู่)
+ปุ่ม **พิมพ์ผลลัพธ์** บนหน้าจอผลลัพธ์ใดๆ → PDF พร้อมส่วนหัว ข้อมูลที่ป้อน ผลลัพธ์ การแสดงภาพ รูปภาพ (หากถ่าย) และอุณหภูมิอ้างอิง (หากไม่ใช่ 20 °C)
 
 ปรับแต่งส่วนหัวใน การตั้งค่า → ส่วนหัวรายงาน
 
@@ -613,7 +613,7 @@ Pro ปลดล็อก: ตั้งแต่ 3-Sensor ถึง 3D+, วั�
 
 - **ผลลัพธ์อยู่นอกช่วง?** ตรวจสอบเครื่องหมาย `tEvent` / เซ็นเซอร์แรก / ระยะห่างระหว่างเซ็นเซอร์
 - **วัสดุที่ใกล้ที่สุดผิด?** อาจตั้งค่าอุณหภูมิอ้างอิงโดยไม่ตั้งใจ — ตรวจสอบการตั้งค่า
-- **การกู้คืนการซื้อล้มเหลว?** ตรวจสอบบัญชีร้านค้าเดียวกัน; ติดตั้งใหม่หากยังคงมีปัญหา
+- **การกู้คืนการซื้อล้มเหลว?** ตรวจสอบบัญชีร้านค้าเดียวกัน ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต แล้วแตะกู้คืนอีกครั้ง อย่าถอนการติดตั้งแอป เพราะจะลบประวัติและวัสดุที่คุณเพิ่มเอง
 - **ฟิลด์ถูกตั้งเป็น 0?** อินพุตว่าง/ติดลบจะถูกตั้งโดยอัตโนมัติเมื่อสูญเสียโฟกัส — ป้อนค่าใหม่
 - **ปุ่มสเต็ปเปอร์หายไป?** จะปรากฏข้างฟิลด์ที่มี `data-step` — รีสตาร์ทแอปหากขาดหายไป
 - **คำเตือนอุณหภูมิล้าสมัย?** รีเซ็ตเป็น 20 ทุกครั้งที่เริ่ม — ตั้งค่าอีกครั้งสำหรับเซสชันนี้
@@ -647,8 +647,8 @@ Bản tóm tắt một trang. Để biết chi tiết đầy đủ, xem **Hướ
 | Tab | Đầu ra | Trường Pro? |
 |---|---|---|
 | 2-Sensor | Khoảng cách dọc theo đường | Không (hoàn toàn miễn phí) |
-| 3-Sensor | X, Y trên bề mặt | Có |
-| 3-Sen+ | X, Y với LSQ qua 3 cặp | Có |
+| 3-Sensor | Khoảng cách từ A, B và C | Có |
+| 3-Sen+ | Khoảng cách từ A, B và C (LSQ: A–B, A–C, B–C) | Có |
 | 4-Sensor | X, Y từ hai cặp (A–B + C–D) | Có |
 | 4-Sen+ | X, Y từ 4 cảm biến, vị trí bất kỳ | Có |
 | 3D | X, Y, Z từ 4 cảm biến | Có |
@@ -687,7 +687,7 @@ Cài đặt → Nhiệt độ tham chiếu, phạm vi **-40 đến +200 °C**.
 - Miễn phí: tab 2-Sensor hoạt động đầy đủ, không giới hạn
 - Pro: Các tab khác có thể truy cập nhưng có **các trường có ổ khóa vàng** hiển thị paywall khi chạm
 
-Pro mở khóa: từ 3-Sensor đến 3D+, vật liệu tùy chỉnh, sao lưu/khôi phục, báo cáo PDF, chú thích ảnh.
+Pro mở khóa: từ 3-Sensor đến 3D+. Báo cáo, sao lưu, vật liệu tùy chỉnh và chú thích ảnh đều miễn phí.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -695,7 +695,7 @@ Pro mở khóa: từ 3-Sensor đến 3D+, vật liệu tùy chỉnh, sao lưu/kh
 
 ## Báo cáo và sao lưu
 
-Nút **In kết quả** trên bất kỳ màn hình kết quả nào → PDF với tiêu đề, đầu vào, kết quả, hình ảnh, ảnh (nếu đã chụp) và chân trang nhiệt độ (khi bù được kích hoạt).
+Nút **In kết quả** trên bất kỳ màn hình kết quả nào → PDF với tiêu đề, đầu vào, kết quả, hình ảnh, ảnh (nếu đã chụp) và nhiệt độ tham chiếu (nếu không phải 20 °C).
 
 Tùy chỉnh tiêu đề trong Cài đặt → Tiêu đề báo cáo.
 
@@ -716,7 +716,7 @@ Khôi phục tự động diễn ra âm thầm khi bạn quay lại ứng dụng
 
 - **Kết quả ngoài phạm vi?** Kiểm tra dấu `tEvent` / Cảm biến đầu tiên / khoảng cách cảm biến
 - **Vật liệu gần nhất sai?** Có thể nhiệt độ tham chiếu đã được đặt vô tình — kiểm tra Cài đặt
-- **Khôi phục mua hàng thất bại?** Xác minh cùng tài khoản cửa hàng; cài đặt lại nếu vẫn tiếp tục
+- **Khôi phục mua hàng thất bại?** Xác minh cùng tài khoản cửa hàng. Kiểm tra kết nối Internet, rồi nhấn Khôi phục lần nữa. Đừng gỡ cài đặt ứng dụng: việc đó xóa lịch sử và vật liệu tùy chỉnh của bạn
 - **Trường được đặt thành 0?** Đầu vào trống/âm tự động được đặt khi mất tiêu điểm — nhập lại giá trị
 - **Nút stepper biến mất?** Chúng xuất hiện bên cạnh các trường có `data-step` — khởi động lại ứng dụng nếu thiếu
 - **Cảnh báo nhiệt độ lỗi thời?** Đặt lại về 20 mỗi khi khởi động — đặt lại cho phiên này

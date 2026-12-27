@@ -145,7 +145,7 @@ For hvert par (A–B og A–C), skriv inn:
 
 ### Les resultatet
 
-Appen viser kildeposisjonen som X-, Y-koordinater relativt til sensor A (sensor A ved origo, sensor B på X-aksen). Visualiseringen viser alle tre sensorene og kildens plassering.
+Appen viser hvor langt kilden er fra hver sensor (A, B og C), og kartet viser hvor den er. Hvis to posisjoner passer like godt med målingene, viser appen begge. Mål med **4-Sen+** for å finne ut hvilken som er riktig.
 
 ![Trekantresultat](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Lydhastigheten i materialer endrer seg med temperaturen. I bil-NVH-testing er de
 - En toast bekrefter: *"Aluminium brukt (6 284 m/s @ 60 °C) — N par oppdatert"*
 - Tipset "Nærmeste materiale" sammenlignes med temperaturjusterte hastigheter
 - Lagrede historikkoppføringer registrerer den aktive temperaturen
-- Rapporter inkluderer en bunntekstlinje: *"Referansetemperatur: 60 °C, kompensasjon brukt"*
+- Rapporter viser referansetemperaturen hvis den ikke er 20 °C
 
 ### Tilbakestilling ved appstart
 
@@ -263,7 +263,7 @@ De fleste ikke-metalliske materialer har ikke pålitelige publiserte temperaturk
 
 ## Fotomerknad {#photo-annotation}
 
-Etter en vellykket beregning, trykk på knappen **📷 Annoter bilde** for å legge sensor- og kildemarkører på et bilde av oppsettet ditt.
+Etter en vellykket beregning, trykk på knappen **📷 Annoter bilde** for å legge sensor- og kildemarkører på et bilde av oppsettet ditt. Fotoannotering er tilgjengelig i alle moduser unntatt 3D og 3D+.
 
 ![Fotomerknad](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Etter en vellykket beregning, trykk på knappen **📷 Annoter bilde** for å le
 1. Trykk på **Annoter bilde** — systemkameraet åpnes
 2. Ta et bilde av sensorplasseringen din
 3. Appen laster bildet inn i merknadsoverlegget
-4. Sensormarkører (A, B, C, D, E, F etter behov — opptil 6 sensorer) og kildemarkøren plasseres automatisk basert på beregningen din
+4. Sensormarkører (A, B, C, D) og kildemarkøren plasseres automatisk basert på beregningen din
 5. Dra en hvilken som helst markør for å finjustere posisjonen. Mens du justerer, beregnes kildeposisjonen på nytt fra de korrigerte sensorposisjonene
 6. Trykk på **Lagre** for å beholde, eller **Ta på nytt** for å prøve igjen
 
@@ -295,7 +295,7 @@ Trykk på knappen **Skriv ut resultat** på en hvilken som helst resultatskjerm 
 - Konklusjonstekst
 - Visualisering (geometrigraf)
 - Annotert bilde (hvis du tok et)
-- Bunntekstlinje for temperatur (hvis kompensasjon var aktiv)
+- Referansetemperatur (hvis den ikke er 20 °C)
 - Sidetall og kreditlinje
 
 ### Utdataformat
@@ -321,7 +321,7 @@ Innstillinger → **Sikkerhetskopiering** → trykk på "Lagre sikkerhetskopifil
 
 Innstillinger → **Gjenopprett** → velg sikkerhetskopifilen fra telefonens lagring. Appen importerer tilpassede materialer, favoritter, historikk og innstillinger.
 
-⚠️ **Gjenoppretting erstatter dine nåværende data.** Hvis du har viktige målinger på den nåværende enheten, sikkerhetskopier dem først før du gjenoppretter fra en annen sikkerhetskopi.
+**Gjenoppretting legger bare til det som mangler.** Alt som allerede er på denne enheten, forblir uendret.
 
 ---
 
@@ -335,7 +335,7 @@ Tilgang via ⚙ tannhjul-ikonet i øvre høyre hjørne. Innstillinger er en moda
 |---|---|
 | **Oppgrader til Pro** | Kjøp eller lær om Pro-funksjoner ($19,99) |
 | **Språk** | Appens visningsspråk (30 støttes) |
-| **Tema** | Lys, Mørk eller Auto (følg systemet) |
+| **Tema** | Lyst eller mørkt: knappen øverst til høyre, ved siden av ⚙ |
 | **Avstandsenhet** | cm eller tommer |
 | **Referansetemperatur** | Aktiv temperatur for kompensasjon, -40 til +200 °C |
 | **Rapporttopptekst** | Egendefinert tekst øverst i genererte rapporter |
@@ -357,12 +357,8 @@ NVH Source Locator bruker en **funksjonslåst freemium-modell**:
 Pro-krevende felt er spredt over:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D- og 3D+-moduser
-- Sikkerhetskopiering og Gjenoppretting
-- PDF-rapporter
-- Tilpassede materialer
-- Fotomerknad
 
-En gratisbruker kan ÅPNE en hvilken som helst fane og SE grensesnittet. De kan bare ikke skrive inn verdier i Pro-låste inntastingsfelt.
+Rapporter, sikkerhetskopi, egne materialer og fotoannotering er gratis. En gratisbruker kan ÅPNE en hvilken som helst fane og SE grensesnittet. De kan bare ikke skrive inn verdier i Pro-låste inntastingsfelt.
 
 ![Pro-låst felt](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Sørg for at du bruker en sikkerhetskopi generert av samme eller nyere versjon a
 
 1. Verifiser at du er logget på samme butikkonto som du brukte for å kjøpe
 2. Verifiser at kjøpet ikke ble refundert eller har utløpt
-3. Prøv å avinstallere og installere appen på nytt (kjøpet er knyttet til butikkontoen din, ikke app-installasjonen)
+3. Kontroller internettforbindelsen, og trykk på Gjenopprett igjen. Ikke avinstaller appen: da slettes historikken og dine egne materialer
 4. Kontakt support@evdiag.net hvis det vedvarer
 
 ### Numerisk inndata snapper uventet til 0
 
-Med hensikt: når du mister fokus på et numerisk felt (trykker andre steder), hvis det er tomt, negativt eller inneholder ikke-numerisk tekst, snapper det til 0. Forhindrer stille ødelagte beregninger fra utilsiktet slettede inndata. Temperaturinndataen er unntatt (den klemmes i stedet til -40/+200).
+Med hensikt: når du mister fokus på et numerisk felt (trykker andre steder), hvis det er tomt, negativt eller inneholder ikke-numerisk tekst, snapper det til 0. Forhindrer stille ødelagte beregninger fra utilsiktet slettede inndata. Temperaturinndataen er unntatt (den klemmes i stedet til -40/+200). Sensorkoordinater (X, Y, Z) er unntatt: de kan være negative.
 
 ### Trenger mer hjelp
 

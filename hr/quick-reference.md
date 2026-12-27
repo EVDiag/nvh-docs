@@ -22,8 +22,8 @@ Jednostranični pregled. Za pune detalje pogledajte **Korisnički priručnik**.
 | Kartica | Izlaz | Pro polja? |
 |---|---|---|
 | 2-Sensor | Udaljenost duž linije | Ne (potpuno besplatno) |
-| 3-Sensor | X, Y na površini | Da |
-| 3-Sen+ | X, Y s LSQ-om iz 3 para | Da |
+| 3-Sensor | Udaljenosti od A, B i C | Da |
+| 3-Sen+ | Udaljenosti od A, B i C (LSQ: A–B, A–C, B–C) | Da |
 | 4-Sensor | X, Y iz dva para (A–B + C–D) | Da |
 | 4-Sen+ | X, Y iz 4 senzora, bilo koja pozicija | Da |
 | 3D | X, Y, Z iz 4 senzora | Da |
@@ -62,7 +62,7 @@ Postavke → Referentna temperatura, raspon **-40 do +200 °C**.
 - Besplatno: kartica 2-Sensor potpuno funkcionalna, bez ograničenja
 - Pro: Druge kartice dostupne, ali sa **zlatnim katancima na poljima** koji pri dodiru prikazuju paywall
 
-Pro otključava: 3-Sensor do 3D+, prilagođene materijale, sigurnosno kopiranje/vraćanje, PDF izvješća, označavanje fotografija.
+Pro otključava: 3-Sensor do 3D+. Izvješća, sigurnosna kopija, vlastiti materijali i označavanje fotografija besplatni su.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro otključava: 3-Sensor do 3D+, prilagođene materijale, sigurnosno kopiranje/
 
 ## Izvješća i sigurnosno kopiranje
 
-Gumb **Ispiši rezultat** na bilo kojem zaslonu rezultata → PDF sa zaglavljem, ulazima, rezultatom, vizualizacijom, fotografijom (ako je snimljena) i podnožjem s temperaturom (kada je kompenzacija aktivna).
+Gumb **Ispiši rezultat** na bilo kojem zaslonu rezultata → PDF sa zaglavljem, ulazima, rezultatom, vizualizacijom, fotografijom (ako je snimljena) i referentnom temperaturom (ako nije 20 °C).
 
 Prilagodite zaglavlje u Postavke → Zaglavlje izvješća.
 
@@ -91,7 +91,7 @@ Automatsko vraćanje događa se tiho kada se vratite u aplikaciju nakon vanjske 
 
 - **Rezultat izvan raspona?** Provjerite predznak `tEvent` / Prvi senzor / razmak senzora
 - **Pogrešan najbliži materijal?** Referentna temperatura vjerojatno je slučajno postavljena — provjerite postavke
-- **Vraćanje kupnje ne uspijeva?** Provjerite isti račun trgovine; ponovno instalirajte ako problem traje
+- **Vraćanje kupnje ne uspijeva?** Provjerite isti račun trgovine. Provjerite internetsku vezu, a zatim ponovno dodirnite vraćanje kupnje. Nemojte deinstalirati aplikaciju: time se brišu povijest i vlastiti materijali
 - **Polje postavljeno na 0?** Prazni/negativni unosi automatski se postavljaju pri gubitku fokusa — ponovno unesite vrijednost
 - **Nestale tipke step-pera?** Pojavljuju se uz polja s `data-step` — ponovno pokrenite aplikaciju ako nedostaju
 - **Upozorenje o zastarjeloj temperaturi?** Resetira se na 20 pri svakom pokretanju — ponovno postavite za ovu sesiju

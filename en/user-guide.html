@@ -215,11 +215,13 @@
 <li><strong>First sensor</strong>: which sensor heard the event first (A or B)</li>
 </ul>
 <h3 id="step-4-read-the-result">Step 4: Read the result</h3>
-<p>The app shows the source position as a distance from sensor A:
-- Result = 0: source is at sensor A
-- Result = distance: source is at sensor B<br />
-- Result between: source is between them
-- Result outside: source is beyond one of the sensors (toast will warn)</p>
+<p>The app shows the source position as a distance from sensor A:</p>
+<ul>
+<li>Result = 0: source is at sensor A</li>
+<li>Result = distance: source is at sensor B<br /></li>
+<li>Result between: source is between them</li>
+<li>Result outside: source is beyond one of the sensors (toast will warn)</li>
+</ul>
 <p>The result card shows both distances (from A, from B) and indicates which sensor is closer.</p>
 <h3 id="step-5-optional-annotate-a-photo">Step 5 (optional): Annotate a photo</h3>
 <p>Tap <strong>📷 Annotate photo</strong> to take a photo of your setup. The app overlays markers for sensors A, B and the source. Useful for reports.</p>
@@ -231,12 +233,14 @@
 <p>Place three sensors on your structure forming a triangle. Equilateral, right-angle, or scalene — the app handles all geometries.</p>
 <h3 id="enter-the-data">Enter the data</h3>
 <p>In the <strong>Triangle side lengths</strong> section, enter the physical distance for all three sides (A–B, A–C, B–C).</p>
-<p>For each pair (A–B and A–C), enter:
-- <strong>tCal</strong>: calibration time (auto-fills from material)
-- <strong>tEvent</strong>: measured time difference for the noise event
-- <strong>First sensor</strong>: which heard it first</p>
+<p>For each pair (A–B and A–C), enter:</p>
+<ul>
+<li><strong>tCal</strong>: calibration time (auto-fills from material)</li>
+<li><strong>tEvent</strong>: measured time difference for the noise event</li>
+<li><strong>First sensor</strong>: which heard it first</li>
+</ul>
 <h3 id="read-the-result">Read the result</h3>
-<p>The app shows the source position as X, Y coordinates relative to sensor A (sensor A at origin, sensor B on the X-axis). The visualization shows all three sensors and the source location.</p>
+<p>The app shows how far the source is from each sensor (A, B and C), and the map shows where it is. If two positions fit the measurements equally well, the app shows both. Measure with <strong>4-Sen+</strong> to find out which one is right.</p>
 <p><img alt="Triangle result" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Pro+ modes</h2>
@@ -244,9 +248,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Same triangle setup as 3-Sensor, but calibrate AND measure all three pairs (A–B, A–C, B–C). The solver uses all 3 TDOAs in a least-squares fit — more robust to measurement noise and anisotropic materials. Per-pair residuals are reported so you can spot inconsistent measurements.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Place four sensors around the area:
-- <strong>A–B</strong> = horizontal pair (left/right sides)
-- <strong>C–D</strong> = vertical pair (top/bottom sides)</p>
+<p>Place four sensors around the area:</p>
+<ul>
+<li><strong>A–B</strong> = horizontal pair (left/right sides)</li>
+<li><strong>C–D</strong> = vertical pair (top/bottom sides)</li>
+</ul>
 <p>Run the A–B pair first (horizontal), then C–D pair (vertical). The 2D map shows the intersection. Each pair is calibrated separately — useful when material varies across the structure.</p>
 <h3 id="4-sen-advanced-2d">4-Sen+ (Advanced 2D)</h3>
 <p>Four sensors at any positions (not forced rectangular). Pair A with each of B, C, D and calibrate separately. Over-determined least-squares solver averages out per-pair measurement noise and reports per-pair residuals.</p>
@@ -300,7 +306,7 @@
 <li>A toast confirms: <em>"Aluminium applied (6,284 m/s @ 60 °C) — N pair(s) updated"</em></li>
 <li>The "Closest material" hint compares against temperature-adjusted speeds</li>
 <li>Saved history entries record the active temperature</li>
-<li>Reports include a footer line: <em>"Reference temperature: 60 °C, compensation applied"</em></li>
+<li>Reports show the reference temperature if it is not 20 °C</li>
 </ul>
 <h3 id="reset-on-app-launch">Reset on app launch</h3>
 <p>The Reference temperature <strong>always resets to 20 °C</strong> when you launch the app. This prevents stale settings from a past measurement session silently affecting today's work. A small italic note in Settings reminds you of this behavior.</p>
@@ -309,14 +315,14 @@
 <p>Most non-metal materials don't have reliable published temperature coefficients. The app shows a <strong>"ref only"</strong> badge for these — their listed speed is used regardless of the temperature setting. If you need accurate measurements at non-room temperatures for these materials, perform an in-situ calibration and save the result as a custom material.</p>
 <hr />
 <h2 id="photo-annotation">Photo annotation</h2>
-<p>After a successful calculation, tap the <strong>📷 Annotate photo</strong> button to overlay sensor and source markers on a photo of your setup.</p>
+<p>After a successful calculation, tap the <strong>📷 Annotate photo</strong> button to overlay sensor and source markers on a photo of your setup. Photo annotation is available in every mode except 3D and 3D+.</p>
 <p><img alt="Photo annotation" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="flow">Flow</h3>
 <ol>
 <li>Tap <strong>Annotate photo</strong> — the system camera opens</li>
 <li>Take a photo of your sensor placement</li>
 <li>The app loads the photo into the annotation overlay</li>
-<li>Sensor markers (A, B, C, D, E, F as applicable — up to 6 sensors) and the source marker auto-place based on your calculation</li>
+<li>Sensor markers (A, B, C, D) and the source marker auto-place based on your calculation</li>
 <li>Drag any marker to fine-tune positioning. As you adjust, the source position recomputes from the corrected sensor positions</li>
 <li>Tap <strong>Save</strong> to keep, or <strong>Retake</strong> to try again</li>
 </ol>
@@ -334,7 +340,7 @@
 <li>Conclusion text</li>
 <li>Visualization (geometry plot)</li>
 <li>Annotated photo (if you took one)</li>
-<li>Temperature footer line (if compensation was active)</li>
+<li>Reference temperature (if it is not 20 °C)</li>
 <li>Page number and credit line</li>
 </ul>
 <h3 id="output-format">Output format</h3>
@@ -351,7 +357,7 @@
 <p>Settings → <strong>Backup</strong> → tap "Save backup file." The app generates a JSON file and opens your phone's share sheet. Save it to your cloud drive (Google Drive, iCloud, OneDrive), email it to yourself, or transfer it any way you like.</p>
 <h3 id="restore">Restore</h3>
 <p>Settings → <strong>Restore</strong> → pick the backup file from your phone's storage. The app imports custom materials, favorites, history, and settings.</p>
-<p>⚠️ <strong>Restore replaces your current data.</strong> If you have important measurements on the current device, back them up first before restoring from a different backup.</p>
+<p><strong>Restore only adds what is missing.</strong> Everything that is already on this device stays as it is.</p>
 <hr />
 <h2 id="settings">Settings</h2>
 <p>Access via the ⚙ gear icon in the top-right corner. Settings is a modal, not a tab.</p>
@@ -374,7 +380,7 @@
 </tr>
 <tr>
 <td><strong>Theme</strong></td>
-<td>Light, Dark, or Auto (follow system)</td>
+<td>Light or dark: button at the top right, next to ⚙</td>
 </tr>
 <tr>
 <td><strong>Distance unit</strong></td>
@@ -410,23 +416,23 @@
 <li><strong>Pro</strong>: All other tabs have specific input fields locked. The paywall appears when a free user taps a locked field</li>
 </ul>
 <h3 id="whats-locked">What's locked</h3>
-<p>Pro-required fields are scattered across:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- 3D and 3D+ modes
-- Backup and Restore
-- PDF reports
-- Custom materials
-- Photo annotation</p>
-<p>A free user can OPEN any tab and SEE the interface. They just can't enter values into the Pro-locked input fields.</p>
+<p>Pro-required fields are scattered across:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>3D and 3D+ modes</li>
+</ul>
+<p>Reports, backup, own materials and photo annotation are free. A free user can OPEN any tab and SEE the interface. They just can't enter values into the Pro-locked input fields.</p>
 <p><img alt="Pro-locked field" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="the-paywall">The paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>When a free user taps a locked field, the paywall slides in showing:
-- App icon with PRO badge
-- Feature list
-- Unlock button with price ($19.99 default; may vary by region)
-- Promo code redemption (Android only — iOS uses Apple's separate Offer Code flow)
-- Optional promo link to community channels</p>
+<p>When a free user taps a locked field, the paywall slides in showing:</p>
+<ul>
+<li>App icon with PRO badge</li>
+<li>Feature list</li>
+<li>Unlock button with price ($19.99 default; may vary by region)</li>
+<li>Promo code redemption (Android only — iOS uses Apple's separate Offer Code flow)</li>
+<li>Optional promo link to community channels</li>
+</ul>
 <h3 id="purchasing-pro">Purchasing Pro</h3>
 <p>Tap any locked field, or tap <strong>Upgrade to Pro</strong> in Settings. Uses your platform's official payment system (Google Play on Android, Apple App Store on iOS).</p>
 <h3 id="restoring-pro-on-a-new-device">Restoring Pro on a new device</h3>
@@ -446,13 +452,15 @@
 <h2 id="help-tab-and-tutorials">Help tab and tutorials</h2>
 <p>The <strong>Help</strong> tab includes in-app tutorials, best-practice guides, and reference information.</p>
 <p><img alt="Help tab" src="../screenshots/10-help-tab.png" /></p>
-<p>Topics covered:
-- What equipment you need
-- How to place sensors for best accuracy
-- Calibration tips
-- Common measurement scenarios
-- Tips for triangulation and 3D placements
-- Cable routing and signal quality</p>
+<p>Topics covered:</p>
+<ul>
+<li>What equipment you need</li>
+<li>How to place sensors for best accuracy</li>
+<li>Calibration tips</li>
+<li>Common measurement scenarios</li>
+<li>Tips for triangulation and 3D placements</li>
+<li>Cable routing and signal quality</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Troubleshooting</h2>
 <h3 id="calculation-result-is-wrong-or-makes-no-sense">Calculation result is wrong or makes no sense</h3>
@@ -462,10 +470,12 @@
 <li>Verify your distance measurements. Errors of a few mm propagate.</li>
 </ol>
 <h3 id="toast-says-result-outside-range">Toast says "Result outside range"</h3>
-<p>The math says the source is not between your sensors. Possible causes:
-- The source actually is outside the sensor line/plane
-- One of your inputs is wrong
-- The calibration speed is too far off from reality</p>
+<p>The math says the source is not between your sensors. Possible causes:</p>
+<ul>
+<li>The source actually is outside the sensor line/plane</li>
+<li>One of your inputs is wrong</li>
+<li>The calibration speed is too far off from reality</li>
+</ul>
 <h3 id="calc-speed-hint-shows-a-warning-color">Calc-speed hint shows a warning color</h3>
 <p>The implied speed of sound from your inputs is far from any common material (less than 50 m/s or more than 20,000 m/s). Check your inputs — likely a typo in tCal or distance.</p>
 <h3 id="material-picker-shows-different-speeds-than-expected">Material picker shows different speeds than expected</h3>
@@ -480,17 +490,19 @@
 <ol>
 <li>Verify you're signed into the same store account that you used to purchase</li>
 <li>Verify the purchase wasn't refunded or expired</li>
-<li>Try uninstalling and reinstalling the app (purchase is tied to your store account, not the app installation)</li>
+<li>Check your internet connection, then tap Restore again. Do not uninstall the app: that deletes your history and custom materials</li>
 <li>Contact support@evdiag.net if it persists</li>
 </ol>
 <h3 id="numeric-input-snaps-to-0-unexpectedly">Numeric input snaps to 0 unexpectedly</h3>
-<p>By design: when you blur a numeric field (tap elsewhere), if it's empty, negative, or contains non-numeric text, it snaps to 0. Prevents silently broken calculations from accidentally cleared inputs. The temperature input is exempt (it clamps to -40/+200 instead).</p>
+<p>By design: when you blur a numeric field (tap elsewhere), if it's empty, negative, or contains non-numeric text, it snaps to 0. Prevents silently broken calculations from accidentally cleared inputs. The temperature input is exempt (it clamps to -40/+200 instead). Sensor coordinates (X, Y, Z) are different: they can be negative.</p>
 <h3 id="need-more-help">Need more help</h3>
-<p>Contact <code>support@evdiag.net</code> with:
-- Your device model and OS version
-- The app version (Settings → bottom of page)
-- Description of what you tried
-- Screenshots if possible</p>
+<p>Contact <code>support@evdiag.net</code> with:</p>
+<ul>
+<li>Your device model and OS version</li>
+<li>The app version (Settings → bottom of page)</li>
+<li>Description of what you tried</li>
+<li>Screenshots if possible</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator is developed by EVDiag. Visit https://evdiag.net for updates and resources.</em></p>
 

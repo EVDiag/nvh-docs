@@ -145,7 +145,7 @@ Cho mỗi cặp (A–B và A–C), nhập:
 
 ### Đọc kết quả
 
-Ứng dụng hiển thị vị trí nguồn là tọa độ X, Y so với cảm biến A (cảm biến A tại gốc, cảm biến B trên trục X). Hình ảnh hiển thị tất cả ba cảm biến và vị trí nguồn.
+Ứng dụng cho biết nguồn cách mỗi cảm biến (A, B và C) bao xa, và bản đồ cho biết nguồn ở đâu. Nếu hai vị trí khớp với các phép đo tốt như nhau, ứng dụng hiển thị cả hai. Hãy đo bằng **4-Sen+** để biết vị trí nào đúng.
 
 ![Kết quả tam giác](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Mở Cài đặt (biểu tượng ⚙) → Nhiệt độ tham chiếu. Nhập nh
 - Một toast xác nhận: *"Nhôm đã áp dụng (6.284 m/s @ 60 °C) — đã cập nhật N cặp"*
 - Gợi ý "Vật liệu gần nhất" so sánh với tốc độ điều chỉnh theo nhiệt độ
 - Các mục lịch sử đã lưu ghi lại nhiệt độ hoạt động
-- Báo cáo bao gồm một dòng chân trang: *"Nhiệt độ tham chiếu: 60 °C, đã áp dụng bù"*
+- Báo cáo hiển thị nhiệt độ tham chiếu nếu không phải 20 °C
 
 ### Đặt lại khi khởi động ứng dụng
 
@@ -263,7 +263,7 @@ Hầu hết các vật liệu phi kim không có hệ số nhiệt độ đáng 
 
 ## Chú thích ảnh {#photo-annotation}
 
-Sau khi tính toán thành công, chạm vào nút **📷 Chú thích ảnh** để phủ các điểm đánh dấu cảm biến và nguồn trên một ảnh thiết lập của bạn.
+Sau khi tính toán thành công, chạm vào nút **📷 Chú thích ảnh** để phủ các điểm đánh dấu cảm biến và nguồn trên một ảnh thiết lập của bạn. Chú thích ảnh có ở mọi chế độ trừ 3D và 3D+.
 
 ![Chú thích ảnh](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Sau khi tính toán thành công, chạm vào nút **📷 Chú thích ảnh** đ
 1. Chạm vào **Chú thích ảnh** — máy ảnh hệ thống mở ra
 2. Chụp ảnh vị trí cảm biến của bạn
 3. Ứng dụng tải ảnh vào lớp chú thích
-4. Các điểm đánh dấu cảm biến (A, B, C, D, E, F khi áp dụng — tối đa 6 cảm biến) và điểm đánh dấu nguồn tự động được đặt dựa trên tính toán của bạn
+4. Các điểm đánh dấu cảm biến (A, B, C, D) và điểm đánh dấu nguồn tự động được đặt dựa trên tính toán của bạn
 5. Kéo bất kỳ điểm đánh dấu nào để tinh chỉnh vị trí. Khi bạn điều chỉnh, vị trí nguồn được tính lại từ các vị trí cảm biến đã sửa
 6. Chạm vào **Lưu** để giữ, hoặc **Chụp lại** để thử lại
 
@@ -295,7 +295,7 @@ Chạm vào nút **In kết quả** trên bất kỳ màn hình kết quả nào
 - Văn bản kết luận
 - Hình ảnh (biểu đồ hình học)
 - Ảnh có chú thích (nếu bạn đã chụp)
-- Dòng chân trang nhiệt độ (nếu bù đang hoạt động)
+- Nhiệt độ tham chiếu (nếu không phải 20 °C)
 - Số trang và dòng tín dụng
 
 ### Định dạng đầu ra
@@ -321,7 +321,7 @@ Cài đặt → **Sao lưu** → chạm "Lưu tệp sao lưu". Ứng dụng tạ
 
 Cài đặt → **Khôi phục** → chọn tệp sao lưu từ bộ nhớ điện thoại của bạn. Ứng dụng nhập vật liệu tùy chỉnh, yêu thích, lịch sử và cài đặt.
 
-⚠️ **Khôi phục thay thế dữ liệu hiện tại của bạn.** Nếu bạn có các phép đo quan trọng trên thiết bị hiện tại, hãy sao lưu chúng trước khi khôi phục từ một bản sao lưu khác.
+**Khôi phục chỉ thêm những gì còn thiếu.** Mọi thứ đã có trên thiết bị này được giữ nguyên.
 
 ---
 
@@ -335,7 +335,7 @@ Truy cập qua biểu tượng bánh răng ⚙ ở góc trên bên phải. Cài 
 |---|---|
 | **Nâng cấp lên Pro** | Mua hoặc tìm hiểu về các tính năng Pro ($19,99) |
 | **Ngôn ngữ** | Ngôn ngữ hiển thị ứng dụng (hỗ trợ 30) |
-| **Chủ đề** | Sáng, Tối, hoặc Tự động (theo hệ thống) |
+| **Chủ đề** | Sáng hoặc tối: nút ở góc trên bên phải, cạnh ⚙ |
 | **Đơn vị khoảng cách** | cm hoặc inch |
 | **Nhiệt độ tham chiếu** | Nhiệt độ hoạt động cho bù, -40 đến +200 °C |
 | **Tiêu đề báo cáo** | Văn bản tùy chỉnh ở đầu báo cáo được tạo |
@@ -357,12 +357,8 @@ NVH Source Locator sử dụng **mô hình freemium khóa theo tính năng**:
 Các trường yêu cầu Pro được phân tán trên:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Chế độ 3D và 3D+
-- Sao lưu và Khôi phục
-- Báo cáo PDF
-- Vật liệu tùy chỉnh
-- Chú thích ảnh
 
-Người dùng miễn phí có thể MỞ bất kỳ tab nào và XEM giao diện. Họ chỉ không thể nhập giá trị vào các trường nhập bị khóa Pro.
+Báo cáo, sao lưu, vật liệu tùy chỉnh và chú thích ảnh đều miễn phí. Người dùng miễn phí có thể MỞ bất kỳ tab nào và XEM giao diện. Họ chỉ không thể nhập giá trị vào các trường nhập bị khóa Pro.
 
 ![Trường bị khóa Pro](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Các điểm đánh dấu được đặt tự động dựa trên hình học �
 
 1. Xác minh bạn đã đăng nhập vào cùng tài khoản cửa hàng mà bạn đã sử dụng để mua
 2. Xác minh việc mua không được hoàn lại hoặc đã hết hạn
-3. Thử gỡ cài đặt và cài đặt lại ứng dụng (việc mua được liên kết với tài khoản cửa hàng của bạn, không phải cài đặt ứng dụng)
+3. Kiểm tra kết nối Internet, rồi nhấn Khôi phục lần nữa. Đừng gỡ cài đặt ứng dụng: việc đó xóa lịch sử và vật liệu tùy chỉnh của bạn
 4. Liên hệ support@evdiag.net nếu tiếp tục
 
 ### Đầu vào số nhảy về 0 bất ngờ
 
-Theo thiết kế: khi bạn rời khỏi trường số (chạm vào nơi khác), nếu nó trống, âm, hoặc chứa văn bản không phải số, nó nhảy về 0. Ngăn chặn các phép tính bị hỏng âm thầm từ các đầu vào bị xóa ngẫu nhiên. Đầu vào nhiệt độ được miễn (thay vào đó giới hạn ở -40/+200).
+Theo thiết kế: khi bạn rời khỏi trường số (chạm vào nơi khác), nếu nó trống, âm, hoặc chứa văn bản không phải số, nó nhảy về 0. Ngăn chặn các phép tính bị hỏng âm thầm từ các đầu vào bị xóa ngẫu nhiên. Đầu vào nhiệt độ được miễn (thay vào đó giới hạn ở -40/+200). Tọa độ cảm biến (X, Y, Z) là ngoại lệ: chúng có thể là số âm.
 
 ### Cần thêm trợ giúp
 

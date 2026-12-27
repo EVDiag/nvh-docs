@@ -32,6 +32,13 @@ const CONTROL_CHARS = /[\u0000-\u001F\u007F]/g;
 const clean = (v, max) =>
   typeof v === 'string' ? v.replace(CONTROL_CHARS, '').trim().slice(0, max) : '';
 
+// The message is the one field that may hold line breaks and tabs. It goes into
+// the mail body only, never into a header.
+const cleanMessage = (v, max) =>
+  typeof v === 'string'
+    ? v.replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000B-\u001F\u007F]/g, '').trim().slice(0, max)
+    : '';
+
 // Deliberately permissive: rejecting unusual but valid addresses annoys real
 // people, and a wrong address only costs us an undeliverable reply.
 const emailLooksReal = e => /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(e) && e.length <= MAX.email;
@@ -79,7 +86,7 @@ export async function onRequestPost({ request, env }) {
   const email = clean(body.email, MAX.email);
   const rawTopic = clean(body.topic, MAX.topic);
   const topic = TOPICS.has(rawTopic) ? rawTopic : 'Something else';
-  const message = clean(body.message, MAX.message);
+  const message = cleanMessage(body.message, MAX.message);
 
   // Optional, and worth having: which page they came from tells us which
   // language the manual was in when they hit the problem.

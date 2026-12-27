@@ -32,7 +32,9 @@ porting to the other.
 | Path | What it is |
 |---|---|
 | `functions/api/contact.js` | the function. Reads the form, sends it through Resend |
-| `_routes.json` | tells Cloudflare only `/api/*` needs the function. Every other request is served as a plain file, which is faster and cheaper |
+| `_routes.json` | tells Cloudflare which addresses need a function: `/api/*`, and the files of this repository that are not part of the website. Every other request is served as a plain file, which is faster and cheaper |
+| `functions/_middleware.js` | answers those repository files with "not found". Add a new non-website file to `_routes.json` |
+| `404.html` | shown for any address that does not exist. Without it Cloudflare shows the start page instead |
 | `support/index.html` | the support page: form plus FAQ |
 | `support.js` | the form's behaviour. Posts JSON to `/api/contact` |
 | `style.css` | gained a `.contact` block at the end. Nothing else in it changed |

@@ -218,11 +218,13 @@
 <li><strong>Prvi senzor</strong>: koji senzor je prvi čuo događaj (A ili B)</li>
 </ul>
 <h3 id="korak-4-procitajte-rezultat">Korak 4: Pročitajte rezultat</h3>
-<p>Aplikacija prikazuje položaj izvora kao udaljenost od senzora A:
-- Rezultat = 0: izvor je kod senzora A
-- Rezultat = udaljenost: izvor je kod senzora B
-- Rezultat između: izvor je između njih
-- Rezultat izvana: izvor je iza jednog od senzora (toast će upozoriti)</p>
+<p>Aplikacija prikazuje položaj izvora kao udaljenost od senzora A:</p>
+<ul>
+<li>Rezultat = 0: izvor je kod senzora A</li>
+<li>Rezultat = udaljenost: izvor je kod senzora B</li>
+<li>Rezultat između: izvor je između njih</li>
+<li>Rezultat izvana: izvor je iza jednog od senzora (toast će upozoriti)</li>
+</ul>
 <p>Kartica rezultata prikazuje obje udaljenosti (od A, od B) i pokazuje koji senzor je bliži.</p>
 <h3 id="korak-5-neobavezno-oznacite-fotografiju">Korak 5 (neobavezno): Označite fotografiju</h3>
 <p>Dodirnite <strong>📷 Označi fotografiju</strong> kako biste fotografirali svoju postavku. Aplikacija postavlja oznake za senzore A, B i izvor. Korisno za izvješća.</p>
@@ -234,12 +236,14 @@
 <p>Postavite tri senzora na svoju strukturu tvoreći trokut. Jednakostranični, pravokutni ili raznostranični — aplikacija obrađuje sve geometrije.</p>
 <h3 id="unesite-podatke">Unesite podatke</h3>
 <p>U sekciji <strong>Duljine stranica trokuta</strong> unesite fizičku udaljenost za sve tri stranice (A–B, A–C, B–C).</p>
-<p>Za svaki par (A–B i A–C) unesite:
-- <strong>tCal</strong>: vrijeme kalibracije (automatski se popunjava iz materijala)
-- <strong>tEvent</strong>: izmjerena vremenska razlika za događaj buke
-- <strong>Prvi senzor</strong>: koji je prvi čuo</p>
+<p>Za svaki par (A–B i A–C) unesite:</p>
+<ul>
+<li><strong>tCal</strong>: vrijeme kalibracije (automatski se popunjava iz materijala)</li>
+<li><strong>tEvent</strong>: izmjerena vremenska razlika za događaj buke</li>
+<li><strong>Prvi senzor</strong>: koji je prvi čuo</li>
+</ul>
 <h3 id="procitajte-rezultat">Pročitajte rezultat</h3>
-<p>Aplikacija prikazuje položaj izvora kao koordinate X, Y u odnosu na senzor A (senzor A u ishodištu, senzor B na X osi). Vizualizacija prikazuje sva tri senzora i lokaciju izvora.</p>
+<p>Aplikacija prikazuje koliko je izvor udaljen od svakog senzora (A, B i C), a karta prikazuje gdje se nalazi. Ako mjerenjima jednako dobro odgovaraju dva položaja, aplikacija prikazuje oba. Izmjerite u načinu <strong>4-Sen+</strong> kako biste saznali koji je točan.</p>
 <p><img alt="Rezultat trokuta" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Pro+ načini</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Ista postavka trokuta kao 3-Sensor, ali kalibrirajte I mjerite sva tri para (A–B, A–C, B–C). Rješavač koristi sva 3 TDOA u prilagodbi najmanjih kvadrata — robustnije na mjernu buku i anizotropne materijale. Reziduali po paru se prijavljuju kako biste mogli uočiti nedosljedna mjerenja.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Postavite četiri senzora oko područja:
-- <strong>A–B</strong> = horizontalni par (lijeve/desne strane)
-- <strong>C–D</strong> = vertikalni par (gornja/donja strane)</p>
+<p>Postavite četiri senzora oko područja:</p>
+<ul>
+<li><strong>A–B</strong> = horizontalni par (lijeve/desne strane)</li>
+<li><strong>C–D</strong> = vertikalni par (gornja/donja strane)</li>
+</ul>
 <p>Najprije pokrenite par A–B (horizontalni), zatim par C–D (vertikalni). 2D karta prikazuje sjecište. Svaki par se kalibrira odvojeno — korisno kada materijal varira preko strukture.</p>
 <h3 id="4-sen-napredni-2d">4-Sen+ (Napredni 2D)</h3>
 <p>Četiri senzora u bilo kojem položaju (nije forsirana pravokutnost). Uparite A sa svakim od B, C, D i kalibrirajte odvojeno. Preodređeni rješavač najmanjih kvadrata uprosječuje mjernu buku po paru i prijavljuje rezidualne vrijednosti po paru.</p>
@@ -303,7 +309,7 @@
 <li>Toast potvrđuje: <em>„Aluminij primijenjen (6.284 m/s @ 60 °C) — ažurirano N par(ova)"</em></li>
 <li>Savjet „Najbliži materijal" uspoređuje s brzinama prilagođenim temperaturi</li>
 <li>Spremljeni unosi povijesti bilježe aktivnu temperaturu</li>
-<li>Izvješća uključuju liniju podnožja: <em>„Referentna temperatura: 60 °C, primijenjena kompenzacija"</em></li>
+<li>Izvješća navode referentnu temperaturu ako nije 20 °C</li>
 </ul>
 <h3 id="resetiranje-pri-pokretanju-aplikacije">Resetiranje pri pokretanju aplikacije</h3>
 <p>Referentna temperatura <strong>uvijek se resetira na 20 °C</strong> kada pokrenete aplikaciju. To sprječava da zastarjele postavke iz prošle sesije mjerenja tiho utječu na današnji rad. Mala kurzivna napomena u Postavkama vas podsjeća na ovo ponašanje.</p>
@@ -312,14 +318,14 @@
 <p>Većina nemetalnih materijala nema pouzdane objavljene temperaturne koeficijente. Aplikacija za njih prikazuje značku <strong>„ref only"</strong> — njihova navedena brzina koristi se bez obzira na postavku temperature. Ako trebate točna mjerenja na ne-sobnim temperaturama za ove materijale, izvršite in-situ kalibraciju i spremite rezultat kao prilagođeni materijal.</p>
 <hr />
 <h2 id="photo-annotation">Označavanje fotografije</h2>
-<p>Nakon uspješnog izračuna, dodirnite gumb <strong>📷 Označi fotografiju</strong> kako biste postavili oznake senzora i izvora na fotografiju svoje postavke.</p>
+<p>Nakon uspješnog izračuna, dodirnite gumb <strong>📷 Označi fotografiju</strong> kako biste postavili oznake senzora i izvora na fotografiju svoje postavke. Označavanje fotografija dostupno je u svim načinima osim 3D i 3D+.</p>
 <p><img alt="Označavanje fotografije" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="tijek">Tijek</h3>
 <ol>
 <li>Dodirnite <strong>Označi fotografiju</strong> — otvara se sistemska kamera</li>
 <li>Snimite fotografiju postavljanja senzora</li>
 <li>Aplikacija učitava fotografiju u sloj označavanja</li>
-<li>Oznake senzora (A, B, C, D, E, F prema potrebi — do 6 senzora) i oznaka izvora automatski se postavljaju na temelju vašeg izračuna</li>
+<li>Oznake senzora (A, B, C, D) i oznaka izvora automatski se postavljaju na temelju vašeg izračuna</li>
 <li>Povucite bilo koju oznaku za fino podešavanje položaja. Kako podešavate, položaj izvora se ponovno izračunava iz ispravljenih položaja senzora</li>
 <li>Dodirnite <strong>Spremi</strong> za zadržavanje ili <strong>Snimi ponovno</strong> za novi pokušaj</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Tekst zaključka</li>
 <li>Vizualizacija (geometrijski grafikon)</li>
 <li>Označena fotografija (ako ste je snimili)</li>
-<li>Linija podnožja s temperaturom (ako je kompenzacija bila aktivna)</li>
+<li>Referentna temperatura (ako nije 20 °C)</li>
 <li>Broj stranice i linija zahvale</li>
 </ul>
 <h3 id="format-izlaza">Format izlaza</h3>
@@ -354,7 +360,7 @@
 <p>Postavke → <strong>Sigurnosna kopija</strong> → dodirnite „Spremi datoteku sigurnosne kopije". Aplikacija generira JSON datoteku i otvara list za dijeljenje na vašem telefonu. Spremite je u svoj oblačni pogon (Google Drive, iCloud, OneDrive), pošaljite e-poštom sebi ili prenesite na bilo koji način.</p>
 <h3 id="vracanje">Vraćanje</h3>
 <p>Postavke → <strong>Vraćanje</strong> → odaberite datoteku sigurnosne kopije iz pohrane vašeg telefona. Aplikacija uvozi prilagođene materijale, favorite, povijest i postavke.</p>
-<p>⚠️ <strong>Vraćanje zamjenjuje vaše trenutne podatke.</strong> Ako imate važna mjerenja na trenutnom uređaju, prvo ih sigurnosno kopirajte prije vraćanja iz druge sigurnosne kopije.</p>
+<p><strong>Vraćanje samo dodaje ono što nedostaje.</strong> Sve što je već na ovom uređaju ostaje nepromijenjeno.</p>
 <hr />
 <h2 id="settings">Postavke</h2>
 <p>Pristup putem ikone zupčanika ⚙ u gornjem desnom kutu. Postavke su modalni prozor, nisu kartica.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Tema</strong></td>
-<td>Svjetla, Tamna ili Auto (slijedi sustav)</td>
+<td>Svijetla ili tamna: gumb gore desno, pokraj ⚙</td>
 </tr>
 <tr>
 <td><strong>Mjerna jedinica udaljenosti</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Sve druge kartice imaju određena polja za unos zaključana. Paywall se pojavljuje kada besplatni korisnik dodirne zaključano polje</li>
 </ul>
 <h3 id="sto-je-zakljucano">Što je zaključano</h3>
-<p>Polja koja zahtijevaju Pro raspoređena su u:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- 3D i 3D+ načine
-- Sigurnosnu kopiju i Vraćanje
-- PDF izvješća
-- Prilagođene materijale
-- Označavanje fotografije</p>
-<p>Besplatni korisnik može OTVORITI bilo koju karticu i VIDJETI sučelje. Jednostavno ne može unijeti vrijednosti u Pro-zaključana polja za unos.</p>
+<p>Polja koja zahtijevaju Pro raspoređena su u:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>3D i 3D+ načine</li>
+</ul>
+<p>Izvješća, sigurnosna kopija, vlastiti materijali i označavanje fotografija besplatni su. Besplatni korisnik može OTVORITI bilo koju karticu i VIDJETI sučelje. Jednostavno ne može unijeti vrijednosti u Pro-zaključana polja za unos.</p>
 <p><img alt="Pro-zaključano polje" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall">Paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Kada besplatni korisnik dodirne zaključano polje, paywall klizi prikazujući:
-- Ikonu aplikacije s PRO značkom
-- Popis značajki
-- Gumb za otključavanje s cijenom ($19,99 zadano; može varirati po regiji)
-- Iskorištavanje promo koda (samo Android — iOS koristi Appleov zasebni proces Offer Code)
-- Neobavezni promotivni link za kanale zajednice</p>
+<p>Kada besplatni korisnik dodirne zaključano polje, paywall klizi prikazujući:</p>
+<ul>
+<li>Ikonu aplikacije s PRO značkom</li>
+<li>Popis značajki</li>
+<li>Gumb za otključavanje s cijenom ($19,99 zadano; može varirati po regiji)</li>
+<li>Iskorištavanje promo koda (samo Android — iOS koristi Appleov zasebni proces Offer Code)</li>
+<li>Neobavezni promotivni link za kanale zajednice</li>
+</ul>
 <h3 id="kupnja-pro">Kupnja Pro</h3>
 <p>Dodirnite bilo koje zaključano polje ili dodirnite <strong>Nadogradnja na Pro</strong> u Postavkama. Koristi službeni sustav plaćanja vaše platforme (Google Play na Androidu, Apple App Store na iOS).</p>
 <h3 id="vracanje-pro-na-novom-ureaju">Vraćanje Pro na novom uređaju</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Kartica Help i tutorijali</h2>
 <p>Kartica <strong>Help</strong> uključuje tutorijale u aplikaciji, vodiče najboljih praksi i referentne informacije.</p>
 <p><img alt="Kartica Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Pokrivene teme:
-- Koju opremu trebate
-- Kako postaviti senzore za najbolju točnost
-- Savjeti za kalibraciju
-- Uobičajeni scenariji mjerenja
-- Savjeti za triangulaciju i 3D postavljanja
-- Vođenje kabela i kvaliteta signala</p>
+<p>Pokrivene teme:</p>
+<ul>
+<li>Koju opremu trebate</li>
+<li>Kako postaviti senzore za najbolju točnost</li>
+<li>Savjeti za kalibraciju</li>
+<li>Uobičajeni scenariji mjerenja</li>
+<li>Savjeti za triangulaciju i 3D postavljanja</li>
+<li>Vođenje kabela i kvaliteta signala</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Rješavanje problema</h2>
 <h3 id="rezultat-izracuna-je-pogresan-ili-nema-smisla">Rezultat izračuna je pogrešan ili nema smisla</h3>
@@ -465,10 +473,12 @@
 <li>Provjerite svoja mjerenja udaljenosti. Pogreške od nekoliko mm se šire.</li>
 </ol>
 <h3 id="toast-kaze-rezultat-izvan-raspona">Toast kaže „Rezultat izvan raspona"</h3>
-<p>Matematika kaže da izvor nije između vaših senzora. Mogući uzroci:
-- Izvor je zapravo izvan linije/ravnine senzora
-- Jedan od vaših ulaza je pogrešan
-- Brzina kalibracije previše je daleko od stvarnosti</p>
+<p>Matematika kaže da izvor nije između vaših senzora. Mogući uzroci:</p>
+<ul>
+<li>Izvor je zapravo izvan linije/ravnine senzora</li>
+<li>Jedan od vaših ulaza je pogrešan</li>
+<li>Brzina kalibracije previše je daleko od stvarnosti</li>
+</ul>
 <h3 id="savjet-za-izracunatu-brzinu-prikazuje-boju-upozorenja">Savjet za izračunatu brzinu prikazuje boju upozorenja</h3>
 <p>Implicirana brzina zvuka iz vaših ulaza daleko je od bilo kojeg uobičajenog materijala (manje od 50 m/s ili više od 20 000 m/s). Provjerite svoje ulaze — vjerojatno tipfeler u tCal ili udaljenosti.</p>
 <h3 id="izbornik-materials-prikazuje-razlicite-brzine-od-ocekivanih">Izbornik Materials prikazuje različite brzine od očekivanih</h3>
@@ -483,17 +493,19 @@
 <ol>
 <li>Provjerite jeste li prijavljeni na isti račun trgovine koji ste koristili za kupnju</li>
 <li>Provjerite da kupnja nije vraćena ili istekla</li>
-<li>Pokušajte deinstalirati i ponovno instalirati aplikaciju (kupnja je vezana uz vaš račun trgovine, a ne uz instalaciju aplikacije)</li>
+<li>Provjerite internetsku vezu, a zatim ponovno dodirnite vraćanje kupnje. Nemojte deinstalirati aplikaciju: time se brišu povijest i vlastiti materijali</li>
 <li>Kontaktirajte support@evdiag.net ako problem traje</li>
 </ol>
 <h3 id="numericki-unos-neocekivano-se-postavlja-na-0">Numerički unos neočekivano se postavlja na 0</h3>
-<p>Po dizajnu: kada izađete iz numeričkog polja (dodirnete drugdje), ako je prazno, negativno ili sadrži ne-numerički tekst, postavlja se na 0. Sprječava tiho slomljene izračune iz slučajno obrisanih unosa. Unos temperature je izuzet (umjesto toga ograničava se na -40/+200).</p>
+<p>Po dizajnu: kada izađete iz numeričkog polja (dodirnete drugdje), ako je prazno, negativno ili sadrži ne-numerički tekst, postavlja se na 0. Sprječava tiho slomljene izračune iz slučajno obrisanih unosa. Unos temperature je izuzet (umjesto toga ograničava se na -40/+200). Koordinate senzora (X, Y, Z) su iznimka: mogu biti negativne.</p>
 <h3 id="trebam-vise-pomoci">Trebam više pomoći</h3>
-<p>Kontaktirajte <code>support@evdiag.net</code> s:
-- Modelom uređaja i verzijom OS-a
-- Verzijom aplikacije (Postavke → dno stranice)
-- Opisom onoga što ste pokušali
-- Snimkama zaslona ako je moguće</p>
+<p>Kontaktirajte <code>support@evdiag.net</code> s:</p>
+<ul>
+<li>Modelom uređaja i verzijom OS-a</li>
+<li>Verzijom aplikacije (Postavke → dno stranice)</li>
+<li>Opisom onoga što ste pokušali</li>
+<li>Snimkama zaslona ako je moguće</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator razvija EVDiag. Posjetite https://evdiag.net za ažuriranja i resurse.</em></p>
 

@@ -145,7 +145,7 @@ Para cada par (A–B e A–C), insira:
 
 ### Ler o resultado
 
-O aplicativo mostra a posição da fonte como coordenadas X, Y relativas ao sensor A (sensor A na origem, sensor B no eixo X). A visualização mostra os três sensores e a localização da fonte.
+O aplicativo mostra a que distância a fonte está de cada sensor (A, B e C), e o mapa mostra onde ela está. Se duas posições combinarem igualmente bem com as medições, o aplicativo mostra ambas. Meça com **4-Sen+** para descobrir qual é a correta.
 
 ![Resultado do triângulo](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Abra Configurações (ícone ⚙) → Temperatura de referência. Insira a tempe
 - Um toast confirma: *"Alumínio aplicado (6.284 m/s @ 60 °C) — N par(es) atualizado(s)"*
 - A dica "Material mais próximo" compara com velocidades ajustadas por temperatura
 - Entradas do histórico salvas registram a temperatura ativa
-- Relatórios incluem uma linha de rodapé: *"Temperatura de referência: 60 °C, compensação aplicada"*
+- Os relatórios mostram a temperatura de referência se ela não for 20 °C
 
 ### Redefinir ao iniciar o aplicativo
 
@@ -263,7 +263,7 @@ A maioria dos materiais não metálicos não tem coeficientes de temperatura pub
 
 ## Anotação de fotos {#photo-annotation}
 
-Após um cálculo bem-sucedido, toque no botão **📷 Anotar foto** para sobrepor marcadores de sensor e fonte em uma foto da sua configuração.
+Após um cálculo bem-sucedido, toque no botão **📷 Anotar foto** para sobrepor marcadores de sensor e fonte em uma foto da sua configuração. A anotação de fotos está disponível em todos os modos, exceto 3D e 3D+.
 
 ![Anotação de foto](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Após um cálculo bem-sucedido, toque no botão **📷 Anotar foto** para sobrep
 1. Toque em **Anotar foto** — a câmera do sistema é aberta
 2. Tire uma foto da colocação dos seus sensores
 3. O aplicativo carrega a foto na sobreposição de anotação
-4. Marcadores de sensor (A, B, C, D, E, F conforme aplicável — até 6 sensores) e o marcador de fonte são posicionados automaticamente com base em seu cálculo
+4. Marcadores de sensor (A, B, C, D) e o marcador de fonte são posicionados automaticamente com base em seu cálculo
 5. Arraste qualquer marcador para ajustar a posição. Conforme você ajusta, a posição da fonte é recalculada a partir das posições corrigidas dos sensores
 6. Toque em **Salvar** para manter, ou **Refazer** para tentar novamente
 
@@ -295,7 +295,7 @@ Toque no botão **Imprimir resultado** em qualquer tela de resultados para gerar
 - Texto de conclusão
 - Visualização (gráfico de geometria)
 - Foto anotada (se você tirou uma)
-- Linha de rodapé de temperatura (se a compensação estava ativa)
+- Temperatura de referência (se não for 20 °C)
 - Número de página e linha de crédito
 
 ### Formato de saída
@@ -321,7 +321,7 @@ Configurações → **Backup** → toque em "Salvar arquivo de backup". O aplica
 
 Configurações → **Restaurar** → escolha o arquivo de backup do armazenamento do seu telefone. O aplicativo importa materiais personalizados, favoritos, histórico e configurações.
 
-⚠️ **A restauração substitui seus dados atuais.** Se você tiver medições importantes no dispositivo atual, faça backup delas primeiro antes de restaurar de um backup diferente.
+**A restauração só adiciona o que falta.** Tudo o que já está neste dispositivo permanece como está.
 
 ---
 
@@ -335,7 +335,7 @@ Acesso através do ícone de engrenagem ⚙ no canto superior direito. Configura
 |---|---|
 | **Atualizar para Pro** | Comprar ou aprender sobre os recursos Pro ($19,99) |
 | **Idioma** | Idioma de exibição do aplicativo (30 suportados) |
-| **Tema** | Claro, Escuro ou Auto (seguir o sistema) |
+| **Tema** | Claro ou escuro: botão no canto superior direito, ao lado de ⚙ |
 | **Unidade de distância** | cm ou polegadas |
 | **Temperatura de referência** | Temperatura ativa para compensação, -40 a +200 °C |
 | **Cabeçalho do relatório** | Texto personalizado no topo dos relatórios gerados |
@@ -357,12 +357,8 @@ NVH Source Locator usa um **modelo freemium com bloqueio por recurso**:
 Campos exigidos por Pro estão espalhados por:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Modos 3D e 3D+
-- Backup e Restaurar
-- Relatórios PDF
-- Materiais personalizados
-- Anotação de fotos
 
-Um usuário gratuito pode ABRIR qualquer aba e VER a interface. Ele simplesmente não pode inserir valores nos campos de entrada bloqueados por Pro.
+Relatórios, backup, materiais próprios e anotação de fotos são gratuitos. Um usuário gratuito pode ABRIR qualquer aba e VER a interface. Ele simplesmente não pode inserir valores nos campos de entrada bloqueados por Pro.
 
 ![Campo bloqueado por Pro](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Certifique-se de que está usando um arquivo de backup gerado pela mesma versão
 
 1. Verifique se você está conectado à mesma conta da loja que usou para comprar
 2. Verifique se a compra não foi reembolsada ou expirou
-3. Tente desinstalar e reinstalar o aplicativo (a compra está vinculada à sua conta da loja, não à instalação do aplicativo)
+3. Verifique sua conexão com a internet e toque em Restaurar novamente. Não desinstale o aplicativo: isso apaga seu histórico e seus materiais personalizados
 4. Contate support@evdiag.net se persistir
 
 ### Entrada numérica salta para 0 inesperadamente
 
-Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200).
+Por design: quando você desfoca um campo numérico (toca em outro lugar), se ele estiver vazio, negativo ou contiver texto não numérico, ele salta para 0. Evita cálculos silenciosamente quebrados de entradas acidentalmente limpas. A entrada de temperatura está isenta (em vez disso, ela limita a -40/+200). As coordenadas dos sensores (X, Y, Z) são exceção: podem ser negativas.
 
 ### Precisa de mais ajuda
 

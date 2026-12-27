@@ -22,8 +22,8 @@ Eine einseitige Zusammenfassung. Vollständige Details siehe **Benutzerhandbuch*
 | Registerkarte | Ergebnis | Pro-Felder? |
 |---|---|---|
 | 2-Sensor | Abstand entlang einer Linie | Nein (vollständig kostenlos) |
-| 3-Sensor | X, Y auf einer Fläche | Ja |
-| 3-Sen+ | X, Y mit LSQ über 3 Paare | Ja |
+| 3-Sensor | Abstände von A, B und C | Ja |
+| 3-Sen+ | Abstände von A, B und C (LSQ: A–B, A–C, B–C) | Ja |
 | 4-Sensor | X, Y aus zwei Paaren (A–B + C–D) | Ja |
 | 4-Sen+ | X, Y aus 4 Sensoren, beliebige Position | Ja |
 | 3D | X, Y, Z aus 4 Sensoren | Ja |
@@ -62,7 +62,7 @@ Einstellungen → Referenztemperatur, Bereich **-40 bis +200 °C**.
 - Kostenlos: 2-Sensor-Registerkarte voll funktionsfähig, ohne Einschränkungen
 - Pro: Andere Registerkarten zugänglich, aber mit **Feldern mit goldenem Schloss**, die beim Tippen die Paywall anzeigen
 
-Pro schaltet frei: 3-Sensor bis 3D+, benutzerdefinierte Materialien, Backup/Wiederherstellung, PDF-Berichte, Fotoannotation.
+Pro schaltet frei: 3-Sensor bis 3D+. Berichte, Backup, eigene Materialien und Fotoannotation sind kostenlos.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro schaltet frei: 3-Sensor bis 3D+, benutzerdefinierte Materialien, Backup/Wied
 
 ## Berichte & Backup
 
-Die **Ergebnis drucken**-Schaltfläche auf einem beliebigen Ergebnisbildschirm → PDF mit Kopfzeile, Eingaben, Ergebnis, Visualisierung, Foto (falls aufgenommen) und Temperatur-Fußzeile (wenn Kompensation aktiv).
+Die **Ergebnis drucken**-Schaltfläche auf einem beliebigen Ergebnisbildschirm → PDF mit Kopfzeile, Eingaben, Ergebnis, Visualisierung, Foto (falls aufgenommen) und Referenztemperatur (wenn sie nicht 20 °C beträgt).
 
 Kopfzeile anpassen unter Einstellungen → Berichtskopfzeile.
 
@@ -91,7 +91,7 @@ Auto-Wiederherstellung erfolgt im Hintergrund, wenn Sie nach dem externen Einlö
 
 - **Ergebnis außerhalb des Bereichs?** Vorzeichen von `tEvent` / Ersten Sensor / Sensorabstand überprüfen
 - **Falsches nächstgelegenes Material?** Referenztemperatur wahrscheinlich versehentlich gesetzt — Einstellungen überprüfen
-- **Kauf wiederherstellen schlägt fehl?** Selbes Store-Konto bestätigen; bei anhaltenden Problemen neu installieren
+- **Kauf wiederherstellen schlägt fehl?** Selbes Store-Konto bestätigen. Prüfen Sie Ihre Internetverbindung und tippen Sie erneut auf Wiederherstellen. Deinstallieren Sie die App nicht: Dabei gehen Ihr Verlauf und Ihre eigenen Materialien verloren
 - **Feld auf 0 zurückgesetzt?** Leere/negative Eingaben werden beim Verlassen automatisch auf 0 gesetzt — Wert erneut eingeben
 - **Stepper-Schaltflächen weg?** Sie erscheinen neben Feldern mit `data-step` — bei Fehlen App neu starten
 - **Veraltete Temperaturwarnung?** Wird bei jedem Start auf 20 zurückgesetzt — für diese Sitzung erneut einstellen

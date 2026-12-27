@@ -22,8 +22,8 @@ Peringatan satu halaman. Untuk butiran penuh, lihat **Panduan Pengguna**.
 | Tab | Output | Medan Pro? |
 |---|---|---|
 | 2-Sensor | Jarak sepanjang garis | Tidak (sepenuhnya percuma) |
-| 3-Sensor | X, Y pada permukaan | Ya |
-| 3-Sen+ | X, Y dengan LSQ pada 3 pasang | Ya |
+| 3-Sensor | Jarak dari A, B dan C | Ya |
+| 3-Sen+ | Jarak dari A, B dan C (LSQ: A–B, A–C, B–C) | Ya |
 | 4-Sensor | X, Y dari dua pasang (A–B + C–D) | Ya |
 | 4-Sen+ | X, Y dari 4 sensor, kedudukan bebas | Ya |
 | 3D | X, Y, Z dari 4 sensor | Ya |
@@ -62,7 +62,7 @@ Tetapan → Suhu rujukan, julat **-40 hingga +200 °C**.
 - Percuma: tab 2-Sensor berfungsi sepenuhnya, tiada had
 - Pro: tab lain boleh diakses tetapi mempunyai **medan kunci-emas** yang memaparkan paywall apabila diketik
 
-Pro membuka: 3-Sensor hingga 3D+, bahan tersuai, sandaran/pemulihan, laporan PDF, anotasi foto.
+Pro membuka: 3-Sensor hingga 3D+. Laporan, sandaran, bahan tersuai dan anotasi foto adalah percuma.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro membuka: 3-Sensor hingga 3D+, bahan tersuai, sandaran/pemulihan, laporan PDF
 
 ## Laporan & Sandaran
 
-Butang **Cetak keputusan** pada mana-mana skrin keputusan → PDF dengan pengepala, input, keputusan, visualisasi, foto (jika diambil), dan pengaki suhu (apabila pampasan aktif).
+Butang **Cetak keputusan** pada mana-mana skrin keputusan → PDF dengan pengepala, input, keputusan, visualisasi, foto (jika diambil), dan suhu rujukan (jika bukan 20 °C).
 
 Sesuaikan pengepala dalam Tetapan → Pengepala laporan.
 
@@ -91,7 +91,7 @@ Pemulihan automatik berlaku secara senyap apabila anda kembali ke aplikasi selep
 
 - **Keputusan di luar julat?** Semak tanda `tEvent` / Sensor pertama / jarak sensor
 - **Bahan terdekat salah?** Suhu rujukan mungkin tidak sengaja ditetapkan — semak Tetapan
-- **Pulihkan pembelian gagal?** Sahkan akaun kedai yang sama; pasang semula jika berterusan
+- **Pulihkan pembelian gagal?** Sahkan akaun kedai yang sama. Semak sambungan internet anda, kemudian ketik Pulihkan sekali lagi. Jangan nyahpasang aplikasi: tindakan itu memadamkan sejarah dan bahan tersuai anda
 - **Medan menjadi 0?** Input kosong/negatif auto-snap apabila kabur — masukkan semula nilai
 - **Butang stepper hilang?** Muncul di sebelah medan dengan `data-step` — mulakan semula aplikasi jika hilang
 - **Amaran suhu lapuk?** Set semula kepada 20 setiap pelancaran — tetapkan semula untuk sesi ini

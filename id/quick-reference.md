@@ -22,8 +22,8 @@ Pengingat satu halaman. Untuk detail lengkap, lihat **Panduan Pengguna**.
 | Tab | Output | Bidang Pro? |
 |---|---|---|
 | 2-Sensor | Jarak sepanjang garis | Tidak (sepenuhnya gratis) |
-| 3-Sensor | X, Y pada permukaan | Ya |
-| 3-Sen+ | X, Y dengan LSQ pada 3 pasang | Ya |
+| 3-Sensor | Jarak dari A, B, dan C | Ya |
+| 3-Sen+ | Jarak dari A, B, dan C (LSQ: A–B, A–C, B–C) | Ya |
 | 4-Sensor | X, Y dari dua pasang (A–B + C–D) | Ya |
 | 4-Sen+ | X, Y dari 4 sensor, posisi bebas | Ya |
 | 3D | X, Y, Z dari 4 sensor | Ya |
@@ -62,7 +62,7 @@ Pengaturan → Suhu referensi, rentang **-40 hingga +200 °C**.
 - Gratis: tab 2-Sensor sepenuhnya berfungsi, tanpa batas
 - Pro: tab lainnya dapat diakses tetapi memiliki **bidang kunci-emas** yang menampilkan paywall saat diketuk
 
-Pro membuka kunci: 3-Sensor hingga 3D+, bahan kustom, pencadangan/pemulihan, laporan PDF, anotasi foto.
+Pro membuka kunci: 3-Sensor hingga 3D+. Laporan, pencadangan, material kustom, dan anotasi foto gratis.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro membuka kunci: 3-Sensor hingga 3D+, bahan kustom, pencadangan/pemulihan, lap
 
 ## Laporan & Pencadangan
 
-Tombol **Cetak hasil** di layar hasil mana pun → PDF dengan header, input, hasil, visualisasi, foto (jika diambil), dan footer suhu (saat kompensasi aktif).
+Tombol **Cetak hasil** di layar hasil mana pun → PDF dengan header, input, hasil, visualisasi, foto (jika diambil), dan suhu referensi (jika bukan 20 °C).
 
 Sesuaikan header di Pengaturan → Header laporan.
 
@@ -91,7 +91,7 @@ Pemulihan otomatis terjadi secara diam-diam saat Anda kembali ke aplikasi setela
 
 - **Hasil di luar rentang?** Periksa tanda `tEvent` / Sensor pertama / jarak sensor
 - **Bahan terdekat salah?** Suhu referensi mungkin tidak sengaja disetel — periksa Pengaturan
-- **Pulihkan pembelian gagal?** Verifikasi akun toko yang sama; instal ulang jika tetap ada
+- **Pulihkan pembelian gagal?** Verifikasi akun toko yang sama. Periksa koneksi internet Anda, lalu ketuk Pulihkan lagi. Jangan copot pemasangan aplikasi: itu menghapus riwayat dan material kustom Anda
 - **Bidang menjadi 0?** Input kosong/negatif auto-snap saat blur — masukkan kembali nilainya
 - **Tombol stepper hilang?** Muncul di samping bidang dengan `data-step` — mulai ulang aplikasi jika hilang
 - **Peringatan suhu kedaluwarsa?** Reset ke 20 setiap peluncuran — atur lagi untuk sesi ini

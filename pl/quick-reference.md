@@ -22,8 +22,8 @@ Jednostronicowe podsumowanie. Pełne szczegóły znajdziesz w **Podręcznik uży
 | Karta | Wynik | Pola Pro? |
 |---|---|---|
 | 2-Sensor | Odległość wzdłuż linii | Nie (w pełni darmowe) |
-| 3-Sensor | X, Y na powierzchni | Tak |
-| 3-Sen+ | X, Y z LSQ na 3 parach | Tak |
+| 3-Sensor | Odległości od A, B i C | Tak |
+| 3-Sen+ | Odległości od A, B i C (LSQ: A–B, A–C, B–C) | Tak |
 | 4-Sensor | X, Y z dwóch par (A–B + C–D) | Tak |
 | 4-Sen+ | X, Y z 4 czujników, dowolna pozycja | Tak |
 | 3D | X, Y, Z z 4 czujników | Tak |
@@ -62,7 +62,7 @@ Ustawienia → Temperatura odniesienia, zakres **od -40 do +200 °C**.
 - Darmowy: karta 2-Sensor w pełni funkcjonalna, bez limitów
 - Pro: Pozostałe karty dostępne, ale z **polami ze złotą kłódką**, które wyświetlają paywall po dotknięciu
 
-Pro odblokowuje: od 3-Sensor do 3D+, własne materiały, kopię zapasową/przywracanie, raporty PDF, adnotacje zdjęć.
+Pro odblokowuje: od 3-Sensor do 3D+. Raporty, kopia zapasowa, własne materiały i opisywanie zdjęć są bezpłatne.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro odblokowuje: od 3-Sensor do 3D+, własne materiały, kopię zapasową/przywr
 
 ## Raporty i kopia zapasowa
 
-Przycisk **Drukuj wynik** na dowolnym ekranie wyników → PDF z nagłówkiem, danymi wejściowymi, wynikiem, wizualizacją, zdjęciem (jeśli wykonano) i stopką temperatury (gdy kompensacja jest aktywna).
+Przycisk **Drukuj wynik** na dowolnym ekranie wyników → PDF z nagłówkiem, danymi wejściowymi, wynikiem, wizualizacją, zdjęciem (jeśli wykonano) i temperaturą odniesienia (jeśli nie wynosi 20 °C).
 
 Dostosuj nagłówek w Ustawienia → Nagłówek raportu.
 
@@ -91,7 +91,7 @@ Automatyczne przywracanie odbywa się dyskretnie po powrocie do aplikacji po zew
 
 - **Wynik poza zakresem?** Sprawdź znak `tEvent` / Pierwszy czujnik / odstęp między czujnikami
 - **Nieprawidłowy najbliższy materiał?** Temperatura odniesienia prawdopodobnie została przypadkowo ustawiona — sprawdź ustawienia
-- **Niepowodzenie przywracania zakupu?** Sprawdź to samo konto sklepu; zainstaluj ponownie, jeśli problem nie ustąpi
+- **Niepowodzenie przywracania zakupu?** Sprawdź to samo konto sklepu. Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały
 - **Pole zresetowane do 0?** Puste/ujemne dane są automatycznie ustawiane przy utracie focusu — wprowadź wartość ponownie
 - **Brak przycisków steppera?** Pojawiają się obok pól z `data-step` — uruchom ponownie aplikację, jeśli ich brakuje
 - **Ostrzeżenie o nieaktualnej temperaturze?** Resetuje się do 20 przy każdym uruchomieniu — ustaw ponownie dla tej sesji

@@ -145,7 +145,7 @@ Untuk setiap pasangan (A–B dan A–C), masukkan:
 
 ### Baca hasilnya
 
-Aplikasi memaparkan kedudukan sumber sebagai koordinat X, Y relatif kepada sensor A (sensor A di asal, sensor B pada paksi X). Visualisasi menunjukkan ketiga-tiga sensor dan lokasi sumber.
+Aplikasi menunjukkan sejauh mana sumber dari setiap sensor (A, B dan C), dan peta menunjukkan di mana ia berada. Jika dua kedudukan sama-sama sepadan dengan pengukuran, aplikasi menunjukkan kedua-duanya. Ukur dengan **4-Sen+** untuk mengetahui yang mana betul.
 
 ![Hasil segi tiga](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Buka Tetapan (ikon ⚙) → Suhu rujukan. Masukkan suhu persekitaran ujian anda 
 - Toast mengesahkan: *"Aluminium digunakan (6,284 m/s @ 60 °C) — N pasangan dikemas kini"*
 - Petua "Bahan terdekat" membandingkan dengan kelajuan yang dilaraskan suhu
 - Entri sejarah yang disimpan merakam suhu aktif
-- Laporan termasuk baris pengaki: *"Suhu rujukan: 60 °C, pampasan digunakan"*
+- Laporan menunjukkan suhu rujukan jika bukan 20 °C
 
 ### Set semula pada pelancaran aplikasi
 
@@ -263,7 +263,7 @@ Kebanyakan bahan bukan logam tidak mempunyai pekali suhu yang diterbitkan secara
 
 ## Anotasi foto {#photo-annotation}
 
-Selepas pengiraan yang berjaya, ketik butang **📷 Anotasi foto** untuk menindih penanda sensor dan sumber pada foto persediaan anda.
+Selepas pengiraan yang berjaya, ketik butang **📷 Anotasi foto** untuk menindih penanda sensor dan sumber pada foto persediaan anda. Anotasi foto tersedia dalam semua mod kecuali 3D dan 3D+.
 
 ![Anotasi foto](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Selepas pengiraan yang berjaya, ketik butang **📷 Anotasi foto** untuk menindi
 1. Ketik **Anotasi foto** — kamera sistem dibuka
 2. Ambil foto penempatan sensor anda
 3. Aplikasi memuatkan foto ke dalam tindihan anotasi
-4. Penanda sensor (A, B, C, D, E, F seperti yang berkenaan — sehingga 6 sensor) dan penanda sumber diletakkan secara automatik berdasarkan pengiraan anda
+4. Penanda sensor (A, B, C, D) dan penanda sumber diletakkan secara automatik berdasarkan pengiraan anda
 5. Seret mana-mana penanda untuk memperhalusi kedudukan. Semasa anda melaraskan, kedudukan sumber dikira semula daripada kedudukan sensor yang dibetulkan
 6. Ketik **Simpan** untuk menyimpan, atau **Ambil semula** untuk mencuba lagi
 
@@ -295,7 +295,7 @@ Ketik butang **Cetak hasil** pada mana-mana skrin hasil untuk menjana laporan be
 - Teks kesimpulan
 - Visualisasi (plot geometri)
 - Foto yang dianotasi (jika anda mengambilnya)
-- Baris pengaki suhu (jika pampasan aktif)
+- Suhu rujukan (jika bukan 20 °C)
 - Nombor halaman dan baris kredit
 
 ### Format output
@@ -321,7 +321,7 @@ Tetapan → **Sandaran** → ketik "Simpan fail sandaran". Aplikasi menjana fail
 
 Tetapan → **Pemulihan** → pilih fail sandaran daripada storan telefon anda. Aplikasi mengimport bahan tersuai, kegemaran, sejarah, dan tetapan.
 
-⚠️ **Pemulihan menggantikan data semasa anda.** Jika anda mempunyai pengukuran penting pada peranti semasa, sandarkan dahulu sebelum memulihkan daripada sandaran yang berbeza.
+**Pemulihan hanya menambah apa yang tiada.** Semua yang sudah ada pada peranti ini kekal seperti sedia ada.
 
 ---
 
@@ -335,7 +335,7 @@ Diakses melalui ikon gear ⚙ di sudut kanan atas. Tetapan ialah modal, bukan ta
 |---|---|
 | **Naik taraf ke Pro** | Beli atau ketahui tentang ciri Pro ($19.99) |
 | **Bahasa** | Bahasa paparan aplikasi (30 disokong) |
-| **Tema** | Terang, Gelap, atau Auto (ikut sistem) |
+| **Tema** | Cerah atau gelap: butang di kanan atas, di sebelah ⚙ |
 | **Unit jarak** | cm atau inci |
 | **Suhu rujukan** | Suhu aktif untuk pampasan, -40 hingga +200 °C |
 | **Pengepala laporan** | Teks tersuai di bahagian atas laporan yang dijana |
@@ -357,12 +357,8 @@ NVH Source Locator menggunakan **model freemium dengan kunci ciri**:
 Medan yang memerlukan Pro tersebar di:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Mod 3D dan 3D+
-- Sandaran dan Pemulihan
-- Laporan PDF
-- Bahan tersuai
-- Anotasi foto
 
-Pengguna percuma boleh MEMBUKA mana-mana tab dan MELIHAT antara muka. Mereka hanya tidak boleh memasukkan nilai ke dalam medan input yang dikunci Pro.
+Laporan, sandaran, bahan tersuai dan anotasi foto adalah percuma. Pengguna percuma boleh MEMBUKA mana-mana tab dan MELIHAT antara muka. Mereka hanya tidak boleh memasukkan nilai ke dalam medan input yang dikunci Pro.
 
 ![Medan yang dikunci Pro](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Pastikan anda menggunakan fail sandaran yang dijana oleh versi aplikasi yang sam
 
 1. Sahkan anda log masuk ke akaun kedai yang sama yang anda gunakan untuk membeli
 2. Sahkan pembelian tidak dikembalikan atau tamat tempoh
-3. Cuba nyahpasang dan pasang semula aplikasi (pembelian terikat dengan akaun kedai anda, bukan pemasangan aplikasi)
+3. Semak sambungan internet anda, kemudian ketik Pulihkan sekali lagi. Jangan nyahpasang aplikasi: tindakan itu memadamkan sejarah dan bahan tersuai anda
 4. Hubungi support@evdiag.net jika ia berterusan
 
 ### Input berangka melompat ke 0 secara tidak dijangka
 
-Mengikut reka bentuk: apabila anda menanggalkan fokus daripada medan berangka (ketik di tempat lain), jika ia kosong, negatif, atau mengandungi teks bukan berangka, ia melompat ke 0. Mencegah pengiraan yang rosak secara senyap daripada input yang dipadamkan secara tidak sengaja. Input suhu dikecualikan (sebaliknya ia dipaksa ke -40/+200).
+Mengikut reka bentuk: apabila anda menanggalkan fokus daripada medan berangka (ketik di tempat lain), jika ia kosong, negatif, atau mengandungi teks bukan berangka, ia melompat ke 0. Mencegah pengiraan yang rosak secara senyap daripada input yang dipadamkan secara tidak sengaja. Input suhu dikecualikan (sebaliknya ia dipaksa ke -40/+200). Koordinat sensor (X, Y, Z) ialah pengecualian: nilainya boleh negatif.
 
 ### Perlu lebih banyak bantuan
 

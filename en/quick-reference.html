@@ -115,12 +115,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y on a surface</td>
+<td>Distances from A, B and C</td>
 <td>Yes</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y with LSQ over 3 pairs</td>
+<td>Distances from A, B and C (LSQ: A–B, A–C, B–C)</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -176,14 +176,16 @@
 </ul>
 <hr />
 <h2 id="pro-model">Pro model</h2>
-<p><strong>Feature-locked freemium</strong> ($19.99):
-- Free: 2-Sensor tab fully functional, no limits
-- Pro: Other tabs accessible but have <strong>gold-padlock fields</strong> that show paywall on tap</p>
-<p>Pro unlocks: 3-Sensor through 3D+, custom materials, backup/restore, PDF reports, photo annotation.</p>
+<p><strong>Feature-locked freemium</strong> ($19.99):</p>
+<ul>
+<li>Free: 2-Sensor tab fully functional, no limits</li>
+<li>Pro: Other tabs accessible but have <strong>gold-padlock fields</strong> that show paywall on tap</li>
+</ul>
+<p>Pro unlocks: 3-Sensor through 3D+. Reports, backup, own materials and photo annotation are free.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="reports-backup">Reports &amp; Backup</h2>
-<p><strong>Print result</strong> button on any result screen → PDF with header, inputs, result, visualization, photo (if taken), and temperature footer (when compensation active).</p>
+<p><strong>Print result</strong> button on any result screen → PDF with header, inputs, result, visualization, photo (if taken), and reference temperature (if it is not 20 °C).</p>
 <p>Customize header in Settings → Report header.</p>
 <p><strong>Backup</strong>: Settings → Backup → share to cloud/email.<br />
 <strong>Restore</strong>: Settings → Restore → pick backup file.</p>
@@ -196,7 +198,7 @@
 <ul>
 <li><strong>Result outside range?</strong> Check <code>tEvent</code> sign / First sensor / sensor spacing</li>
 <li><strong>Closest material wrong?</strong> Reference temperature probably accidentally set — check Settings</li>
-<li><strong>Restore purchase fails?</strong> Verify same store account; reinstall if it persists</li>
+<li><strong>Restore purchase fails?</strong> Verify same store account. Check your internet connection, then tap Restore again. Do not uninstall the app: that deletes your history and custom materials</li>
 <li><strong>Field snapped to 0?</strong> Empty/negative inputs auto-snap on blur — re-enter the value</li>
 <li><strong>Stepper buttons gone?</strong> They appear next to fields with <code>data-step</code> — restart app if missing</li>
 <li><strong>Stale temperature warning?</strong> It resets to 20 every launch — set again for this session</li>

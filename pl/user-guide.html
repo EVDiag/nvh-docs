@@ -218,11 +218,13 @@
 <li><strong>Pierwszy czujnik</strong>: który czujnik usłyszał zdarzenie jako pierwszy (A lub B)</li>
 </ul>
 <h3 id="krok-4-odczytaj-wynik">Krok 4: Odczytaj wynik</h3>
-<p>Aplikacja pokazuje położenie źródła jako odległość od czujnika A:
-- Wynik = 0: źródło jest przy czujniku A
-- Wynik = odległość: źródło jest przy czujniku B
-- Wynik pomiędzy: źródło jest między nimi
-- Wynik na zewnątrz: źródło jest poza jednym z czujników (toast ostrzeże)</p>
+<p>Aplikacja pokazuje położenie źródła jako odległość od czujnika A:</p>
+<ul>
+<li>Wynik = 0: źródło jest przy czujniku A</li>
+<li>Wynik = odległość: źródło jest przy czujniku B</li>
+<li>Wynik pomiędzy: źródło jest między nimi</li>
+<li>Wynik na zewnątrz: źródło jest poza jednym z czujników (toast ostrzeże)</li>
+</ul>
 <p>Karta wyniku pokazuje obie odległości (od A, od B) i wskazuje, który czujnik jest bliżej.</p>
 <h3 id="krok-5-opcjonalny-adnotacja-zdjecia">Krok 5 (opcjonalny): Adnotacja zdjęcia</h3>
 <p>Dotknij <strong>📷 Adnotuj zdjęcie</strong>, aby zrobić zdjęcie swojej konfiguracji. Aplikacja nakłada znaczniki dla czujników A, B i źródła. Przydatne dla raportów.</p>
@@ -234,12 +236,14 @@
 <p>Umieść trzy czujniki na strukturze, tworząc trójkąt. Równoboczny, prostokątny lub różnoboczny — aplikacja obsługuje wszystkie geometrie.</p>
 <h3 id="wprowadz-dane">Wprowadź dane</h3>
 <p>W sekcji <strong>Długości boków trójkąta</strong> wprowadź fizyczne odległości dla wszystkich trzech boków (A–B, A–C, B–C).</p>
-<p>Dla każdej pary (A–B i A–C) wprowadź:
-- <strong>tCal</strong>: czas kalibracji (automatycznie wypełniany z materiału)
-- <strong>tEvent</strong>: zmierzona różnica czasu dla zdarzenia hałasu
-- <strong>Pierwszy czujnik</strong>: który usłyszał jako pierwszy</p>
+<p>Dla każdej pary (A–B i A–C) wprowadź:</p>
+<ul>
+<li><strong>tCal</strong>: czas kalibracji (automatycznie wypełniany z materiału)</li>
+<li><strong>tEvent</strong>: zmierzona różnica czasu dla zdarzenia hałasu</li>
+<li><strong>Pierwszy czujnik</strong>: który usłyszał jako pierwszy</li>
+</ul>
 <h3 id="odczytaj-wynik">Odczytaj wynik</h3>
-<p>Aplikacja pokazuje położenie źródła jako współrzędne X, Y względem czujnika A (czujnik A w początku, czujnik B na osi X). Wizualizacja pokazuje wszystkie trzy czujniki i położenie źródła.</p>
+<p>Aplikacja pokazuje, jak daleko źródło znajduje się od każdego czujnika (A, B i C), a mapa pokazuje, gdzie ono jest. Jeśli do pomiarów równie dobrze pasują dwa położenia, aplikacja pokazuje oba. Wykonaj pomiar w trybie <strong>4-Sen+</strong>, aby sprawdzić, które jest właściwe.</p>
 <p><img alt="Wynik trójkąta" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Tryby Pro+</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Ta sama konfiguracja trójkąta co 3-Sensor, ale skalibruj ORAZ zmierz wszystkie trzy pary (A–B, A–C, B–C). Solver używa wszystkich 3 TDOA w dopasowaniu najmniejszych kwadratów — bardziej odporny na szum pomiarowy i materiały anizotropowe. Reszty dla każdej pary są raportowane, dzięki czemu możesz zauważyć niespójne pomiary.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Umieść cztery czujniki wokół obszaru:
-- <strong>A–B</strong> = para pozioma (strony lewa/prawa)
-- <strong>C–D</strong> = para pionowa (strony górna/dolna)</p>
+<p>Umieść cztery czujniki wokół obszaru:</p>
+<ul>
+<li><strong>A–B</strong> = para pozioma (strony lewa/prawa)</li>
+<li><strong>C–D</strong> = para pionowa (strony górna/dolna)</li>
+</ul>
 <p>Uruchom najpierw parę A–B (poziomą), a następnie parę C–D (pionową). Mapa 2D pokazuje przecięcie. Każda para jest kalibrowana osobno — przydatne, gdy materiał różni się w obrębie struktury.</p>
 <h3 id="4-sen-zaawansowany-2d">4-Sen+ (Zaawansowany 2D)</h3>
 <p>Cztery czujniki w dowolnych pozycjach (nie wymuszone prostokątne). Sparuj A z każdym z B, C, D i skalibruj osobno. Nadokreślony solver najmniejszych kwadratów uśrednia szum pomiarowy dla każdej pary i raportuje reszty dla każdej pary.</p>
@@ -303,7 +309,7 @@
 <li>Toast potwierdza: <em>„Aluminium zastosowane (6 284 m/s @ 60 °C) — zaktualizowano N par"</em></li>
 <li>Wskazówka „Najbliższy materiał" porównuje z prędkościami dostosowanymi do temperatury</li>
 <li>Zapisane wpisy historii rejestrują aktywną temperaturę</li>
-<li>Raporty zawierają linię stopki: <em>„Temperatura odniesienia: 60 °C, zastosowano kompensację"</em></li>
+<li>Raporty podają temperaturę odniesienia, jeśli nie wynosi 20 °C</li>
 </ul>
 <h3 id="reset-przy-uruchomieniu-aplikacji">Reset przy uruchomieniu aplikacji</h3>
 <p>Temperatura odniesienia <strong>zawsze resetuje się do 20 °C</strong> przy uruchomieniu aplikacji. Zapobiega to cichemu wpływaniu na dzisiejszą pracę nieaktualnych ustawień z poprzedniej sesji pomiarowej. Mała kursywna notatka w Ustawieniach przypomina o tym zachowaniu.</p>
@@ -312,14 +318,14 @@
 <p>Większość materiałów niemetalicznych nie ma wiarygodnych opublikowanych współczynników temperatury. Aplikacja pokazuje plakietkę <strong>„ref only"</strong> dla nich — ich listowana prędkość jest używana niezależnie od ustawienia temperatury. Jeśli potrzebujesz dokładnych pomiarów w temperaturach innych niż pokojowe dla tych materiałów, przeprowadź kalibrację in-situ i zapisz wynik jako materiał niestandardowy.</p>
 <hr />
 <h2 id="photo-annotation">Adnotacja zdjęć</h2>
-<p>Po udanym obliczeniu dotknij przycisku <strong>📷 Adnotuj zdjęcie</strong>, aby nałożyć znaczniki czujników i źródła na zdjęcie swojej konfiguracji.</p>
+<p>Po udanym obliczeniu dotknij przycisku <strong>📷 Adnotuj zdjęcie</strong>, aby nałożyć znaczniki czujników i źródła na zdjęcie swojej konfiguracji. Opisywanie zdjęć jest dostępne we wszystkich trybach oprócz 3D i 3D+.</p>
 <p><img alt="Adnotacja zdjęcia" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="przebieg">Przebieg</h3>
 <ol>
 <li>Dotknij <strong>Adnotuj zdjęcie</strong> — otwiera się systemowa kamera</li>
 <li>Zrób zdjęcie umiejscowienia czujników</li>
 <li>Aplikacja ładuje zdjęcie do nakładki adnotacji</li>
-<li>Znaczniki czujników (A, B, C, D, E, F w zależności od potrzeb — do 6 czujników) i znacznik źródła są automatycznie umieszczane na podstawie twojego obliczenia</li>
+<li>Znaczniki czujników (A, B, C, D) i znacznik źródła są automatycznie umieszczane na podstawie twojego obliczenia</li>
 <li>Przeciągnij dowolny znacznik, aby dostroić położenie. Podczas dostrajania pozycja źródła jest ponownie obliczana z poprawionych pozycji czujników</li>
 <li>Dotknij <strong>Zapisz</strong>, aby zachować, lub <strong>Powtórz</strong>, aby spróbować ponownie</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Tekst wniosku</li>
 <li>Wizualizacja (wykres geometrii)</li>
 <li>Adnotowane zdjęcie (jeśli zrobiłeś jedno)</li>
-<li>Linia stopki temperatury (jeśli kompensacja była aktywna)</li>
+<li>Temperatura odniesienia (jeśli nie wynosi 20 °C)</li>
 <li>Numer strony i linia kredytowa</li>
 </ul>
 <h3 id="format-wyjsciowy">Format wyjściowy</h3>
@@ -354,7 +360,7 @@
 <p>Ustawienia → <strong>Kopia zapasowa</strong> → dotknij „Zapisz plik kopii zapasowej". Aplikacja generuje plik JSON i otwiera arkusz udostępniania telefonu. Zapisz go na dysku w chmurze (Google Drive, iCloud, OneDrive), wyślij sobie e-mailem lub przenieś w dowolny sposób.</p>
 <h3 id="przywracanie">Przywracanie</h3>
 <p>Ustawienia → <strong>Przywróć</strong> → wybierz plik kopii zapasowej z pamięci telefonu. Aplikacja importuje materiały niestandardowe, ulubione, historię i ustawienia.</p>
-<p>⚠️ <strong>Przywracanie zastępuje twoje obecne dane.</strong> Jeśli masz ważne pomiary na obecnym urządzeniu, najpierw zrób ich kopię zapasową przed przywracaniem z innej kopii zapasowej.</p>
+<p><strong>Przywracanie tylko dodaje to, czego brakuje.</strong> Wszystko, co już jest na tym urządzeniu, pozostaje bez zmian.</p>
 <hr />
 <h2 id="settings">Ustawienia</h2>
 <p>Dostęp przez ikonę koła zębatego ⚙ w prawym górnym rogu. Ustawienia są modalne, nie są kartą.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Motyw</strong></td>
-<td>Jasny, Ciemny lub Auto (zgodnie z systemem)</td>
+<td>Jasny lub ciemny: przycisk w prawym górnym rogu, obok ⚙</td>
 </tr>
 <tr>
 <td><strong>Jednostka odległości</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Wszystkie inne karty mają określone pola wejściowe zablokowane. Paywall pojawia się, gdy darmowy użytkownik dotyka zablokowanego pola</li>
 </ul>
 <h3 id="co-jest-zablokowane">Co jest zablokowane</h3>
-<p>Pola wymagające Pro są rozproszone w:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- Trybach 3D i 3D+
-- Kopii zapasowej i Przywracaniu
-- Raportach PDF
-- Materiałach niestandardowych
-- Adnotacji zdjęć</p>
-<p>Darmowy użytkownik może OTWORZYĆ dowolną kartę i ZOBACZYĆ interfejs. Po prostu nie może wprowadzać wartości w pola wejściowe zablokowane dla Pro.</p>
+<p>Pola wymagające Pro są rozproszone w:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>Trybach 3D i 3D+</li>
+</ul>
+<p>Raporty, kopia zapasowa, własne materiały i opisywanie zdjęć są bezpłatne. Darmowy użytkownik może OTWORZYĆ dowolną kartę i ZOBACZYĆ interfejs. Po prostu nie może wprowadzać wartości w pola wejściowe zablokowane dla Pro.</p>
 <p><img alt="Pole zablokowane dla Pro" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall">Paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Gdy darmowy użytkownik dotyka zablokowanego pola, paywall pojawia się pokazując:
-- Ikonę aplikacji z plakietką PRO
-- Listę funkcji
-- Przycisk odblokowania z ceną ($19,99 domyślnie; może się różnić w zależności od regionu)
-- Realizację kodu promocyjnego (tylko Android — iOS używa osobnego procesu Offer Code firmy Apple)
-- Opcjonalny link promocyjny do kanałów społeczności</p>
+<p>Gdy darmowy użytkownik dotyka zablokowanego pola, paywall pojawia się pokazując:</p>
+<ul>
+<li>Ikonę aplikacji z plakietką PRO</li>
+<li>Listę funkcji</li>
+<li>Przycisk odblokowania z ceną ($19,99 domyślnie; może się różnić w zależności od regionu)</li>
+<li>Realizację kodu promocyjnego (tylko Android — iOS używa osobnego procesu Offer Code firmy Apple)</li>
+<li>Opcjonalny link promocyjny do kanałów społeczności</li>
+</ul>
 <h3 id="zakup-pro">Zakup Pro</h3>
 <p>Dotknij dowolnego zablokowanego pola lub dotknij <strong>Aktualizuj do Pro</strong> w Ustawieniach. Używa oficjalnego systemu płatności platformy (Google Play na Androidzie, Apple App Store na iOS).</p>
 <h3 id="przywracanie-pro-na-nowym-urzadzeniu">Przywracanie Pro na nowym urządzeniu</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Karta Help i samouczki</h2>
 <p>Karta <strong>Help</strong> zawiera samouczki w aplikacji, przewodniki najlepszych praktyk i informacje referencyjne.</p>
 <p><img alt="Karta Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Omawiane tematy:
-- Jaki sprzęt jest potrzebny
-- Jak umieszczać czujniki dla najlepszej dokładności
-- Wskazówki dotyczące kalibracji
-- Powszechne scenariusze pomiarowe
-- Wskazówki dotyczące triangulacji i umiejscowienia 3D
-- Prowadzenie kabli i jakość sygnału</p>
+<p>Omawiane tematy:</p>
+<ul>
+<li>Jaki sprzęt jest potrzebny</li>
+<li>Jak umieszczać czujniki dla najlepszej dokładności</li>
+<li>Wskazówki dotyczące kalibracji</li>
+<li>Powszechne scenariusze pomiarowe</li>
+<li>Wskazówki dotyczące triangulacji i umiejscowienia 3D</li>
+<li>Prowadzenie kabli i jakość sygnału</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Rozwiązywanie problemów</h2>
 <h3 id="wynik-obliczen-jest-nieprawidowy-lub-nie-ma-sensu">Wynik obliczeń jest nieprawidłowy lub nie ma sensu</h3>
@@ -465,10 +473,12 @@
 <li>Zweryfikuj swoje pomiary odległości. Błędy kilku mm się propagują.</li>
 </ol>
 <h3 id="toast-mowi-wynik-poza-zakresem">Toast mówi „Wynik poza zakresem"</h3>
-<p>Matematyka mówi, że źródło nie znajduje się między czujnikami. Możliwe przyczyny:
-- Źródło rzeczywiście jest poza linią/płaszczyzną czujnika
-- Jedno z twoich wejść jest błędne
-- Prędkość kalibracji jest zbyt daleka od rzeczywistości</p>
+<p>Matematyka mówi, że źródło nie znajduje się między czujnikami. Możliwe przyczyny:</p>
+<ul>
+<li>Źródło rzeczywiście jest poza linią/płaszczyzną czujnika</li>
+<li>Jedno z twoich wejść jest błędne</li>
+<li>Prędkość kalibracji jest zbyt daleka od rzeczywistości</li>
+</ul>
 <h3 id="wskazowka-predkosci-obliczeniowej-pokazuje-kolor-ostrzegawczy">Wskazówka prędkości obliczeniowej pokazuje kolor ostrzegawczy</h3>
 <p>Implikowana prędkość dźwięku z twoich wejść jest daleka od jakiegokolwiek powszechnego materiału (mniej niż 50 m/s lub więcej niż 20 000 m/s). Sprawdź swoje wejścia — prawdopodobnie literówka w tCal lub odległości.</p>
 <h3 id="selektor-materials-pokazuje-inne-predkosci-niz-oczekiwano">Selektor Materials pokazuje inne prędkości niż oczekiwano</h3>
@@ -483,17 +493,19 @@
 <ol>
 <li>Zweryfikuj, że jesteś zalogowany na to samo konto sklepu, z którego dokonano zakupu</li>
 <li>Zweryfikuj, że zakup nie został zwrócony lub nie wygasł</li>
-<li>Spróbuj odinstalować i ponownie zainstalować aplikację (zakup jest powiązany z kontem sklepu, a nie z instalacją aplikacji)</li>
+<li>Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały</li>
 <li>Skontaktuj się z support@evdiag.net, jeśli problem nie ustąpi</li>
 </ol>
 <h3 id="wejscie-numeryczne-nieoczekiwanie-przeskakuje-do-0">Wejście numeryczne nieoczekiwanie przeskakuje do 0</h3>
-<p>Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200).</p>
+<p>Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200). Współrzędne czujników (X, Y, Z) są wyjątkiem: mogą być ujemne.</p>
 <h3 id="potrzebuje-wiecej-pomocy">Potrzebuję więcej pomocy</h3>
-<p>Skontaktuj się z <code>support@evdiag.net</code> z:
-- Modelem urządzenia i wersją systemu
-- Wersją aplikacji (Ustawienia → dół strony)
-- Opisem tego, co próbowałeś
-- Zrzutami ekranu, jeśli to możliwe</p>
+<p>Skontaktuj się z <code>support@evdiag.net</code> z:</p>
+<ul>
+<li>Modelem urządzenia i wersją systemu</li>
+<li>Wersją aplikacji (Ustawienia → dół strony)</li>
+<li>Opisem tego, co próbowałeś</li>
+<li>Zrzutami ekranu, jeśli to możliwe</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator jest opracowany przez EVDiag. Odwiedź https://evdiag.net, aby uzyskać aktualizacje i zasoby.</em></p>
 

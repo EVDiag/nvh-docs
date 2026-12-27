@@ -145,7 +145,7 @@ Dla każdej pary (A–B i A–C) wprowadź:
 
 ### Odczytaj wynik
 
-Aplikacja pokazuje położenie źródła jako współrzędne X, Y względem czujnika A (czujnik A w początku, czujnik B na osi X). Wizualizacja pokazuje wszystkie trzy czujniki i położenie źródła.
+Aplikacja pokazuje, jak daleko źródło znajduje się od każdego czujnika (A, B i C), a mapa pokazuje, gdzie ono jest. Jeśli do pomiarów równie dobrze pasują dwa położenia, aplikacja pokazuje oba. Wykonaj pomiar w trybie **4-Sen+**, aby sprawdzić, które jest właściwe.
 
 ![Wynik trójkąta](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Otwórz Ustawienia (ikona ⚙) → Temperatura odniesienia. Wprowadź temperatur
 - Toast potwierdza: *„Aluminium zastosowane (6 284 m/s @ 60 °C) — zaktualizowano N par"*
 - Wskazówka „Najbliższy materiał" porównuje z prędkościami dostosowanymi do temperatury
 - Zapisane wpisy historii rejestrują aktywną temperaturę
-- Raporty zawierają linię stopki: *„Temperatura odniesienia: 60 °C, zastosowano kompensację"*
+- Raporty podają temperaturę odniesienia, jeśli nie wynosi 20 °C
 
 ### Reset przy uruchomieniu aplikacji
 
@@ -263,7 +263,7 @@ Większość materiałów niemetalicznych nie ma wiarygodnych opublikowanych wsp
 
 ## Adnotacja zdjęć {#photo-annotation}
 
-Po udanym obliczeniu dotknij przycisku **📷 Adnotuj zdjęcie**, aby nałożyć znaczniki czujników i źródła na zdjęcie swojej konfiguracji.
+Po udanym obliczeniu dotknij przycisku **📷 Adnotuj zdjęcie**, aby nałożyć znaczniki czujników i źródła na zdjęcie swojej konfiguracji. Opisywanie zdjęć jest dostępne we wszystkich trybach oprócz 3D i 3D+.
 
 ![Adnotacja zdjęcia](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Po udanym obliczeniu dotknij przycisku **📷 Adnotuj zdjęcie**, aby nałożyć
 1. Dotknij **Adnotuj zdjęcie** — otwiera się systemowa kamera
 2. Zrób zdjęcie umiejscowienia czujników
 3. Aplikacja ładuje zdjęcie do nakładki adnotacji
-4. Znaczniki czujników (A, B, C, D, E, F w zależności od potrzeb — do 6 czujników) i znacznik źródła są automatycznie umieszczane na podstawie twojego obliczenia
+4. Znaczniki czujników (A, B, C, D) i znacznik źródła są automatycznie umieszczane na podstawie twojego obliczenia
 5. Przeciągnij dowolny znacznik, aby dostroić położenie. Podczas dostrajania pozycja źródła jest ponownie obliczana z poprawionych pozycji czujników
 6. Dotknij **Zapisz**, aby zachować, lub **Powtórz**, aby spróbować ponownie
 
@@ -295,7 +295,7 @@ Dotknij przycisku **Drukuj wynik** na dowolnym ekranie wyników, aby wygenerowa�
 - Tekst wniosku
 - Wizualizacja (wykres geometrii)
 - Adnotowane zdjęcie (jeśli zrobiłeś jedno)
-- Linia stopki temperatury (jeśli kompensacja była aktywna)
+- Temperatura odniesienia (jeśli nie wynosi 20 °C)
 - Numer strony i linia kredytowa
 
 ### Format wyjściowy
@@ -321,7 +321,7 @@ Ustawienia → **Kopia zapasowa** → dotknij „Zapisz plik kopii zapasowej". A
 
 Ustawienia → **Przywróć** → wybierz plik kopii zapasowej z pamięci telefonu. Aplikacja importuje materiały niestandardowe, ulubione, historię i ustawienia.
 
-⚠️ **Przywracanie zastępuje twoje obecne dane.** Jeśli masz ważne pomiary na obecnym urządzeniu, najpierw zrób ich kopię zapasową przed przywracaniem z innej kopii zapasowej.
+**Przywracanie tylko dodaje to, czego brakuje.** Wszystko, co już jest na tym urządzeniu, pozostaje bez zmian.
 
 ---
 
@@ -335,7 +335,7 @@ Dostęp przez ikonę koła zębatego ⚙ w prawym górnym rogu. Ustawienia są m
 |---|---|
 | **Aktualizuj do Pro** | Kup lub dowiedz się o funkcjach Pro ($19,99) |
 | **Język** | Język wyświetlania aplikacji (30 obsługiwanych) |
-| **Motyw** | Jasny, Ciemny lub Auto (zgodnie z systemem) |
+| **Motyw** | Jasny lub ciemny: przycisk w prawym górnym rogu, obok ⚙ |
 | **Jednostka odległości** | cm lub cale |
 | **Temperatura odniesienia** | Aktywna temperatura dla kompensacji, -40 do +200 °C |
 | **Nagłówek raportu** | Niestandardowy tekst na górze generowanych raportów |
@@ -357,12 +357,8 @@ NVH Source Locator używa **modelu freemium z blokadą funkcji**:
 Pola wymagające Pro są rozproszone w:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - Trybach 3D i 3D+
-- Kopii zapasowej i Przywracaniu
-- Raportach PDF
-- Materiałach niestandardowych
-- Adnotacji zdjęć
 
-Darmowy użytkownik może OTWORZYĆ dowolną kartę i ZOBACZYĆ interfejs. Po prostu nie może wprowadzać wartości w pola wejściowe zablokowane dla Pro.
+Raporty, kopia zapasowa, własne materiały i opisywanie zdjęć są bezpłatne. Darmowy użytkownik może OTWORZYĆ dowolną kartę i ZOBACZYĆ interfejs. Po prostu nie może wprowadzać wartości w pola wejściowe zablokowane dla Pro.
 
 ![Pole zablokowane dla Pro](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Upewnij się, że używasz pliku kopii zapasowej wygenerowanego przez tę samą 
 
 1. Zweryfikuj, że jesteś zalogowany na to samo konto sklepu, z którego dokonano zakupu
 2. Zweryfikuj, że zakup nie został zwrócony lub nie wygasł
-3. Spróbuj odinstalować i ponownie zainstalować aplikację (zakup jest powiązany z kontem sklepu, a nie z instalacją aplikacji)
+3. Sprawdź połączenie z internetem, a następnie ponownie dotknij przycisku przywracania. Nie odinstalowuj aplikacji: usuwa to historię i własne materiały
 4. Skontaktuj się z support@evdiag.net, jeśli problem nie ustąpi
 
 ### Wejście numeryczne nieoczekiwanie przeskakuje do 0
 
-Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200).
+Z założenia: gdy opuszczasz pole numeryczne (dotykasz gdzie indziej), jeśli jest puste, ujemne lub zawiera tekst nienumeryczny, przeskakuje do 0. Zapobiega cichym, uszkodzonym obliczeniom z przypadkowo wyczyszczonych wejść. Wejście temperatury jest zwolnione (zamiast tego ogranicza się do -40/+200). Współrzędne czujników (X, Y, Z) są wyjątkiem: mogą być ujemne.
 
 ### Potrzebuję więcej pomocy
 

@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>표면 위의 X, Y</td>
+<td>A, B, C로부터의 거리</td>
 <td>예</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>3쌍에 대한 LSQ가 있는 X, Y</td>
+<td>A, B, C로부터의 거리 (LSQ: A–B, A–C, B–C)</td>
 <td>예</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro">Pro 모델</h2>
-<p><strong>기능 잠금 프리미엄</strong> ($19.99):
-- 무료: 2-Sensor 탭은 제한 없이 완전히 작동
-- Pro: 다른 탭은 액세스 가능하지만 탭하면 paywall을 표시하는 <strong>금색 자물쇠 필드</strong>가 있습니다</p>
-<p>Pro 잠금 해제: 3-Sensor부터 3D+까지, 사용자 정의 재료, 백업/복원, PDF 보고서, 사진 주석.</p>
+<p><strong>기능 잠금 프리미엄</strong> ($19.99):</p>
+<ul>
+<li>무료: 2-Sensor 탭은 제한 없이 완전히 작동</li>
+<li>Pro: 다른 탭은 액세스 가능하지만 탭하면 paywall을 표시하는 <strong>금색 자물쇠 필드</strong>가 있습니다</li>
+</ul>
+<p>Pro 잠금 해제: 3-Sensor부터 3D+까지. 보고서, 백업, 사용자 정의 재료, 사진 주석은 무료입니다.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="_4">보고서 및 백업</h2>
-<p>모든 결과 화면의 <strong>결과 인쇄</strong> 버튼 → 헤더, 입력, 결과, 시각화, 사진 (촬영한 경우), 온도 바닥글 (보정이 활성화된 경우)이 포함된 PDF.</p>
+<p>모든 결과 화면의 <strong>결과 인쇄</strong> 버튼 → 헤더, 입력, 결과, 시각화, 사진 (촬영한 경우), 기준 온도 (20 °C가 아닌 경우)이 포함된 PDF.</p>
 <p>설정 → 보고서 헤더에서 헤더를 사용자 정의합니다.</p>
 <p><strong>백업</strong>: 설정 → 백업 → 클라우드/이메일로 공유.<br />
 <strong>복원</strong>: 설정 → 복원 → 백업 파일 선택.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>결과가 범위를 벗어남?</strong> <code>tEvent</code> 부호 / 첫 번째 센서 / 센서 간격을 확인하세요</li>
 <li><strong>가장 가까운 재료가 잘못됨?</strong> 기준 온도가 실수로 설정되었을 수 있습니다 — 설정을 확인하세요</li>
-<li><strong>구매 복원 실패?</strong> 동일한 스토어 계정 확인; 계속되면 재설치</li>
+<li><strong>구매 복원 실패?</strong> 동일한 스토어 계정 확인. 인터넷 연결을 확인한 다음 복원을 다시 탭하세요. 앱을 제거하지 마세요. 기록과 사용자 지정 재료가 삭제됩니다</li>
 <li><strong>필드가 0으로 스냅됨?</strong> 빈/음수 입력은 포커스를 잃을 때 자동으로 스냅됩니다 — 값을 다시 입력</li>
 <li><strong>스테퍼 버튼이 사라짐?</strong> <code>data-step</code>이 있는 필드 옆에 나타납니다 — 누락된 경우 앱 재시작</li>
 <li><strong>오래된 온도 경고?</strong> 시작할 때마다 20으로 재설정됩니다 — 이 세션을 위해 다시 설정</li>

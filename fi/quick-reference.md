@@ -22,8 +22,8 @@ Yhden sivun yhteenveto. Täydet tiedot löytyvät **Käyttöopas** -tiedostosta.
 | Välilehti | Tuloste | Pro-kentät? |
 |---|---|---|
 | 2-Sensor | Etäisyys viivaa pitkin | Ei (täysin ilmainen) |
-| 3-Sensor | X, Y pinnalla | Kyllä |
-| 3-Sen+ | X, Y LSQ:lla 3 parista | Kyllä |
+| 3-Sensor | Etäisyydet antureista A, B ja C | Kyllä |
+| 3-Sen+ | Etäisyydet antureista A, B ja C (LSQ: A–B, A–C, B–C) | Kyllä |
 | 4-Sensor | X, Y kahdesta parista (A–B + C–D) | Kyllä |
 | 4-Sen+ | X, Y 4 anturista, mikä tahansa sijainti | Kyllä |
 | 3D | X, Y, Z 4 anturista | Kyllä |
@@ -62,7 +62,7 @@ Asetukset → Vertailulämpötila, alue **-40 - +200 °C**.
 - Ilmainen: 2-Sensor välilehti täysin toimiva, ei rajoituksia
 - Pro: Muut välilehdet käytettävissä, mutta sisältävät **kultaisia lukko-kenttiä**, jotka näyttävät paywallin napautettaessa
 
-Pro avaa: 3-Sensor - 3D+, mukautetut materiaalit, varmuuskopiointi/palautus, PDF-raportit, valokuvan annotointi.
+Pro avaa: 3-Sensor - 3D+. Raportit, varmuuskopio, omat materiaalit ja valokuvan merkintä ovat maksuttomia.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro avaa: 3-Sensor - 3D+, mukautetut materiaalit, varmuuskopiointi/palautus, PDF
 
 ## Raportit ja varmuuskopiointi
 
-**Tulosta tulos** -painike millä tahansa tulosnäytöllä → PDF, jossa on otsikko, syötteet, tulos, visualisointi, valokuva (jos otettu) ja lämpötila-alatunniste (kun kompensointi on aktiivinen).
+**Tulosta tulos** -painike millä tahansa tulosnäytöllä → PDF, jossa on otsikko, syötteet, tulos, visualisointi, valokuva (jos otettu) ja viitelämpötila (jos se ei ole 20 °C).
 
 Mukauta otsikkoa kohdassa Asetukset → Raportin otsikko.
 
@@ -91,7 +91,7 @@ Automaattinen palautus tapahtuu hiljaa, kun palaat sovellukseen lunastettuasi pr
 
 - **Tulos alueen ulkopuolella?** Tarkista `tEvent`-merkki / Ensimmäinen anturi / antureiden välimatka
 - **Väärä lähin materiaali?** Vertailulämpötila on todennäköisesti vahingossa asetettu — tarkista Asetukset
-- **Ostoksen palauttaminen epäonnistuu?** Vahvista sama kaupan tili; asenna uudelleen, jos ongelma jatkuu
+- **Ostoksen palauttaminen epäonnistuu?** Vahvista sama kaupan tili. Tarkista internetyhteys ja napauta palautusta uudelleen. Älä poista sovellusta: se poistaa historiasi ja omat materiaalisi
 - **Kenttä asetettu nollaan?** Tyhjät/negatiiviset syötteet asettuvat automaattisesti kohdistuksen menetyksessä — syötä arvo uudelleen
 - **Lisäyspainikkeet poissa?** Ne näkyvät `data-step`-kenttien vieressä — käynnistä sovellus uudelleen, jos puuttuvat
 - **Vanhentunut lämpötilavaroitus?** Palautuu 20:een jokaisella käynnistyksellä — aseta uudelleen tälle istunnolle

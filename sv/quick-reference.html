@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y på en yta</td>
+<td>Avstånd från A, B och C</td>
 <td>Ja</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y med LSQ över 3 par</td>
+<td>Avstånd från A, B och C (LSQ: A–B, A–C, B–C)</td>
 <td>Ja</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro-modell">Pro-modell</h2>
-<p><strong>Funktionslåst freemium</strong> ($19,99):
-- Gratis: 2-Sensor flik fullt funktionell, utan begränsningar
-- Pro: Andra flikar är tillgängliga men har <strong>fält med guldlås</strong> som visar paywall vid tryck</p>
-<p>Pro låser upp: 3-Sensor till 3D+, anpassade material, säkerhetskopiering/återställning, PDF-rapporter, fotoannotering.</p>
+<p><strong>Funktionslåst freemium</strong> ($19,99):</p>
+<ul>
+<li>Gratis: 2-Sensor flik fullt funktionell, utan begränsningar</li>
+<li>Pro: Andra flikar är tillgängliga men har <strong>fält med guldlås</strong> som visar paywall vid tryck</li>
+</ul>
+<p>Pro låser upp: 3-Sensor till 3D+. Rapporter, säkerhetskopiering, egna material och fotoannotering är gratis.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="rapporter-och-sakerhetskopiering">Rapporter och säkerhetskopiering</h2>
-<p><strong>Skriv ut resultat</strong>-knappen på vilken resultatskärm som helst → PDF med rubrik, indata, resultat, visualisering, foto (om taget) och temperaturfot (när kompensation är aktiv).</p>
+<p><strong>Skriv ut resultat</strong>-knappen på vilken resultatskärm som helst → PDF med rubrik, indata, resultat, visualisering, foto (om taget) och referenstemperatur (om den inte är 20 °C).</p>
 <p>Anpassa rubriken i Inställningar → Rapportrubrik.</p>
 <p><strong>Säkerhetskopiering</strong>: Inställningar → Säkerhetskopiering → dela till molnet/e-post.<br />
 <strong>Återställ</strong>: Inställningar → Återställ → välj säkerhetskopia.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Resultat utanför intervallet?</strong> Kontrollera tecknet på <code>tEvent</code> / Första sensor / sensoravstånd</li>
 <li><strong>Närmaste material fel?</strong> Referenstemperaturen är förmodligen oavsiktligt inställd — kontrollera Inställningar</li>
-<li><strong>Återställ köp misslyckas?</strong> Verifiera samma butikskonto; installera om om det kvarstår</li>
+<li><strong>Återställ köp misslyckas?</strong> Verifiera samma butikskonto. Kontrollera internetanslutningen och tryck på Återställ igen. Avinstallera inte appen: då raderas din historik och dina egna material</li>
 <li><strong>Fältet snappat till 0?</strong> Tomma/negativa indata snappar automatiskt vid fokusförlust — ange värdet igen</li>
 <li><strong>Stegknappar borta?</strong> De visas bredvid fält med <code>data-step</code> — starta om appen om de saknas</li>
 <li><strong>Föråldrad temperaturvarning?</strong> Återställs till 20 vid varje start — ställ in igen för denna session</li>

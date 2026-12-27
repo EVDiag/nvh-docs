@@ -218,11 +218,13 @@
 <li><strong>Cảm biến đầu tiên</strong>: cảm biến nào nghe sự kiện đầu tiên (A hoặc B)</li>
 </ul>
 <h3 id="buoc-4-oc-ket-qua">Bước 4: Đọc kết quả</h3>
-<p>Ứng dụng hiển thị vị trí nguồn là khoảng cách từ cảm biến A:
-- Kết quả = 0: nguồn ở cảm biến A
-- Kết quả = khoảng cách: nguồn ở cảm biến B
-- Kết quả ở giữa: nguồn ở giữa chúng
-- Kết quả ở ngoài: nguồn ở ngoài một trong các cảm biến (toast sẽ cảnh báo)</p>
+<p>Ứng dụng hiển thị vị trí nguồn là khoảng cách từ cảm biến A:</p>
+<ul>
+<li>Kết quả = 0: nguồn ở cảm biến A</li>
+<li>Kết quả = khoảng cách: nguồn ở cảm biến B</li>
+<li>Kết quả ở giữa: nguồn ở giữa chúng</li>
+<li>Kết quả ở ngoài: nguồn ở ngoài một trong các cảm biến (toast sẽ cảnh báo)</li>
+</ul>
 <p>Thẻ kết quả hiển thị cả hai khoảng cách (từ A, từ B) và cho biết cảm biến nào gần hơn.</p>
 <h3 id="buoc-5-tuy-chon-chu-thich-anh">Bước 5 (tùy chọn): Chú thích ảnh</h3>
 <p>Chạm vào <strong>📷 Chú thích ảnh</strong> để chụp ảnh thiết lập của bạn. Ứng dụng phủ các điểm đánh dấu cho cảm biến A, B và nguồn. Hữu ích cho báo cáo.</p>
@@ -234,12 +236,14 @@
 <p>Đặt ba cảm biến trên cấu trúc của bạn tạo thành tam giác. Đều, vuông, hoặc thường — ứng dụng xử lý tất cả các hình học.</p>
 <h3 id="nhap-du-lieu">Nhập dữ liệu</h3>
 <p>Trong phần <strong>Độ dài các cạnh tam giác</strong>, nhập khoảng cách vật lý cho cả ba cạnh (A–B, A–C, B–C).</p>
-<p>Cho mỗi cặp (A–B và A–C), nhập:
-- <strong>tCal</strong>: thời gian hiệu chuẩn (tự động điền từ vật liệu)
-- <strong>tEvent</strong>: sự khác biệt thời gian đo được cho sự kiện tiếng ồn
-- <strong>Cảm biến đầu tiên</strong>: cảm biến nào nghe đầu tiên</p>
+<p>Cho mỗi cặp (A–B và A–C), nhập:</p>
+<ul>
+<li><strong>tCal</strong>: thời gian hiệu chuẩn (tự động điền từ vật liệu)</li>
+<li><strong>tEvent</strong>: sự khác biệt thời gian đo được cho sự kiện tiếng ồn</li>
+<li><strong>Cảm biến đầu tiên</strong>: cảm biến nào nghe đầu tiên</li>
+</ul>
 <h3 id="oc-ket-qua">Đọc kết quả</h3>
-<p>Ứng dụng hiển thị vị trí nguồn là tọa độ X, Y so với cảm biến A (cảm biến A tại gốc, cảm biến B trên trục X). Hình ảnh hiển thị tất cả ba cảm biến và vị trí nguồn.</p>
+<p>Ứng dụng cho biết nguồn cách mỗi cảm biến (A, B và C) bao xa, và bản đồ cho biết nguồn ở đâu. Nếu hai vị trí khớp với các phép đo tốt như nhau, ứng dụng hiển thị cả hai. Hãy đo bằng <strong>4-Sen+</strong> để biết vị trí nào đúng.</p>
 <p><img alt="Kết quả tam giác" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Chế độ Pro+</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Cùng thiết lập tam giác như 3-Sensor, nhưng hiệu chuẩn VÀ đo cả ba cặp (A–B, A–C, B–C). Bộ giải sử dụng cả 3 TDOA trong khớp bình phương tối thiểu — bền vững hơn với nhiễu đo lường và vật liệu dị hướng. Các phần dư trên mỗi cặp được báo cáo để bạn có thể phát hiện các phép đo không nhất quán.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Đặt bốn cảm biến quanh khu vực:
-- <strong>A–B</strong> = cặp ngang (phía trái/phải)
-- <strong>C–D</strong> = cặp dọc (phía trên/dưới)</p>
+<p>Đặt bốn cảm biến quanh khu vực:</p>
+<ul>
+<li><strong>A–B</strong> = cặp ngang (phía trái/phải)</li>
+<li><strong>C–D</strong> = cặp dọc (phía trên/dưới)</li>
+</ul>
 <p>Chạy cặp A–B trước (ngang), sau đó cặp C–D (dọc). Bản đồ 2D hiển thị giao điểm. Mỗi cặp được hiệu chuẩn riêng — hữu ích khi vật liệu thay đổi qua cấu trúc.</p>
 <h3 id="4-sen-2d-nang-cao">4-Sen+ (2D Nâng cao)</h3>
 <p>Bốn cảm biến ở bất kỳ vị trí nào (không bắt buộc hình chữ nhật). Ghép A với mỗi B, C, D và hiệu chuẩn riêng. Bộ giải bình phương tối thiểu xác định thừa trung bình hóa nhiễu đo lường trên mỗi cặp và báo cáo các phần dư trên mỗi cặp.</p>
@@ -303,7 +309,7 @@
 <li>Một toast xác nhận: <em>"Nhôm đã áp dụng (6.284 m/s @ 60 °C) — đã cập nhật N cặp"</em></li>
 <li>Gợi ý "Vật liệu gần nhất" so sánh với tốc độ điều chỉnh theo nhiệt độ</li>
 <li>Các mục lịch sử đã lưu ghi lại nhiệt độ hoạt động</li>
-<li>Báo cáo bao gồm một dòng chân trang: <em>"Nhiệt độ tham chiếu: 60 °C, đã áp dụng bù"</em></li>
+<li>Báo cáo hiển thị nhiệt độ tham chiếu nếu không phải 20 °C</li>
 </ul>
 <h3 id="at-lai-khi-khoi-ong-ung-dung">Đặt lại khi khởi động ứng dụng</h3>
 <p>Nhiệt độ tham chiếu <strong>luôn đặt lại về 20 °C</strong> khi bạn khởi động ứng dụng. Điều này ngăn các cài đặt cũ từ phiên đo trước đây ảnh hưởng âm thầm đến công việc hôm nay. Một ghi chú in nghiêng nhỏ trong Cài đặt nhắc bạn về hành vi này.</p>
@@ -312,14 +318,14 @@
 <p>Hầu hết các vật liệu phi kim không có hệ số nhiệt độ đáng tin cậy được công bố. Ứng dụng hiển thị huy hiệu <strong>"ref only"</strong> cho những loại này — tốc độ được liệt kê của chúng được sử dụng bất kể cài đặt nhiệt độ. Nếu bạn cần các phép đo chính xác ở nhiệt độ không phải phòng cho các vật liệu này, thực hiện hiệu chuẩn tại chỗ và lưu kết quả như một vật liệu tùy chỉnh.</p>
 <hr />
 <h2 id="photo-annotation">Chú thích ảnh</h2>
-<p>Sau khi tính toán thành công, chạm vào nút <strong>📷 Chú thích ảnh</strong> để phủ các điểm đánh dấu cảm biến và nguồn trên một ảnh thiết lập của bạn.</p>
+<p>Sau khi tính toán thành công, chạm vào nút <strong>📷 Chú thích ảnh</strong> để phủ các điểm đánh dấu cảm biến và nguồn trên một ảnh thiết lập của bạn. Chú thích ảnh có ở mọi chế độ trừ 3D và 3D+.</p>
 <p><img alt="Chú thích ảnh" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="luong">Luồng</h3>
 <ol>
 <li>Chạm vào <strong>Chú thích ảnh</strong> — máy ảnh hệ thống mở ra</li>
 <li>Chụp ảnh vị trí cảm biến của bạn</li>
 <li>Ứng dụng tải ảnh vào lớp chú thích</li>
-<li>Các điểm đánh dấu cảm biến (A, B, C, D, E, F khi áp dụng — tối đa 6 cảm biến) và điểm đánh dấu nguồn tự động được đặt dựa trên tính toán của bạn</li>
+<li>Các điểm đánh dấu cảm biến (A, B, C, D) và điểm đánh dấu nguồn tự động được đặt dựa trên tính toán của bạn</li>
 <li>Kéo bất kỳ điểm đánh dấu nào để tinh chỉnh vị trí. Khi bạn điều chỉnh, vị trí nguồn được tính lại từ các vị trí cảm biến đã sửa</li>
 <li>Chạm vào <strong>Lưu</strong> để giữ, hoặc <strong>Chụp lại</strong> để thử lại</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Văn bản kết luận</li>
 <li>Hình ảnh (biểu đồ hình học)</li>
 <li>Ảnh có chú thích (nếu bạn đã chụp)</li>
-<li>Dòng chân trang nhiệt độ (nếu bù đang hoạt động)</li>
+<li>Nhiệt độ tham chiếu (nếu không phải 20 °C)</li>
 <li>Số trang và dòng tín dụng</li>
 </ul>
 <h3 id="inh-dang-au-ra">Định dạng đầu ra</h3>
@@ -354,7 +360,7 @@
 <p>Cài đặt → <strong>Sao lưu</strong> → chạm "Lưu tệp sao lưu". Ứng dụng tạo tệp JSON và mở bảng chia sẻ của điện thoại bạn. Lưu vào ổ đám mây của bạn (Google Drive, iCloud, OneDrive), gửi email cho bản thân, hoặc chuyển bằng bất kỳ cách nào bạn thích.</p>
 <h3 id="khoi-phuc">Khôi phục</h3>
 <p>Cài đặt → <strong>Khôi phục</strong> → chọn tệp sao lưu từ bộ nhớ điện thoại của bạn. Ứng dụng nhập vật liệu tùy chỉnh, yêu thích, lịch sử và cài đặt.</p>
-<p>⚠️ <strong>Khôi phục thay thế dữ liệu hiện tại của bạn.</strong> Nếu bạn có các phép đo quan trọng trên thiết bị hiện tại, hãy sao lưu chúng trước khi khôi phục từ một bản sao lưu khác.</p>
+<p><strong>Khôi phục chỉ thêm những gì còn thiếu.</strong> Mọi thứ đã có trên thiết bị này được giữ nguyên.</p>
 <hr />
 <h2 id="settings">Cài đặt</h2>
 <p>Truy cập qua biểu tượng bánh răng ⚙ ở góc trên bên phải. Cài đặt là một modal, không phải tab.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Chủ đề</strong></td>
-<td>Sáng, Tối, hoặc Tự động (theo hệ thống)</td>
+<td>Sáng hoặc tối: nút ở góc trên bên phải, cạnh ⚙</td>
 </tr>
 <tr>
 <td><strong>Đơn vị khoảng cách</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Tất cả các tab khác có các trường nhập cụ thể bị khóa. Paywall xuất hiện khi người dùng miễn phí chạm vào trường bị khóa</li>
 </ul>
 <h3 id="nhung-gi-bi-khoa">Những gì bị khóa</h3>
-<p>Các trường yêu cầu Pro được phân tán trên:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- Chế độ 3D và 3D+
-- Sao lưu và Khôi phục
-- Báo cáo PDF
-- Vật liệu tùy chỉnh
-- Chú thích ảnh</p>
-<p>Người dùng miễn phí có thể MỞ bất kỳ tab nào và XEM giao diện. Họ chỉ không thể nhập giá trị vào các trường nhập bị khóa Pro.</p>
+<p>Các trường yêu cầu Pro được phân tán trên:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>Chế độ 3D và 3D+</li>
+</ul>
+<p>Báo cáo, sao lưu, vật liệu tùy chỉnh và chú thích ảnh đều miễn phí. Người dùng miễn phí có thể MỞ bất kỳ tab nào và XEM giao diện. Họ chỉ không thể nhập giá trị vào các trường nhập bị khóa Pro.</p>
 <p><img alt="Trường bị khóa Pro" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall">Paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Khi người dùng miễn phí chạm vào trường bị khóa, paywall trượt vào hiển thị:
-- Biểu tượng ứng dụng với huy hiệu PRO
-- Danh sách tính năng
-- Nút mở khóa với giá ($19,99 mặc định; có thể thay đổi theo khu vực)
-- Đổi mã khuyến mãi (chỉ Android — iOS sử dụng luồng Offer Code riêng của Apple)
-- Liên kết khuyến mãi tùy chọn đến các kênh cộng đồng</p>
+<p>Khi người dùng miễn phí chạm vào trường bị khóa, paywall trượt vào hiển thị:</p>
+<ul>
+<li>Biểu tượng ứng dụng với huy hiệu PRO</li>
+<li>Danh sách tính năng</li>
+<li>Nút mở khóa với giá ($19,99 mặc định; có thể thay đổi theo khu vực)</li>
+<li>Đổi mã khuyến mãi (chỉ Android — iOS sử dụng luồng Offer Code riêng của Apple)</li>
+<li>Liên kết khuyến mãi tùy chọn đến các kênh cộng đồng</li>
+</ul>
 <h3 id="mua-pro">Mua Pro</h3>
 <p>Chạm vào bất kỳ trường bị khóa nào, hoặc chạm vào <strong>Nâng cấp lên Pro</strong> trong Cài đặt. Sử dụng hệ thống thanh toán chính thức của nền tảng của bạn (Google Play trên Android, Apple App Store trên iOS).</p>
 <h3 id="khoi-phuc-pro-tren-thiet-bi-moi">Khôi phục Pro trên thiết bị mới</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Tab Help và hướng dẫn</h2>
 <p>Tab <strong>Help</strong> bao gồm hướng dẫn trong ứng dụng, hướng dẫn thực hành tốt nhất và thông tin tham khảo.</p>
 <p><img alt="Tab Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Các chủ đề được bao quát:
-- Thiết bị bạn cần
-- Cách đặt cảm biến để có độ chính xác tốt nhất
-- Mẹo hiệu chuẩn
-- Các kịch bản đo phổ biến
-- Mẹo cho phép tam giác và vị trí 3D
-- Đi dây cáp và chất lượng tín hiệu</p>
+<p>Các chủ đề được bao quát:</p>
+<ul>
+<li>Thiết bị bạn cần</li>
+<li>Cách đặt cảm biến để có độ chính xác tốt nhất</li>
+<li>Mẹo hiệu chuẩn</li>
+<li>Các kịch bản đo phổ biến</li>
+<li>Mẹo cho phép tam giác và vị trí 3D</li>
+<li>Đi dây cáp và chất lượng tín hiệu</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Khắc phục sự cố</h2>
 <h3 id="ket-qua-tinh-toan-sai-hoac-khong-co-y-nghia">Kết quả tính toán sai hoặc không có ý nghĩa</h3>
@@ -465,10 +473,12 @@
 <li>Xác minh các phép đo khoảng cách của bạn. Lỗi vài mm sẽ lan truyền.</li>
 </ol>
 <h3 id="toast-noi-ket-qua-ngoai-pham-vi">Toast nói "Kết quả ngoài phạm vi"</h3>
-<p>Toán học nói nguồn không nằm giữa các cảm biến của bạn. Nguyên nhân có thể:
-- Nguồn thực sự ở ngoài đường/mặt phẳng cảm biến
-- Một trong các đầu vào của bạn sai
-- Tốc độ hiệu chuẩn quá xa với thực tế</p>
+<p>Toán học nói nguồn không nằm giữa các cảm biến của bạn. Nguyên nhân có thể:</p>
+<ul>
+<li>Nguồn thực sự ở ngoài đường/mặt phẳng cảm biến</li>
+<li>Một trong các đầu vào của bạn sai</li>
+<li>Tốc độ hiệu chuẩn quá xa với thực tế</li>
+</ul>
 <h3 id="goi-y-toc-o-tinh-toan-hien-thi-mau-canh-bao">Gợi ý tốc độ tính toán hiển thị màu cảnh báo</h3>
 <p>Tốc độ âm thanh ngụ ý từ đầu vào của bạn xa với bất kỳ vật liệu phổ biến nào (dưới 50 m/s hoặc trên 20.000 m/s). Kiểm tra đầu vào — có khả năng là lỗi gõ trong tCal hoặc khoảng cách.</p>
 <h3 id="bo-chon-materials-hien-thi-toc-o-khac-voi-mong-oi">Bộ chọn Materials hiển thị tốc độ khác với mong đợi</h3>
@@ -483,17 +493,19 @@
 <ol>
 <li>Xác minh bạn đã đăng nhập vào cùng tài khoản cửa hàng mà bạn đã sử dụng để mua</li>
 <li>Xác minh việc mua không được hoàn lại hoặc đã hết hạn</li>
-<li>Thử gỡ cài đặt và cài đặt lại ứng dụng (việc mua được liên kết với tài khoản cửa hàng của bạn, không phải cài đặt ứng dụng)</li>
+<li>Kiểm tra kết nối Internet, rồi nhấn Khôi phục lần nữa. Đừng gỡ cài đặt ứng dụng: việc đó xóa lịch sử và vật liệu tùy chỉnh của bạn</li>
 <li>Liên hệ support@evdiag.net nếu tiếp tục</li>
 </ol>
 <h3 id="au-vao-so-nhay-ve-0-bat-ngo">Đầu vào số nhảy về 0 bất ngờ</h3>
-<p>Theo thiết kế: khi bạn rời khỏi trường số (chạm vào nơi khác), nếu nó trống, âm, hoặc chứa văn bản không phải số, nó nhảy về 0. Ngăn chặn các phép tính bị hỏng âm thầm từ các đầu vào bị xóa ngẫu nhiên. Đầu vào nhiệt độ được miễn (thay vào đó giới hạn ở -40/+200).</p>
+<p>Theo thiết kế: khi bạn rời khỏi trường số (chạm vào nơi khác), nếu nó trống, âm, hoặc chứa văn bản không phải số, nó nhảy về 0. Ngăn chặn các phép tính bị hỏng âm thầm từ các đầu vào bị xóa ngẫu nhiên. Đầu vào nhiệt độ được miễn (thay vào đó giới hạn ở -40/+200). Tọa độ cảm biến (X, Y, Z) là ngoại lệ: chúng có thể là số âm.</p>
 <h3 id="can-them-tro-giup">Cần thêm trợ giúp</h3>
-<p>Liên hệ <code>support@evdiag.net</code> với:
-- Kiểu thiết bị và phiên bản OS của bạn
-- Phiên bản ứng dụng (Cài đặt → cuối trang)
-- Mô tả những gì bạn đã thử
-- Ảnh chụp màn hình nếu có thể</p>
+<p>Liên hệ <code>support@evdiag.net</code> với:</p>
+<ul>
+<li>Kiểu thiết bị và phiên bản OS của bạn</li>
+<li>Phiên bản ứng dụng (Cài đặt → cuối trang)</li>
+<li>Mô tả những gì bạn đã thử</li>
+<li>Ảnh chụp màn hình nếu có thể</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator được phát triển bởi EVDiag. Truy cập https://evdiag.net để cập nhật và tài nguyên.</em></p>
 

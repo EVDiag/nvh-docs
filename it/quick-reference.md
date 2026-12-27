@@ -22,8 +22,8 @@ Un riepilogo di una pagina. Per i dettagli completi, vedere **Guida Utente**.
 | Scheda | Output | Campi Pro? |
 |---|---|---|
 | 2-Sensor | Distanza lungo una linea | No (completamente gratuito) |
-| 3-Sensor | X, Y su una superficie | Sì |
-| 3-Sen+ | X, Y con LSQ su 3 coppie | Sì |
+| 3-Sensor | Distanze da A, B e C | Sì |
+| 3-Sen+ | Distanze da A, B e C (LSQ: A–B, A–C, B–C) | Sì |
 | 4-Sensor | X, Y da due coppie (A–B + C–D) | Sì |
 | 4-Sen+ | X, Y da 4 sensori, posizione libera | Sì |
 | 3D | X, Y, Z da 4 sensori | Sì |
@@ -62,7 +62,7 @@ Impostazioni → Temperatura di riferimento, intervallo **da -40 a +200 °C**.
 - Gratuito: scheda 2-Sensor completamente funzionante, senza limiti
 - Pro: Altre schede accessibili ma con **campi con lucchetto dorato** che mostrano il paywall al tocco
 
-Pro sblocca: da 3-Sensor a 3D+, materiali personalizzati, backup/ripristino, report PDF, annotazione foto.
+Pro sblocca: da 3-Sensor a 3D+. Report, backup, materiali personalizzati e annotazione delle foto sono gratuiti.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro sblocca: da 3-Sensor a 3D+, materiali personalizzati, backup/ripristino, rep
 
 ## Report e backup
 
-Pulsante **Stampa risultato** su qualsiasi schermata dei risultati → PDF con intestazione, input, risultato, visualizzazione, foto (se scattata) e piè di pagina con temperatura (quando la compensazione è attiva).
+Pulsante **Stampa risultato** su qualsiasi schermata dei risultati → PDF con intestazione, input, risultato, visualizzazione, foto (se scattata) e temperatura di riferimento (se non è di 20 °C).
 
 Personalizza l'intestazione in Impostazioni → Intestazione report.
 
@@ -91,7 +91,7 @@ Il ripristino automatico avviene silenziosamente quando torni all'app dopo aver 
 
 - **Risultato fuori dall'intervallo?** Controlla il segno di `tEvent` / Primo sensore / distanza tra i sensori
 - **Materiale più vicino errato?** La temperatura di riferimento è probabilmente impostata accidentalmente — controlla le impostazioni
-- **Il ripristino dell'acquisto non riesce?** Verifica lo stesso account dello store; reinstalla se persiste
+- **Il ripristino dell'acquisto non riesce?** Verifica lo stesso account dello store. Controlla la connessione a Internet, poi tocca di nuovo Ripristina. Non disinstallare l'app: così si cancellano la cronologia e i materiali personalizzati
 - **Campo impostato a 0?** Gli input vuoti/negativi si impostano automaticamente alla perdita di focus — reinserisci il valore
 - **Pulsanti dello stepper scomparsi?** Appaiono accanto ai campi con `data-step` — riavvia l'app se mancano
 - **Avviso di temperatura obsoleta?** Si reimposta a 20 ad ogni avvio — impostala di nuovo per questa sessione

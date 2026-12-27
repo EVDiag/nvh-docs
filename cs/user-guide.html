@@ -218,11 +218,13 @@
 <li><strong>První senzor</strong>: který senzor událost slyšel jako první (A nebo B)</li>
 </ul>
 <h3 id="krok-4-precist-vysledek">Krok 4: Přečíst výsledek</h3>
-<p>Aplikace zobrazí polohu zdroje jako vzdálenost od senzoru A:
-- Výsledek = 0: zdroj je u senzoru A
-- Výsledek = vzdálenost: zdroj je u senzoru B
-- Výsledek mezi: zdroj je mezi nimi
-- Výsledek mimo: zdroj je za jedním ze senzorů (toast varuje)</p>
+<p>Aplikace zobrazí polohu zdroje jako vzdálenost od senzoru A:</p>
+<ul>
+<li>Výsledek = 0: zdroj je u senzoru A</li>
+<li>Výsledek = vzdálenost: zdroj je u senzoru B</li>
+<li>Výsledek mezi: zdroj je mezi nimi</li>
+<li>Výsledek mimo: zdroj je za jedním ze senzorů (toast varuje)</li>
+</ul>
 <p>Karta výsledku zobrazuje obě vzdálenosti (od A, od B) a označuje, který senzor je blíže.</p>
 <h3 id="krok-5-volitelny-anotovat-fotografii">Krok 5 (volitelný): Anotovat fotografii</h3>
 <p>Klepnutím na <strong>📷 Anotovat fotografii</strong> pořídíte fotografii své sestavy. Aplikace překryje značky pro senzory A, B a zdroj. Užitečné pro reporty.</p>
@@ -234,12 +236,14 @@
 <p>Umístěte tři senzory na svou strukturu tvořící trojúhelník. Rovnoramenný, pravoúhlý nebo různostranný — aplikace zvládne všechny geometrie.</p>
 <h3 id="zadat-data">Zadat data</h3>
 <p>V sekci <strong>Délky stran trojúhelníku</strong> zadejte fyzickou vzdálenost pro všechny tři strany (A–B, A–C, B–C).</p>
-<p>Pro každý pár (A–B a A–C) zadejte:
-- <strong>tCal</strong>: kalibrační čas (automaticky vyplněn z materiálu)
-- <strong>tEvent</strong>: naměřený časový rozdíl pro událost hluku
-- <strong>První senzor</strong>: který ji slyšel jako první</p>
+<p>Pro každý pár (A–B a A–C) zadejte:</p>
+<ul>
+<li><strong>tCal</strong>: kalibrační čas (automaticky vyplněn z materiálu)</li>
+<li><strong>tEvent</strong>: naměřený časový rozdíl pro událost hluku</li>
+<li><strong>První senzor</strong>: který ji slyšel jako první</li>
+</ul>
 <h3 id="precist-vysledek">Přečíst výsledek</h3>
-<p>Aplikace zobrazí polohu zdroje jako souřadnice X, Y vzhledem k senzoru A (senzor A v počátku, senzor B na ose X). Vizualizace ukazuje všechny tři senzory a polohu zdroje.</p>
+<p>Aplikace ukazuje, jak daleko je zdroj od každého senzoru (A, B a C), a mapa ukazuje, kde leží. Pokud měřením odpovídají stejně dobře dvě polohy, aplikace zobrazí obě. Která je správná, zjistíte měřením v režimu <strong>4-Sen+</strong>.</p>
 <p><img alt="Výsledek trojúhelníku" src="../screenshots/04-triangle-result.png" /></p>
 <hr />
 <h2 id="pro-modes">Režimy Pro+</h2>
@@ -247,9 +251,11 @@
 <h3 id="3-sen-pro">3-Sen+ (Pro)</h3>
 <p>Stejné nastavení trojúhelníku jako 3-Sensor, ale kalibrujte A měřte všechny tři páry (A–B, A–C, B–C). Řešení používá všechny 3 TDOA v aproximaci metodou nejmenších čtverců — odolnější proti měřicímu šumu a anizotropním materiálům. Rezidua pro každý pár jsou hlášena, takže můžete odhalit nekonzistentní měření.</p>
 <h3 id="4-sensor">4-Sensor</h3>
-<p>Umístěte čtyři senzory kolem oblasti:
-- <strong>A–B</strong> = horizontální pár (levé/pravé strany)
-- <strong>C–D</strong> = vertikální pár (horní/spodní strany)</p>
+<p>Umístěte čtyři senzory kolem oblasti:</p>
+<ul>
+<li><strong>A–B</strong> = horizontální pár (levé/pravé strany)</li>
+<li><strong>C–D</strong> = vertikální pár (horní/spodní strany)</li>
+</ul>
 <p>Nejprve spusťte pár A–B (horizontální), pak pár C–D (vertikální). 2D mapa zobrazuje průsečík. Každý pár se kalibruje samostatně — užitečné, když se materiál mění napříč strukturou.</p>
 <h3 id="4-sen-pokrocily-2d">4-Sen+ (Pokročilý 2D)</h3>
 <p>Čtyři senzory v libovolných pozicích (nejsou nuceně pravoúhlé). Spárujte A s každým z B, C, D a kalibrujte samostatně. Přeurčené řešení metodou nejmenších čtverců průměruje měřicí šum mezi páry a hlásí rezidua pro každý pár.</p>
@@ -303,7 +309,7 @@
 <li>Toast potvrzuje: <em>„Hliník aplikován (6 284 m/s @ 60 °C) — aktualizováno N párů"</em></li>
 <li>Náznak „Nejbližší materiál" porovnává s teplotně upravenými rychlostmi</li>
 <li>Uložené záznamy historie zaznamenávají aktivní teplotu</li>
-<li>Reporty obsahují řádek zápatí: <em>„Referenční teplota: 60 °C, aplikována kompenzace"</em></li>
+<li>Zprávy uvádějí referenční teplotu, pokud není 20 °C</li>
 </ul>
 <h3 id="reset-pri-startu-aplikace">Reset při startu aplikace</h3>
 <p>Referenční teplota <strong>se vždy resetuje na 20 °C</strong> při startu aplikace. To zabraňuje, aby zastaralá nastavení z minulé měřicí relace tiše ovlivňovala dnešní práci. Malá kurziva v Nastavení vám připomíná toto chování.</p>
@@ -312,14 +318,14 @@
 <p>Většina nekovových materiálů nemá spolehlivé publikované teplotní koeficienty. Aplikace pro ně zobrazuje odznak <strong>„ref only"</strong> — jejich uvedená rychlost se používá bez ohledu na nastavení teploty. Pokud potřebujete přesná měření při ne-pokojových teplotách pro tyto materiály, proveďte in-situ kalibraci a uložte výsledek jako vlastní materiál.</p>
 <hr />
 <h2 id="photo-annotation">Anotace fotografie</h2>
-<p>Po úspěšném výpočtu klepněte na tlačítko <strong>📷 Anotovat fotografii</strong>, abyste překryli značky senzorů a zdroje na fotografii vaší sestavy.</p>
+<p>Po úspěšném výpočtu klepněte na tlačítko <strong>📷 Anotovat fotografii</strong>, abyste překryli značky senzorů a zdroje na fotografii vaší sestavy. Popis fotografií je k dispozici ve všech režimech kromě 3D a 3D+.</p>
 <p><img alt="Anotace fotografie" src="../screenshots/08-photo-annotation.png" /></p>
 <h3 id="postup">Postup</h3>
 <ol>
 <li>Klepněte na <strong>Anotovat fotografii</strong> — otevře se systémová kamera</li>
 <li>Pořiďte fotografii umístění senzorů</li>
 <li>Aplikace načte fotografii do překryvné anotace</li>
-<li>Značky senzorů (A, B, C, D, E, F podle potřeby — až 6 senzorů) a značka zdroje se automaticky umístí na základě vašeho výpočtu</li>
+<li>Značky senzorů (A, B, C, D) a značka zdroje se automaticky umístí na základě vašeho výpočtu</li>
 <li>Přetáhněte libovolnou značku pro jemné nastavení polohy. Při úpravě se poloha zdroje přepočítává z opravených pozic senzorů</li>
 <li>Klepněte na <strong>Uložit</strong> pro zachování nebo <strong>Pořídit znovu</strong> pro nový pokus</li>
 </ol>
@@ -337,7 +343,7 @@
 <li>Text závěru</li>
 <li>Vizualizace (geometrický graf)</li>
 <li>Anotovaná fotografie (pokud jste ji pořídili)</li>
-<li>Řádek zápatí s teplotou (pokud byla kompenzace aktivní)</li>
+<li>Referenční teplota (pokud není 20 °C)</li>
 <li>Číslo stránky a řádek se zaslouženými údaji</li>
 </ul>
 <h3 id="format-vystupu">Formát výstupu</h3>
@@ -354,7 +360,7 @@
 <p>Nastavení → <strong>Záloha</strong> → klepněte na „Uložit záložní soubor". Aplikace vygeneruje JSON soubor a otevře sdílecí list vašeho telefonu. Uložte jej do svého cloudového úložiště (Google Drive, iCloud, OneDrive), pošlete si jej e-mailem nebo přeneste jakkoliv chcete.</p>
 <h3 id="obnova">Obnova</h3>
 <p>Nastavení → <strong>Obnova</strong> → vyberte záložní soubor z úložiště vašeho telefonu. Aplikace importuje vlastní materiály, oblíbené, historii a nastavení.</p>
-<p>⚠️ <strong>Obnova nahradí vaše aktuální data.</strong> Pokud máte na aktuálním zařízení důležitá měření, nejprve je zálohujte před obnovením z jiné zálohy.</p>
+<p><strong>Obnovení pouze doplní, co chybí.</strong> Vše, co už v tomto zařízení je, zůstane beze změny.</p>
 <hr />
 <h2 id="settings">Nastavení</h2>
 <p>Přístup přes ikonu ozubeného kola ⚙ v pravém horním rohu. Nastavení je modální, ne záložka.</p>
@@ -377,7 +383,7 @@
 </tr>
 <tr>
 <td><strong>Téma</strong></td>
-<td>Světlé, Tmavé nebo Auto (následovat systém)</td>
+<td>Světlý nebo tmavý: tlačítko vpravo nahoře vedle ⚙</td>
 </tr>
 <tr>
 <td><strong>Jednotka vzdálenosti</strong></td>
@@ -413,23 +419,23 @@
 <li><strong>Pro</strong>: Všechny ostatní záložky mají konkrétní vstupní pole zamčená. Paywall se zobrazí, když uživatel s bezplatnou verzí klepne na zamčené pole</li>
 </ul>
 <h3 id="co-je-zamcene">Co je zamčené</h3>
-<p>Pole vyžadující Pro jsou rozptýlena v:
-- 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
-- Režimy 3D a 3D+
-- Záloha a Obnova
-- PDF reporty
-- Vlastní materiály
-- Anotace fotografie</p>
-<p>Uživatel s bezplatnou verzí může OTEVŘÍT libovolnou záložku a VIDĚT rozhraní. Prostě nemůže zadávat hodnoty do Pro-zamčených vstupních polí.</p>
+<p>Pole vyžadující Pro jsou rozptýlena v:</p>
+<ul>
+<li>3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+</li>
+<li>Režimy 3D a 3D+</li>
+</ul>
+<p>Zprávy, záloha, vlastní materiály a popis fotografií jsou zdarma. Uživatel s bezplatnou verzí může OTEVŘÍT libovolnou záložku a VIDĚT rozhraní. Prostě nemůže zadávat hodnoty do Pro-zamčených vstupních polí.</p>
 <p><img alt="Pro-zamčené pole" src="../screenshots/11-pro-locked-field.png" /></p>
 <h3 id="paywall">Paywall</h3>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
-<p>Když uživatel s bezplatnou verzí klepne na zamčené pole, paywall vyjede a zobrazí:
-- Ikonu aplikace s odznakem PRO
-- Seznam funkcí
-- Tlačítko odemčení s cenou ($19,99 výchozí; může se lišit podle regionu)
-- Uplatnění promo kódu (pouze Android — iOS používá samostatný tok Offer Code od Apple)
-- Volitelný promo odkaz na komunitní kanály</p>
+<p>Když uživatel s bezplatnou verzí klepne na zamčené pole, paywall vyjede a zobrazí:</p>
+<ul>
+<li>Ikonu aplikace s odznakem PRO</li>
+<li>Seznam funkcí</li>
+<li>Tlačítko odemčení s cenou ($19,99 výchozí; může se lišit podle regionu)</li>
+<li>Uplatnění promo kódu (pouze Android — iOS používá samostatný tok Offer Code od Apple)</li>
+<li>Volitelný promo odkaz na komunitní kanály</li>
+</ul>
 <h3 id="nakup-pro">Nákup Pro</h3>
 <p>Klepněte na libovolné zamčené pole nebo klepněte na <strong>Upgrade na Pro</strong> v Nastavení. Používá oficiální platební systém vaší platformy (Google Play na Androidu, Apple App Store na iOS).</p>
 <h3 id="obnoveni-pro-na-novem-zarizeni">Obnovení Pro na novém zařízení</h3>
@@ -449,13 +455,15 @@
 <h2 id="help-tab-and-tutorials">Záložka Help a návody</h2>
 <p>Záložka <strong>Help</strong> obsahuje návody v aplikaci, příručky nejlepších postupů a referenční informace.</p>
 <p><img alt="Záložka Help" src="../screenshots/10-help-tab.png" /></p>
-<p>Pokryté témata:
-- Jaké vybavení potřebujete
-- Jak umístit senzory pro nejlepší přesnost
-- Tipy pro kalibraci
-- Běžné měřicí scénáře
-- Tipy pro triangulaci a 3D umístění
-- Vedení kabelů a kvalita signálu</p>
+<p>Pokryté témata:</p>
+<ul>
+<li>Jaké vybavení potřebujete</li>
+<li>Jak umístit senzory pro nejlepší přesnost</li>
+<li>Tipy pro kalibraci</li>
+<li>Běžné měřicí scénáře</li>
+<li>Tipy pro triangulaci a 3D umístění</li>
+<li>Vedení kabelů a kvalita signálu</li>
+</ul>
 <hr />
 <h2 id="troubleshooting">Řešení problémů</h2>
 <h3 id="vysledek-vypoctu-je-spatny-nebo-nedava-smysl">Výsledek výpočtu je špatný nebo nedává smysl</h3>
@@ -465,10 +473,12 @@
 <li>Ověřte měření vzdálenosti. Chyby několika mm se šíří.</li>
 </ol>
 <h3 id="toast-rika-vysledek-mimo-rozsah">Toast říká „Výsledek mimo rozsah"</h3>
-<p>Matematika říká, že zdroj není mezi vašimi senzory. Možné příčiny:
-- Zdroj je skutečně mimo linii/rovinu senzorů
-- Jeden z vašich vstupů je špatně
-- Kalibrační rychlost je příliš daleko od reality</p>
+<p>Matematika říká, že zdroj není mezi vašimi senzory. Možné příčiny:</p>
+<ul>
+<li>Zdroj je skutečně mimo linii/rovinu senzorů</li>
+<li>Jeden z vašich vstupů je špatně</li>
+<li>Kalibrační rychlost je příliš daleko od reality</li>
+</ul>
 <h3 id="napoveda-vypoctene-rychlosti-zobrazuje-varovnou-barvu">Nápověda vypočtené rychlosti zobrazuje varovnou barvu</h3>
 <p>Implikovaná rychlost zvuku z vašich vstupů je daleko od jakéhokoliv běžného materiálu (méně než 50 m/s nebo více než 20 000 m/s). Zkontrolujte vstupy — pravděpodobně překlep v tCal nebo vzdálenosti.</p>
 <h3 id="vyber-materials-zobrazuje-jine-rychlosti-nez-ocekavane">Výběr Materials zobrazuje jiné rychlosti než očekávané</h3>
@@ -483,17 +493,19 @@
 <ol>
 <li>Ověřte, že jste přihlášeni ke stejnému účtu obchodu, který jste použili k nákupu</li>
 <li>Ověřte, že nákup nebyl refundován nebo nevypršel</li>
-<li>Zkuste aplikaci odinstalovat a přeinstalovat (nákup je vázán na váš účet obchodu, ne na instalaci aplikace)</li>
+<li>Zkontrolujte připojení k internetu a znovu klepněte na obnovení. Aplikaci neodinstalujte: tím se smaže historie i vlastní materiály</li>
 <li>Pokud problém přetrvává, kontaktujte support@evdiag.net</li>
 </ol>
 <h3 id="ciselny-vstup-se-neocekavane-meni-na-0">Číselný vstup se neočekávaně mění na 0</h3>
-<p>Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200).</p>
+<p>Záměrně: když opustíte číselné pole (klepnete jinam) a je prázdné, záporné nebo obsahuje nečíselný text, přepne se na 0. Zabraňuje tichým rozbitým výpočtům z náhodně vymazaných vstupů. Vstup teploty je výjimkou (místo toho se omezí na -40/+200). Souřadnice senzorů (X, Y, Z) jsou výjimkou: mohou být záporné.</p>
 <h3 id="potrebuji-dalsi-pomoc">Potřebuji další pomoc</h3>
-<p>Kontaktujte <code>support@evdiag.net</code> s:
-- Modelem zařízení a verzí OS
-- Verzí aplikace (Nastavení → spodek stránky)
-- Popisem toho, co jste zkusili
-- Snímky obrazovky, pokud možno</p>
+<p>Kontaktujte <code>support@evdiag.net</code> s:</p>
+<ul>
+<li>Modelem zařízení a verzí OS</li>
+<li>Verzí aplikace (Nastavení → spodek stránky)</li>
+<li>Popisem toho, co jste zkusili</li>
+<li>Snímky obrazovky, pokud možno</li>
+</ul>
 <hr />
 <p><em>NVH Source Locator je vyvíjen společností EVDiag. Navštivte https://evdiag.net pro aktualizace a zdroje.</em></p>
 

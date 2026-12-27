@@ -22,8 +22,8 @@ Jednostránkový přehled. Úplné podrobnosti naleznete v **Uživatelská pří
 | Záložka | Výstup | Pole Pro? |
 |---|---|---|
 | 2-Sensor | Vzdálenost podél čáry | Ne (zcela zdarma) |
-| 3-Sensor | X, Y na ploše | Ano |
-| 3-Sen+ | X, Y s LSQ ze 3 párů | Ano |
+| 3-Sensor | Vzdálenosti od A, B a C | Ano |
+| 3-Sen+ | Vzdálenosti od A, B a C (LSQ: A–B, A–C, B–C) | Ano |
 | 4-Sensor | X, Y ze dvou párů (A–B + C–D) | Ano |
 | 4-Sen+ | X, Y ze 4 senzorů, libovolná poloha | Ano |
 | 3D | X, Y, Z ze 4 senzorů | Ano |
@@ -62,7 +62,7 @@ Nastavení → Referenční teplota, rozsah **-40 až +200 °C**.
 - Zdarma: záložka 2-Sensor plně funkční, bez omezení
 - Pro: Ostatní záložky jsou přístupné, ale obsahují **pole se zlatým zámkem**, která po klepnutí zobrazí paywall
 
-Pro odemyká: 3-Sensor až 3D+, vlastní materiály, zálohu/obnovu, PDF zprávy, popisky fotografií.
+Pro odemyká: 3-Sensor až 3D+. Zprávy, záloha, vlastní materiály a popis fotografií jsou zdarma.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -70,7 +70,7 @@ Pro odemyká: 3-Sensor až 3D+, vlastní materiály, zálohu/obnovu, PDF zprávy
 
 ## Zprávy a záloha
 
-Tlačítko **Tisk výsledku** na libovolné obrazovce s výsledky → PDF s hlavičkou, vstupy, výsledkem, vizualizací, fotografií (pokud byla pořízena) a zápatím s teplotou (když je kompenzace aktivní).
+Tlačítko **Tisk výsledku** na libovolné obrazovce s výsledky → PDF s hlavičkou, vstupy, výsledkem, vizualizací, fotografií (pokud byla pořízena) a referenční teplotou (pokud není 20 °C).
 
 Hlavičku přizpůsobte v Nastavení → Hlavička zprávy.
 
@@ -91,7 +91,7 @@ Automatické obnovení proběhne tiše, když se po externím uplatnění promo 
 
 - **Výsledek mimo rozsah?** Zkontrolujte znaménko `tEvent` / První senzor / vzdálenost senzorů
 - **Špatný nejbližší materiál?** Referenční teplota je pravděpodobně nastavená omylem — zkontrolujte Nastavení
-- **Obnovení nákupu selhává?** Ověřte stejný účet obchodu; pokud problém přetrvává, přeinstalujte
+- **Obnovení nákupu selhává?** Ověřte stejný účet obchodu. Zkontrolujte připojení k internetu a znovu klepněte na obnovení. Aplikaci neodinstalujte: tím se smaže historie i vlastní materiály
 - **Pole nastaveno na 0?** Prázdné/záporné vstupy se automaticky nastaví při ztrátě fokusu — zadejte hodnotu znovu
 - **Tlačítka stepperu zmizela?** Zobrazují se vedle polí s `data-step` — restartujte aplikaci, pokud chybí
 - **Varování o zastaralé teplotě?** Při každém spuštění se resetuje na 20 — pro tuto relaci znovu nastavte

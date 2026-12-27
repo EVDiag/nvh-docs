@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y na površini</td>
+<td>Udaljenosti od A, B i C</td>
 <td>Da</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y s LSQ-om iz 3 para</td>
+<td>Udaljenosti od A, B i C (LSQ: A–B, A–C, B–C)</td>
 <td>Da</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro-model">Pro model</h2>
-<p><strong>Freemium s zaključanim značajkama</strong> ($19,99):
-- Besplatno: kartica 2-Sensor potpuno funkcionalna, bez ograničenja
-- Pro: Druge kartice dostupne, ali sa <strong>zlatnim katancima na poljima</strong> koji pri dodiru prikazuju paywall</p>
-<p>Pro otključava: 3-Sensor do 3D+, prilagođene materijale, sigurnosno kopiranje/vraćanje, PDF izvješća, označavanje fotografija.</p>
+<p><strong>Freemium s zaključanim značajkama</strong> ($19,99):</p>
+<ul>
+<li>Besplatno: kartica 2-Sensor potpuno funkcionalna, bez ograničenja</li>
+<li>Pro: Druge kartice dostupne, ali sa <strong>zlatnim katancima na poljima</strong> koji pri dodiru prikazuju paywall</li>
+</ul>
+<p>Pro otključava: 3-Sensor do 3D+. Izvješća, sigurnosna kopija, vlastiti materijali i označavanje fotografija besplatni su.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="izvjesca-i-sigurnosno-kopiranje">Izvješća i sigurnosno kopiranje</h2>
-<p>Gumb <strong>Ispiši rezultat</strong> na bilo kojem zaslonu rezultata → PDF sa zaglavljem, ulazima, rezultatom, vizualizacijom, fotografijom (ako je snimljena) i podnožjem s temperaturom (kada je kompenzacija aktivna).</p>
+<p>Gumb <strong>Ispiši rezultat</strong> na bilo kojem zaslonu rezultata → PDF sa zaglavljem, ulazima, rezultatom, vizualizacijom, fotografijom (ako je snimljena) i referentnom temperaturom (ako nije 20 °C).</p>
 <p>Prilagodite zaglavlje u Postavke → Zaglavlje izvješća.</p>
 <p><strong>Sigurnosno kopiranje</strong>: Postavke → Sigurnosno kopiranje → dijeljenje u oblak/e-poštom.<br />
 <strong>Vraćanje</strong>: Postavke → Vraćanje → odaberite datoteku kopije.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>Rezultat izvan raspona?</strong> Provjerite predznak <code>tEvent</code> / Prvi senzor / razmak senzora</li>
 <li><strong>Pogrešan najbliži materijal?</strong> Referentna temperatura vjerojatno je slučajno postavljena — provjerite postavke</li>
-<li><strong>Vraćanje kupnje ne uspijeva?</strong> Provjerite isti račun trgovine; ponovno instalirajte ako problem traje</li>
+<li><strong>Vraćanje kupnje ne uspijeva?</strong> Provjerite isti račun trgovine. Provjerite internetsku vezu, a zatim ponovno dodirnite vraćanje kupnje. Nemojte deinstalirati aplikaciju: time se brišu povijest i vlastiti materijali</li>
 <li><strong>Polje postavljeno na 0?</strong> Prazni/negativni unosi automatski se postavljaju pri gubitku fokusa — ponovno unesite vrijednost</li>
 <li><strong>Nestale tipke step-pera?</strong> Pojavljuju se uz polja s <code>data-step</code> — ponovno pokrenite aplikaciju ako nedostaju</li>
 <li><strong>Upozorenje o zastarjeloj temperaturi?</strong> Resetira se na 20 pri svakom pokretanju — ponovno postavite za ovu sesiju</li>

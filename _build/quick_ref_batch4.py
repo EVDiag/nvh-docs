@@ -30,8 +30,8 @@ QUICK_REF_TRANSLATIONS = {
 | Укладка | Вынік | Поля Pro? |
 |---|---|---|
 | 2-Sensor | Адлегласць уздоўж лініі | Не (цалкам бясплатна) |
-| 3-Sensor | X, Y на паверхні | Так |
-| 3-Sen+ | X, Y з LSQ па 3 парах | Так |
+| 3-Sensor | Адлегласці ад A, B і C | Так |
+| 3-Sen+ | Адлегласці ад A, B і C (LSQ: A–B, A–C, B–C) | Так |
 | 4-Sensor | X, Y з дзвюх пар (A–B + C–D) | Так |
 | 4-Sen+ | X, Y з 4 датчыкаў, любая пазіцыя | Так |
 | 3D | X, Y, Z з 4 датчыкаў | Так |
@@ -70,7 +70,7 @@ QUICK_REF_TRANSLATIONS = {
 - Бясплатна: укладка 2-Sensor цалкам функцыянальная, без абмежаванняў
 - Pro: іншыя ўкладкі даступныя, але маюць **палі з залатым замком**, якія паказваюць paywall пры націсканні
 
-Pro адкрывае: 3-Sensor да 3D+, карыстальніцкія матэрыялы, рэзервовае капіраванне/аднаўленне, PDF справаздачы, анатацыю фота.
+Pro адкрывае: 3-Sensor да 3D+. Справаздачы, рэзервовая копія, уласныя матэрыялы і анатаванне фота бясплатныя.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -78,7 +78,7 @@ Pro адкрывае: 3-Sensor да 3D+, карыстальніцкія матэ
 
 ## Справаздачы і рэзервовае капіраванне
 
-Кнопка **Друкаваць вынік** на любым экране выніку → PDF з загалоўкам, уваходамі, вынікам, візуалізацыяй, фота (калі зроблена) і ніжнім калонтытулам тэмпературы (калі кампенсацыя актыўная).
+Кнопка **Друкаваць вынік** на любым экране выніку → PDF з загалоўкам, уваходамі, вынікам, візуалізацыяй, фота (калі зроблена) і эталоннай тэмпературай (калі яна не роўная 20 °C).
 
 Наладзьце загаловак у Налады → Загаловак справаздачы.
 
@@ -99,7 +99,7 @@ Pro адкрывае: 3-Sensor да 3D+, карыстальніцкія матэ
 
 - **Вынік па-за дыяпазонам?** Праверце знак `tEvent` / Першы датчык / адлегласць паміж датчыкамі
 - **Найбліжэйшы матэрыял няправільны?** Эталонная тэмпература, верагодна, выпадкова ўстаноўлена — праверце Налады
-- **Аднавіць пакупку не атрымоўваецца?** Праверце той жа ўліковы запіс магазіна; пераўсталюйце калі захоўваецца
+- **Аднавіць пакупку не атрымоўваецца?** Праверце той жа ўліковы запіс магазіна. Праверце падключэнне да інтэрнэту і зноў націсніце аднаўленне. Не выдаляйце праграму: пры гэтым знікнуць гісторыя і вашы матэрыялы
 - **Поле перайшло ў 0?** Пустыя/адмоўныя ўводы аўта-пераходзяць пры страце фокусу — увядзіце значэнне зноў
 - **Кнопкі крокаў зніклі?** Яны з'яўляюцца побач з палямі з `data-step` — перазапусціце праграму, калі іх няма
 - **Папярэджанне аб састарэлай тэмпературы?** Скідае да 20 пры кожным запуску — устанавіце зноў для гэтай сесіі
@@ -133,8 +133,8 @@ Pro адкрывае: 3-Sensor да 3D+, карыстальніцкія матэ
 | برگه | خروجی | فیلدهای Pro؟ |
 |---|---|---|
 | 2-Sensor | فاصله در امتداد خط | خیر (کاملاً رایگان) |
-| 3-Sensor | X, Y روی یک سطح | بله |
-| 3-Sen+ | X, Y با LSQ روی 3 جفت | بله |
+| 3-Sensor | فاصله از A، B و C | بله |
+| 3-Sen+ | فاصله از A، B و C (LSQ: A–B, A–C, B–C) | بله |
 | 4-Sensor | X, Y از دو جفت (A–B + C–D) | بله |
 | 4-Sen+ | X, Y از 4 سنسور، هر موقعیتی | بله |
 | 3D | X, Y, Z از 4 سنسور | بله |
@@ -173,7 +173,7 @@ Pro адкрывае: 3-Sensor да 3D+, карыстальніцкія матэ
 - رایگان: برگه 2-Sensor کاملاً کاربردی، بدون محدودیت
 - Pro: سایر برگه‌ها قابل دسترسی هستند اما دارای **فیلدهای قفل طلایی** هستند که هنگام لمس paywall را نشان می‌دهند
 
-Pro باز می‌کند: 3-Sensor تا 3D+، مواد سفارشی، پشتیبان‌گیری/بازیابی، گزارش‌های PDF، حاشیه‌نویسی عکس.
+Pro باز می‌کند: 3-Sensor تا 3D+. گزارش‌ها، پشتیبان‌گیری، مواد سفارشی و حاشیه‌نویسی عکس رایگان هستند.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -181,7 +181,7 @@ Pro باز می‌کند: 3-Sensor تا 3D+، مواد سفارشی، پشتیب
 
 ## گزارش‌ها و پشتیبان‌گیری
 
-دکمه **چاپ نتیجه** در هر صفحه نتیجه → PDF با سرصفحه، ورودی‌ها، نتیجه، تجسم، عکس (در صورت وجود) و پاورقی دما (وقتی جبران فعال است).
+دکمه **چاپ نتیجه** در هر صفحه نتیجه → PDF با سرصفحه، ورودی‌ها، نتیجه، تجسم، عکس (در صورت وجود) و دمای مرجع (اگر 20 °C نباشد).
 
 سرصفحه را در تنظیمات → سرصفحه گزارش سفارشی کنید.
 
@@ -202,7 +202,7 @@ Pro باز می‌کند: 3-Sensor تا 3D+، مواد سفارشی، پشتیب
 
 - **نتیجه خارج از محدوده؟** علامت `tEvent` / سنسور اول / فاصله سنسور را بررسی کنید
 - **نزدیک‌ترین ماده اشتباه است؟** احتمالاً دمای مرجع به طور تصادفی تنظیم شده — تنظیمات را بررسی کنید
-- **بازیابی خرید ناموفق است؟** همان حساب فروشگاه را تأیید کنید؛ در صورت تداوم نصب مجدد کنید
+- **بازیابی خرید ناموفق است؟** همان حساب فروشگاه را تأیید کنید. اتصال اینترنت خود را بررسی کنید و دوباره روی بازیابی بزنید. برنامه را حذف نکنید: با این کار تاریخچه و مواد سفارشی شما پاک می‌شوند
 - **فیلد به 0 می‌رود؟** ورودی‌های خالی/منفی به طور خودکار با از دست دادن تمرکز می‌روند — مقدار را دوباره وارد کنید
 - **دکمه‌های مرحله ناپدید شده؟** آن‌ها در کنار فیلدهای دارای `data-step` ظاهر می‌شوند — اگر گم هستند برنامه را راه‌اندازی مجدد کنید
 - **اخطار دمای قدیمی؟** در هر راه‌اندازی به 20 بازنشانی می‌شود — دوباره برای این جلسه تنظیم کنید
@@ -236,8 +236,8 @@ Pro باز می‌کند: 3-Sensor تا 3D+، مواد سفارشی، پشتیب
 | टैब | आउटपुट | Pro फ़ील्ड? |
 |---|---|---|
 | 2-Sensor | रेखा के साथ दूरी | नहीं (पूरी तरह से मुफ्त) |
-| 3-Sensor | सतह पर X, Y | हाँ |
-| 3-Sen+ | 3 जोड़ों पर LSQ के साथ X, Y | हाँ |
+| 3-Sensor | A, B और C से दूरियाँ | हाँ |
+| 3-Sen+ | A, B और C से दूरियाँ (LSQ: A–B, A–C, B–C) | हाँ |
 | 4-Sensor | दो जोड़ों से X, Y (A–B + C–D) | हाँ |
 | 4-Sen+ | 4 सेंसरों से X, Y, कोई भी स्थिति | हाँ |
 | 3D | 4 सेंसरों से X, Y, Z | हाँ |
@@ -276,7 +276,7 @@ Pro باز می‌کند: 3-Sensor تا 3D+، مواد سفارشی، پشتیب
 - मुफ्त: 2-Sensor टैब पूरी तरह से कार्यात्मक, कोई सीमा नहीं
 - Pro: अन्य टैब पहुंच योग्य हैं लेकिन **सुनहरे ताला वाले फ़ील्ड** हैं जो टैप करने पर paywall दिखाते हैं
 
-Pro अनलॉक करता है: 3-Sensor से 3D+ तक, कस्टम सामग्री, बैकअप/पुनर्स्थापन, PDF रिपोर्ट, फ़ोटो एनोटेशन।
+Pro अनलॉक करता है: 3-Sensor से 3D+ तक। रिपोर्ट, बैकअप, कस्टम सामग्री और फ़ोटो एनोटेशन मुफ़्त हैं।
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -284,7 +284,7 @@ Pro अनलॉक करता है: 3-Sensor से 3D+ तक, कस्�
 
 ## रिपोर्ट और बैकअप
 
-किसी भी परिणाम स्क्रीन पर **परिणाम प्रिंट करें** बटन → हेडर, इनपुट, परिणाम, विज़ुअलाइज़ेशन, फ़ोटो (यदि ली गई) और तापमान फ़ुटर (जब क्षतिपूर्ति सक्रिय हो) के साथ PDF।
+किसी भी परिणाम स्क्रीन पर **परिणाम प्रिंट करें** बटन → हेडर, इनपुट, परिणाम, विज़ुअलाइज़ेशन, फ़ोटो (यदि ली गई) और संदर्भ तापमान (यदि वह 20 °C नहीं है) के साथ PDF।
 
 सेटिंग्स → रिपोर्ट हेडर में हेडर को अनुकूलित करें।
 
@@ -305,7 +305,7 @@ Pro अनलॉक करता है: 3-Sensor से 3D+ तक, कस्�
 
 - **परिणाम सीमा से बाहर?** `tEvent` चिह्न / पहला सेंसर / सेंसर दूरी की जाँच करें
 - **निकटतम सामग्री गलत?** संदर्भ तापमान शायद गलती से सेट हो गया — सेटिंग्स की जाँच करें
-- **खरीदारी पुनर्स्थापित विफल?** उसी स्टोर खाते की पुष्टि करें; यदि बना रहता है तो पुनः इंस्टॉल करें
+- **खरीदारी पुनर्स्थापित विफल?** उसी स्टोर खाते की पुष्टि करें। अपना इंटरनेट कनेक्शन जाँचें, फिर पुनर्स्थापित करें पर दोबारा टैप करें। ऐप को अनइंस्टॉल न करें: इससे आपका इतिहास और कस्टम सामग्री मिट जाती है
 - **फ़ील्ड 0 पर चला गया?** खाली/नकारात्मक इनपुट फोकस खोने पर ऑटो-स्नैप हो जाते हैं — मान पुनः दर्ज करें
 - **स्टेपर बटन गायब?** वे `data-step` वाले फ़ील्ड के बगल में दिखाई देते हैं — गायब होने पर ऐप पुनः आरंभ करें
 - **पुराना तापमान चेतावनी?** हर लॉन्च पर 20 पर रीसेट होता है — इस सत्र के लिए फिर से सेट करें
@@ -339,8 +339,8 @@ Pengingat satu halaman. Untuk detail lengkap, lihat **Panduan Pengguna**.
 | Tab | Output | Bidang Pro? |
 |---|---|---|
 | 2-Sensor | Jarak sepanjang garis | Tidak (sepenuhnya gratis) |
-| 3-Sensor | X, Y pada permukaan | Ya |
-| 3-Sen+ | X, Y dengan LSQ pada 3 pasang | Ya |
+| 3-Sensor | Jarak dari A, B, dan C | Ya |
+| 3-Sen+ | Jarak dari A, B, dan C (LSQ: A–B, A–C, B–C) | Ya |
 | 4-Sensor | X, Y dari dua pasang (A–B + C–D) | Ya |
 | 4-Sen+ | X, Y dari 4 sensor, posisi bebas | Ya |
 | 3D | X, Y, Z dari 4 sensor | Ya |
@@ -379,7 +379,7 @@ Pengaturan → Suhu referensi, rentang **-40 hingga +200 °C**.
 - Gratis: tab 2-Sensor sepenuhnya berfungsi, tanpa batas
 - Pro: tab lainnya dapat diakses tetapi memiliki **bidang kunci-emas** yang menampilkan paywall saat diketuk
 
-Pro membuka kunci: 3-Sensor hingga 3D+, bahan kustom, pencadangan/pemulihan, laporan PDF, anotasi foto.
+Pro membuka kunci: 3-Sensor hingga 3D+. Laporan, pencadangan, material kustom, dan anotasi foto gratis.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -387,7 +387,7 @@ Pro membuka kunci: 3-Sensor hingga 3D+, bahan kustom, pencadangan/pemulihan, lap
 
 ## Laporan & Pencadangan
 
-Tombol **Cetak hasil** di layar hasil mana pun → PDF dengan header, input, hasil, visualisasi, foto (jika diambil), dan footer suhu (saat kompensasi aktif).
+Tombol **Cetak hasil** di layar hasil mana pun → PDF dengan header, input, hasil, visualisasi, foto (jika diambil), dan suhu referensi (jika bukan 20 °C).
 
 Sesuaikan header di Pengaturan → Header laporan.
 
@@ -408,7 +408,7 @@ Pemulihan otomatis terjadi secara diam-diam saat Anda kembali ke aplikasi setela
 
 - **Hasil di luar rentang?** Periksa tanda `tEvent` / Sensor pertama / jarak sensor
 - **Bahan terdekat salah?** Suhu referensi mungkin tidak sengaja disetel — periksa Pengaturan
-- **Pulihkan pembelian gagal?** Verifikasi akun toko yang sama; instal ulang jika tetap ada
+- **Pulihkan pembelian gagal?** Verifikasi akun toko yang sama. Periksa koneksi internet Anda, lalu ketuk Pulihkan lagi. Jangan copot pemasangan aplikasi: itu menghapus riwayat dan material kustom Anda
 - **Bidang menjadi 0?** Input kosong/negatif auto-snap saat blur — masukkan kembali nilainya
 - **Tombol stepper hilang?** Muncul di samping bidang dengan `data-step` — mulai ulang aplikasi jika hilang
 - **Peringatan suhu kedaluwarsa?** Reset ke 20 setiap peluncuran — atur lagi untuk sesi ini
@@ -442,8 +442,8 @@ Peringatan satu halaman. Untuk butiran penuh, lihat **Panduan Pengguna**.
 | Tab | Output | Medan Pro? |
 |---|---|---|
 | 2-Sensor | Jarak sepanjang garis | Tidak (sepenuhnya percuma) |
-| 3-Sensor | X, Y pada permukaan | Ya |
-| 3-Sen+ | X, Y dengan LSQ pada 3 pasang | Ya |
+| 3-Sensor | Jarak dari A, B dan C | Ya |
+| 3-Sen+ | Jarak dari A, B dan C (LSQ: A–B, A–C, B–C) | Ya |
 | 4-Sensor | X, Y dari dua pasang (A–B + C–D) | Ya |
 | 4-Sen+ | X, Y dari 4 sensor, kedudukan bebas | Ya |
 | 3D | X, Y, Z dari 4 sensor | Ya |
@@ -482,7 +482,7 @@ Tetapan → Suhu rujukan, julat **-40 hingga +200 °C**.
 - Percuma: tab 2-Sensor berfungsi sepenuhnya, tiada had
 - Pro: tab lain boleh diakses tetapi mempunyai **medan kunci-emas** yang memaparkan paywall apabila diketik
 
-Pro membuka: 3-Sensor hingga 3D+, bahan tersuai, sandaran/pemulihan, laporan PDF, anotasi foto.
+Pro membuka: 3-Sensor hingga 3D+. Laporan, sandaran, bahan tersuai dan anotasi foto adalah percuma.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -490,7 +490,7 @@ Pro membuka: 3-Sensor hingga 3D+, bahan tersuai, sandaran/pemulihan, laporan PDF
 
 ## Laporan & Sandaran
 
-Butang **Cetak keputusan** pada mana-mana skrin keputusan → PDF dengan pengepala, input, keputusan, visualisasi, foto (jika diambil), dan pengaki suhu (apabila pampasan aktif).
+Butang **Cetak keputusan** pada mana-mana skrin keputusan → PDF dengan pengepala, input, keputusan, visualisasi, foto (jika diambil), dan suhu rujukan (jika bukan 20 °C).
 
 Sesuaikan pengepala dalam Tetapan → Pengepala laporan.
 
@@ -511,7 +511,7 @@ Pemulihan automatik berlaku secara senyap apabila anda kembali ke aplikasi selep
 
 - **Keputusan di luar julat?** Semak tanda `tEvent` / Sensor pertama / jarak sensor
 - **Bahan terdekat salah?** Suhu rujukan mungkin tidak sengaja ditetapkan — semak Tetapan
-- **Pulihkan pembelian gagal?** Sahkan akaun kedai yang sama; pasang semula jika berterusan
+- **Pulihkan pembelian gagal?** Sahkan akaun kedai yang sama. Semak sambungan internet anda, kemudian ketik Pulihkan sekali lagi. Jangan nyahpasang aplikasi: tindakan itu memadamkan sejarah dan bahan tersuai anda
 - **Medan menjadi 0?** Input kosong/negatif auto-snap apabila kabur — masukkan semula nilai
 - **Butang stepper hilang?** Muncul di sebelah medan dengan `data-step` — mulakan semula aplikasi jika hilang
 - **Amaran suhu lapuk?** Set semula kepada 20 setiap pelancaran — tetapkan semula untuk sesi ini
@@ -545,8 +545,8 @@ Isang-pahinang paalala. Para sa kumpletong detalye, tingnan ang **Gabay sa Gumag
 | Tab | Output | Mga Pro field? |
 |---|---|---|
 | 2-Sensor | Distansya sa kahabaan ng linya | Hindi (ganap na libre) |
-| 3-Sensor | X, Y sa isang ibabaw | Oo |
-| 3-Sen+ | X, Y na may LSQ sa 3 pares | Oo |
+| 3-Sensor | Mga distansya mula sa A, B at C | Oo |
+| 3-Sen+ | Mga distansya mula sa A, B at C (LSQ: A–B, A–C, B–C) | Oo |
 | 4-Sensor | X, Y mula sa dalawang pares (A–B + C–D) | Oo |
 | 4-Sen+ | X, Y mula sa 4 na sensor, anumang posisyon | Oo |
 | 3D | X, Y, Z mula sa 4 na sensor | Oo |
@@ -585,7 +585,7 @@ Settings → Reference temperature, saklaw na **-40 hanggang +200 °C**.
 - Libre: ang tab na 2-Sensor ay ganap na gumagana, walang limitasyon
 - Pro: ang iba pang mga tab ay naa-access ngunit may mga **gintong padlock na field** na nagpapakita ng paywall kapag na-tap
 
-Binubuksan ng Pro: 3-Sensor hanggang 3D+, mga custom na materyal, backup/restore, mga ulat ng PDF, anotasyon ng larawan.
+Binubuksan ng Pro: 3-Sensor hanggang 3D+. Libre ang mga ulat, backup, sariling materyales at anotasyon ng larawan.
 
 ![Paywall](../screenshots/07-paywall.png)
 
@@ -593,7 +593,7 @@ Binubuksan ng Pro: 3-Sensor hanggang 3D+, mga custom na materyal, backup/restore
 
 ## Mga ulat at Backup
 
-Ang **Print result** button sa anumang screen ng resulta → PDF na may header, mga input, resulta, visualization, larawan (kung kinunan), at footer ng temperatura (kapag aktibo ang compensation).
+Ang **Print result** button sa anumang screen ng resulta → PDF na may header, mga input, resulta, visualization, larawan (kung kinunan), at reference temperature (kung hindi 20 °C).
 
 I-customize ang header sa Settings → Report header.
 
@@ -614,7 +614,7 @@ Ang auto-restore ay nangyayari nang tahimik kapag bumalik ka sa app pagkatapos m
 
 - **Resulta sa labas ng saklaw?** Suriin ang sign ng `tEvent` / Unang sensor / pagitan ng sensor
 - **Mali ang pinakamalapit na materyal?** Marahil ay aksidenteng naitakda ang reference temperature — suriin ang Settings
-- **Nabigo ang Restore purchase?** I-verify ang parehong store account; i-reinstall kung nagpapatuloy
+- **Nabigo ang Restore purchase?** I-verify ang parehong store account. Suriin ang iyong koneksyon sa internet, pagkatapos ay i-tap muli ang Restore. Huwag i-uninstall ang app: binubura nito ang iyong history at custom materials
 - **Naging 0 ang field?** Walang laman/negatibong input ay auto-snap kapag nawala ang focus — ilagay muli ang value
 - **Nawawala ang mga stepper button?** Lalabas sila sa tabi ng mga field na may `data-step` — i-restart ang app kung nawawala
 - **Babala sa lumang temperatura?** Nare-reset sa 20 sa bawat paglulunsad — itakda muli para sa session na ito

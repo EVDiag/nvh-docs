@@ -145,7 +145,7 @@ Minden párhoz (A–B és A–C) adja meg:
 
 ### Eredmény leolvasása
 
-Az alkalmazás a forrás pozícióját X, Y koordinátákként mutatja az A érzékelőhöz viszonyítva (A érzékelő az origóban, B érzékelő az X tengelyen). A vizualizáció mutatja mindhárom érzékelőt és a forrás helyét.
+Az alkalmazás megmutatja, milyen messze van a forrás az egyes érzékelőktől (A, B és C), a térkép pedig azt, hogy hol van. Ha a mérésekhez két hely egyformán jól illik, az alkalmazás mindkettőt mutatja. Mérjen a **4-Sen+** móddal, hogy kiderüljön, melyik a helyes.
 
 ![Háromszög eredmény](../screenshots/04-triangle-result.png)
 
@@ -247,7 +247,7 @@ Nyissa meg a Beállítások (⚙ ikon) → Referencia hőmérséklet menüpontot
 - Egy toast megerősíti: *„Alumínium alkalmazva (6 284 m/s @ 60 °C) — N pár(ok) frissítve"*
 - A „Legközelebbi anyag" javaslat a hőmérséklet-korrigált sebességekkel hasonlítja össze
 - A mentett előzményekbe bejegyzések rögzítik az aktív hőmérsékletet
-- A jelentések tartalmaznak egy lábsort: *„Referencia hőmérséklet: 60 °C, kompenzáció alkalmazva"*
+- A jelentések feltüntetik a referencia-hőmérsékletet, ha az nem 20 °C
 
 ### Visszaállítás alkalmazás indításkor
 
@@ -263,7 +263,7 @@ A legtöbb nem-fém anyag nem rendelkezik megbízható publikált hőmérséklet
 
 ## Fotóannotáció {#photo-annotation}
 
-Sikeres számítás után koppintson a **📷 Fotó annotálása** gombra, hogy érzékelő- és forrásjelölőket helyezzen az elrendezésének fényképére.
+Sikeres számítás után koppintson a **📷 Fotó annotálása** gombra, hogy érzékelő- és forrásjelölőket helyezzen az elrendezésének fényképére. A fényképek jelölése minden módban elérhető, kivéve a 3D és a 3D+ módot.
 
 ![Fotóannotáció](../screenshots/08-photo-annotation.png)
 
@@ -272,7 +272,7 @@ Sikeres számítás után koppintson a **📷 Fotó annotálása** gombra, hogy 
 1. Koppintson a **Fotó annotálása** gombra — megnyílik a rendszerkamera
 2. Készítsen fényképet az érzékelők elhelyezéséről
 3. Az alkalmazás betölti a fényképet az annotációs rétegbe
-4. Az érzékelőjelölők (A, B, C, D, E, F szükség szerint — akár 6 érzékelőig) és a forrásjelölő automatikusan elhelyeződik a számításának alapján
+4. Az érzékelőjelölők (A, B, C, D) és a forrásjelölő automatikusan elhelyeződik a számításának alapján
 5. Húzza bármelyik jelölőt a pozíció finomításához. Ahogy igazít, a forrás pozíciója újraszámolódik a korrigált érzékelőpozíciókból
 6. Koppintson a **Mentés** gombra a megtartáshoz, vagy az **Újrafelvétel** gombra az újrapróbáláshoz
 
@@ -295,7 +295,7 @@ Koppintson a **Eredmény nyomtatása** gombra bármelyik eredményképernyőn fo
 - Következtetés szöveg
 - Vizualizáció (geometriai grafikon)
 - Annotált fénykép (ha készített egyet)
-- Hőmérséklet lábsor (ha a kompenzáció aktív volt)
+- Referencia-hőmérséklet (ha nem 20 °C)
 - Oldalszám és köszönetnyilvánítási sor
 
 ### Kimeneti formátum
@@ -321,7 +321,7 @@ Beállítások → **Biztonsági mentés** → koppintson a „Mentési fájl me
 
 Beállítások → **Visszaállítás** → válassza ki a mentési fájlt a telefonja tárolójából. Az alkalmazás importálja az egyéni anyagokat, kedvenceket, előzményeket és beállításokat.
 
-⚠️ **A visszaállítás felülírja a jelenlegi adatait.** Ha fontos mérései vannak a jelenlegi eszközön, először mentse el azokat, mielőtt visszaállítaná egy másik biztonsági mentésből.
+**A visszaállítás csak azt adja hozzá, ami hiányzik.** Minden, ami már ezen az eszközön van, változatlan marad.
 
 ---
 
@@ -335,7 +335,7 @@ Hozzáférés a ⚙ fogaskerék ikonon keresztül a jobb felső sarokban. A Beá
 |---|---|
 | **Frissítés Pro-ra** | Vásároljon vagy tudjon meg többet a Pro funkciókról ($19,99) |
 | **Nyelv** | Az alkalmazás megjelenítési nyelve (30 támogatott) |
-| **Téma** | Világos, Sötét vagy Auto (rendszer követése) |
+| **Téma** | Világos vagy sötét: gomb jobbra fent, a ⚙ mellett |
 | **Távolság egysége** | cm vagy hüvelyk |
 | **Referencia hőmérséklet** | Aktív hőmérséklet a kompenzációhoz, -40 - +200 °C |
 | **Jelentés fejléce** | Egyéni szöveg a generált jelentések tetején |
@@ -357,12 +357,8 @@ NVH Source Locator egy **funkció-zárolt freemium modellt** használ:
 A Pro-kötelező mezők szétszórva vannak:
 - 3-Sensor, 3-Sen+, 4-Sensor, 4-Sen+
 - 3D és 3D+ módok
-- Biztonsági mentés és Visszaállítás
-- PDF jelentések
-- Egyéni anyagok
-- Fotóannotáció
 
-Egy ingyenes felhasználó MEGNYITHATJA bármelyik lapot és LÁTHATJA a felületet. Csak nem tud értékeket beírni a Pro-zárolt beviteli mezőkbe.
+A jelentések, a biztonsági mentés, a saját anyagok és a fényképek jelölése ingyenes. Egy ingyenes felhasználó MEGNYITHATJA bármelyik lapot és LÁTHATJA a felületet. Csak nem tud értékeket beírni a Pro-zárolt beviteli mezőkbe.
 
 ![Pro-zárolt mező](../screenshots/11-pro-locked-field.png)
 
@@ -457,12 +453,12 @@ Győződjön meg arról, hogy ugyanaz vagy újabb verziójú alkalmazás által 
 
 1. Ellenőrizze, hogy ugyanahhoz az áruházi fiókhoz csatlakozott, amelyet a vásárláskor használt
 2. Ellenőrizze, hogy a vásárlást nem térítették vissza vagy nem járt le
-3. Próbálja meg eltávolítani és újratelepíteni az alkalmazást (a vásárlás az áruházi fiókjához van kötve, nem az alkalmazás telepítéséhez)
+3. Ellenőrizze az internetkapcsolatot, majd koppintson újra a visszaállításra. Ne távolítsa el az alkalmazást: azzal törlődnek az előzmények és az egyéni anyagok
 4. Ha a probléma továbbra is fennáll, vegye fel a kapcsolatot a support@evdiag.net címmel
 
 ### A numerikus bemenet váratlanul 0-ra ugrik
 
-Tervezés szerint: amikor elhagy egy számmezőt (máshová koppint), ha üres, negatív vagy nem-numerikus szöveget tartalmaz, 0-ra ugrik. Megakadályozza a csendben megsérült számításokat a véletlenül törölt bemenetekből. A hőmérséklet bemenet kivétel (helyette -40/+200-ra korlátozódik).
+Tervezés szerint: amikor elhagy egy számmezőt (máshová koppint), ha üres, negatív vagy nem-numerikus szöveget tartalmaz, 0-ra ugrik. Megakadályozza a csendben megsérült számításokat a véletlenül törölt bemenetekből. A hőmérséklet bemenet kivétel (helyette -40/+200-ra korlátozódik). Az érzékelők koordinátái (X, Y, Z) kivételek: lehetnek negatívak.
 
 ### Több segítségre van szüksége
 

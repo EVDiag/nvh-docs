@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>X, Y en una superficie</td>
+<td>Distancias desde A, B y C</td>
 <td>Sí</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>X, Y con LSQ sobre 3 pares</td>
+<td>Distancias desde A, B y C (LSQ: A–B, A–C, B–C)</td>
 <td>Sí</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="modelo-pro">Modelo Pro</h2>
-<p><strong>Freemium con bloqueo por funciones</strong> ($19,99):
-- Gratis: pestaña 2-Sensor totalmente funcional, sin límites
-- Pro: Otras pestañas accesibles pero con <strong>campos con candado dorado</strong> que muestran la paywall al tocar</p>
-<p>Pro desbloquea: 3-Sensor hasta 3D+, materiales personalizados, backup/restauración, informes PDF, anotación de fotos.</p>
+<p><strong>Freemium con bloqueo por funciones</strong> ($19,99):</p>
+<ul>
+<li>Gratis: pestaña 2-Sensor totalmente funcional, sin límites</li>
+<li>Pro: Otras pestañas accesibles pero con <strong>campos con candado dorado</strong> que muestran la paywall al tocar</li>
+</ul>
+<p>Pro desbloquea: 3-Sensor hasta 3D+. Los informes, la copia de seguridad, los materiales propios y la anotación de fotos son gratuitos.</p>
 <p><img alt="Paywall" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="informes-y-backup">Informes y backup</h2>
-<p>Botón <strong>Imprimir resultado</strong> en cualquier pantalla de resultados → PDF con encabezado, entradas, resultado, visualización, foto (si se tomó) y pie de página de temperatura (cuando la compensación está activa).</p>
+<p>Botón <strong>Imprimir resultado</strong> en cualquier pantalla de resultados → PDF con encabezado, entradas, resultado, visualización, foto (si se tomó) y temperatura de referencia (si no es 20 °C).</p>
 <p>Personalice el encabezado en Ajustes → Encabezado del informe.</p>
 <p><strong>Backup</strong>: Ajustes → Backup → compartir a la nube/correo electrónico.<br />
 <strong>Restaurar</strong>: Ajustes → Restaurar → seleccionar archivo de backup.</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>¿Resultado fuera de rango?</strong> Verifique el signo de <code>tEvent</code> / Primer sensor / espaciado del sensor</li>
 <li><strong>¿Material más cercano incorrecto?</strong> Probablemente la temperatura de referencia se ha establecido accidentalmente — verifique los ajustes</li>
-<li><strong>¿Falla la restauración de compra?</strong> Verifique la misma cuenta de la tienda; reinstale si persiste</li>
+<li><strong>¿Falla la restauración de compra?</strong> Verifique la misma cuenta de la tienda. Compruebe su conexión a Internet y vuelva a tocar Restaurar. No desinstale la aplicación: eso borra su historial y sus materiales personalizados</li>
 <li><strong>¿Campo ajustado a 0?</strong> Las entradas vacías/negativas se ajustan automáticamente al perder el foco — vuelva a introducir el valor</li>
 <li><strong>¿No aparecen botones del stepper?</strong> Aparecen junto a campos con <code>data-step</code> — reinicie la aplicación si faltan</li>
 <li><strong>¿Advertencia de temperatura obsoleta?</strong> Se restablece a 20 en cada inicio — establezca de nuevo para esta sesión</li>

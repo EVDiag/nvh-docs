@@ -118,12 +118,12 @@
 </tr>
 <tr>
 <td>3-Sensor</td>
-<td>表面上的 X、Y</td>
+<td>到 A、B 和 C 的距离</td>
 <td>是</td>
 </tr>
 <tr>
 <td>3-Sen+</td>
-<td>通过 3 对最小二乘法计算的 X、Y</td>
+<td>到 A、B 和 C 的距离 (LSQ: A–B, A–C, B–C)</td>
 <td>是</td>
 </tr>
 <tr>
@@ -179,14 +179,16 @@
 </ul>
 <hr />
 <h2 id="pro">Pro 模式</h2>
-<p><strong>按功能锁定的免费增值模式</strong>（$19.99）：
-- 免费：2-Sensor 标签页完全可用，无限制
-- Pro：其他标签页可访问，但带有<strong>金色锁定字段</strong>，点击时显示付费墙</p>
-<p>Pro 解锁：3-Sensor 至 3D+、自定义材料、备份/恢复、PDF 报告、照片注释。</p>
+<p><strong>按功能锁定的免费增值模式</strong>（$19.99）：</p>
+<ul>
+<li>免费：2-Sensor 标签页完全可用，无限制</li>
+<li>Pro：其他标签页可访问，但带有<strong>金色锁定字段</strong>，点击时显示付费墙</li>
+</ul>
+<p>Pro 解锁：3-Sensor 至 3D+。报告、备份、自定义材料和照片注释均免费。</p>
 <p><img alt="付费墙" src="../screenshots/07-paywall.png" /></p>
 <hr />
 <h2 id="_4">报告和备份</h2>
-<p>任何结果屏幕上的 <strong>打印结果</strong> 按钮 → 带有页眉、输入、结果、可视化、照片（如果拍摄）和温度页脚（当补偿激活时）的 PDF。</p>
+<p>任何结果屏幕上的 <strong>打印结果</strong> 按钮 → 带有页眉、输入、结果、可视化、照片（如果拍摄）和参考温度（如果不是 20 °C）的 PDF。</p>
 <p>在设置 → 报告页眉中自定义页眉。</p>
 <p><strong>备份</strong>：设置 → 备份 → 分享到云/电子邮件。<br />
 <strong>恢复</strong>：设置 → 恢复 → 选择备份文件。</p>
@@ -199,7 +201,7 @@
 <ul>
 <li><strong>结果超出范围？</strong> 检查 <code>tEvent</code> 符号 / 首先检测的传感器 / 传感器间距</li>
 <li><strong>最接近的材料不对？</strong> 参考温度可能被意外设置 — 检查设置</li>
-<li><strong>恢复购买失败？</strong> 验证相同的商店帐户；如果问题持续存在，请重新安装</li>
+<li><strong>恢复购买失败？</strong> 验证相同的商店帐户。检查网络连接，然后再次点击恢复购买。请勿卸载应用程序：卸载会删除您的历史记录和自定义材料</li>
 <li><strong>字段被设为 0？</strong> 空/负值在失去焦点时自动调整 — 重新输入值</li>
 <li><strong>步进器按钮消失？</strong> 它们出现在带有 <code>data-step</code> 的字段旁 — 如果缺失，请重启应用程序</li>
 <li><strong>温度过时警告？</strong> 每次启动时重置为 20 — 为此会话重新设置</li>
